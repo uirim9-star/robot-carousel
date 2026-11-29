@@ -1,0 +1,177 @@
+{
+ "no": 36,
+ "source": {
+  "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
+  "url": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
+  "outlet": "IEEE Spectrum"
+ },
+ "meta": {
+  "topic": "기타",
+  "hook": "숫자 대비",
+  "photo_cover": true
+ },
+ "facts": [
+  {
+   "ko": "25%",
+   "quote": "humans provided life-saving interventions to 25 percent of the mock casualties who needed them"
+  },
+  {
+   "ko": "74%",
+   "quote": "RoboScout treated 74 percent"
+  },
+  {
+   "ko": "50%",
+   "quote": "A human-only team located 50 percent of casualties on average in daytime simulations"
+  },
+  {
+   "ko": "52에이커",
+   "quote": "a 52-acre mock town in College Station, Texas"
+  },
+  {
+   "ko": "9일",
+   "quote": "for a nine-day competition"
+  },
+  {
+   "ko": "10팀",
+   "quote": "10 teams descended upon"
+  },
+  {
+   "ko": "250만 달러",
+   "quote": "US $2.5 million in prize money"
+  },
+  {
+   "ko": "500명",
+   "quote": "organizers cast more than 500 actors to simulate casualties"
+  },
+  {
+   "ko": "2위",
+   "quote": "the twice-champ finished second"
+  },
+  {
+   "ko": "150만 달러",
+   "quote": "The grand prize earned them $1.5 million"
+  },
+  {
+   "ko": "22개",
+   "quote": "with 22 checked bags"
+  },
+  {
+   "ko": "30만 달러",
+   "quote": "winning $300,000"
+  }
+ ],
+ "cards": [
+  {
+   "h1": "살리는 처치를 받은 부상자,<br>사람만 가면 25%<br>로봇과 가면 <em>74%</em>",
+   "sub": [
+    "미국 국방 연구기관 DARPA가 연 재난 구조 로봇 대회, 결승 성적이에요"
+   ],
+   "size": "s",
+   "photo_query": "Boston Dynamics Spot robot",
+   "photo_cover": "robot searching rubble disaster",
+   "photo_scene": "search and rescue training rubble",
+   "photo": "photos/cover_063c5a5af6.jpg",
+   "credit": "사진 ArticCynda · CC BY-SA 4.0"
+  },
+  {
+   "h1": "사람만 가면 <em>절반</em>,<br>로봇과 가면 전원을 찾았어요",
+   "size": "s",
+   "sub": [
+    "사람으로만 꾸린 팀은 낮 시간 모의 재난에서 부상자를 평균 50% 찾았어요.",
+    "의료진과 함께 뛴 메릴랜드대 로봇은 같은 코스 한 경기에서 전원을 찾았어요.",
+    "결승에서 살리는 처치를 받은 비율은 사람만 25%, 로봇 팀 74%였어요.",
+    "대회 책임자 말로는 «그날 몇 사람이 안 죽은 거예요»래요."
+   ],
+   "photo_query": "Boston Dynamics Spot robot",
+   "photo_scene": "search and rescue exercise",
+   "photo": "photos/fb8d131ddf.jpg",
+   "credit": "사진 Web Summit · CC BY 2.0"
+  },
+  {
+   "h1": "52에이커 <em>가짜 마을</em>에서<br>9일 동안 재난이 났어요",
+   "size": "s",
+   "sub": [
+    "미국 텍사스의 모의 마을 디재스터 시티(Disaster City)에 10팀이 모였어요. 상금은 250만 달러예요.",
+    "토네이도가 휩쓴 시장, 밤에 공격받은 군 기지 같은 장면을 꾸몄어요.",
+    "부상자 역은 배우 500명 넘게 맡았어요. 운동용 자전거로 심박을 올려 쇼크 상태를 흉내 냈어요.",
+    "피는 커피포트로 데운 물이에요. 열화상 카메라로 밤에도 출혈을 찾게 하려는 거예요."
+   ],
+   "photo_query": "Disaster City Texas A&M",
+   "photo_scene": "collapsed building rescue training",
+   "photo": "photos/5aee33a41e.jpg",
+   "credit": "참고 사진 U.S. Chemical Safety Board · Public domain"
+  },
+  {
+   "h1": "바퀴 대신 <em>다리</em>,<br>손 대신 레이더로 맥박을 쟀어요",
+   "size": "s",
+   "sub": [
+    "바퀴 로봇은 싸고 다루기 쉬워요. 그런데 계단과 잔해 앞에서 막혀요.",
+    "메릴랜드대 팀 로보스카우트(RoboScout)는 보스턴 다이내믹스의 네 발 로봇 스팟(Spot)을 썼어요. 비명을 듣고 사람을 찾아요.",
+    "몇 미터 떨어진 곳에서 레이더로 맥박을, 열화상 카메라로 숨 쉬는 속도를 재요.",
+    "저는 사람이 들어가기 위험한 곳에 로봇이 먼저 들어간다는 점을 핵심으로 봤어요."
+   ],
+   "photo_query": "Spot robot dog",
+   "photo_scene": "robot dog walking outdoors",
+   "photo": "photos/33d8bcdeed.jpg",
+   "credit": "사진 Web Summit · CC BY 4.0"
+  },
+  {
+   "h1": "두 번 우승한 <em>드론 팀</em>이<br>이번엔 2위였어요",
+   "size": "s",
+   "sub": [
+    "바텔(Battelle) 팀은 드론만으로 첫해와 둘째 해를 이겼어요.",
+    "결승엔 마침내 땅 위를 다니는 로봇도 데려왔지만 2위였어요. 우승은 로보스카우트예요. 상금 150만 달러를 받았어요.",
+    "인도 델리공대 학생팀은 가방 22개에 직접 만든 로봇을 싣고 왔어요.",
+    "세부 종목 하나에서 최고점을 받아 30만 달러를 탔어요."
+   ],
+   "photo_query": "Battelle drone",
+   "photo_scene": "quadcopter drone in flight",
+   "photo": "photos/90087e51a4.jpg",
+   "credit": "참고 사진 Project Kei · CC BY-SA 4.0"
+  },
+  {
+   "h1": "재난 때 누구부터 살릴지,<br><em>로봇</em>이 거들 수 있을까요?",
+   "size": "s",
+   "sub": [
+    "참가팀 여럿이 이 AI 알고리즘을 병원 외상 처치실과 지역 응급 현장으로 가져갈 계획이래요.",
+    "한 병원의 외상 의료 책임자는 병원 데이터와 이으면 환자를 붐비지 않는 병원으로 보낼 수 있다고 봐요.",
+    "여러분 동네에 이런 로봇이 한 대 있다면, 어떤 현장에 먼저 보내고 싶으세요?",
+    "출처 IEEE Spectrum"
+   ]
+  }
+ ],
+ "caption_ig": "살리는 처치를 받은 부상자, 사람만 가면 25% 로봇과 가면 74%\n\n미국 국방 연구기관 DARPA가 재난 구조 로봇 대회 결승을 열었어요. 텍사스의 52에이커 모의 마을에서 10팀이 9일 동안 겨뤘어요. 부상자 역은 배우 500명 넘게 맡았어요.\n\n사람으로만 꾸린 팀은 낮 시간 모의 재난에서 부상자를 평균 50% 찾았어요. 의료진과 함께 뛴 메릴랜드대 로봇은 한 경기에서 전원을 찾았어요. 결승에선 살리는 처치를 받은 비율이 사람만 25%, 로봇과 함께한 팀 74%였어요.\n\n우승한 로보스카우트(RoboScout)는 네 발 로봇 스팟(Spot)으로 비명을 듣고, 몇 미터 떨어져서 레이더로 맥박을 쟀어요. 상금은 150만 달러예요.\n\n여러분 동네에 이런 로봇이 한 대 있다면, 어떤 현장에 먼저 보내고 싶으세요? 댓글로 알려 주세요.\n\n#로봇 #재난구조 #구조로봇 #DARPA #보스턴다이내믹스 #스팟 #피지컬AI",
+ "caption_threads": "살리는 처치를 받은 부상자, 사람만 가면 25% 로봇과 가면 74%\n\n미국 DARPA 재난 구조 로봇 대회 결승 성적이에요. 사람으로만 꾸린 팀은 낮 시간 모의 재난에서 부상자를 평균 50% 찾았어요. 의료진과 함께 뛴 메릴랜드대 로봇은 한 경기에서 전원을 찾았어요. 우승 팀은 네 발 로봇으로 비명을 듣고, 몇 미터 떨어져서 레이더로 맥박을 쟀어요.\n\n여러분 동네에 이런 로봇이 한 대 있다면, 어떤 현장에 먼저 보내고 싶으세요?",
+ "cover_candidates": [
+  {
+   "photo": "photos/cover_fb8d131ddf.jpg",
+   "credit": "사진 Web Summit · CC BY 2.0",
+   "query": "Boston Dynamics Spot robot"
+  },
+  {
+   "photo": "photos/cover_0afc43bacb.jpg",
+   "credit": "사진 Jonte · CC BY-SA 4.0",
+   "query": "Boston Dynamics Spot robot"
+  },
+  {
+   "photo": "photos/cover_0bfa6f4aa1.jpg",
+   "credit": "사진 Tore Danielsson (WMSE) · CC BY-SA 4.0",
+   "query": "Boston Dynamics Spot robot"
+  },
+  {
+   "photo": "photos/cover_8e340f9db3.jpg",
+   "credit": "사진 Tore Danielsson (WMSE) · CC BY-SA 4.0",
+   "query": "Boston Dynamics Spot robot"
+  },
+  {
+   "photo": "photos/cover_996a0b03e8.jpg",
+   "credit": "사진 Saggittarius A · CC BY-SA 4.0",
+   "query": "Boston Dynamics Spot robot"
+  },
+  {
+   "photo": "photos/cover_063c5a5af6.jpg",
+   "credit": "사진 ArticCynda · CC BY-SA 4.0",
+   "query": "Boston Dynamics Spot robot"
+  }
+ ]
+}
