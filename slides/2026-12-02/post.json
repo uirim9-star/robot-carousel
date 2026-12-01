@@ -1,0 +1,130 @@
+{
+ "no": 38,
+ "source": {
+  "title": "China imposes export controls on robotics",
+  "url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
+  "outlet": "The Robot Report"
+ },
+ "meta": {
+  "topic": "기타",
+  "hook": "왜",
+  "photo_cover": true
+ },
+ "facts": [
+  {
+   "ko": "12월 29일",
+   "quote": "The export controls will take effect on December 29"
+  },
+  {
+   "ko": "4개월",
+   "quote": "The news comes four months after the U.S. Federal Communications Commission"
+  }
+ ],
+ "cards": [
+  {
+   "h1": "해외 손님이 필요한<br>중국 로봇, 정부는 왜<br><em>수출 허가제</em>를 꺼냈을까요",
+   "sub": [
+    "12월 29일부터 다리 달린 로봇, 로봇 손, 관절을 해외에 팔려면 중국 상무부 허가가 필요해요"
+   ],
+   "size": "s",
+   "photo_query": "AGIBOT humanoid robot",
+   "photo_cover": "quadruped robot walking",
+   "photo_scene": "robot factory",
+   "photo": "photos/addf1291ed.jpg",
+   "credit": "사진 AGIBOT"
+  },
+  {
+   "h1": "미국은 로봇 수입을 막고,<br>중국은 <em>로봇 수출</em>에<br>허가를 걸어요",
+   "size": "s",
+   "sub": [
+    "4개월 전 미국 연방통신위원회(FCC)가 새로 들어오는 외국산 로봇의 수입을 제한했어요.",
+    "휴머노이드나 네 발 로봇이 공급망과 보안에 위험이 될 수 있다는 이유였어요.",
+    "이번엔 중국 차례예요. 사는 나라도, 파는 나라도 로봇이 오가는 길을 좁히고 있어요."
+   ],
+   "photo_scene": "container ship port cranes",
+   "photo": "photos/ba49a21d3a.jpg",
+   "credit": "참고 사진 Downtowngal · CC BY-SA 4.0"
+  },
+  {
+   "h1": "걸리는 건<br>로봇의 <em>다리와 손</em>이에요",
+   "size": "s",
+   "sub": [
+    "중국 상무부와 해관총서(세관)가 함께 낸 통지예요. 이유로 국가 안보를 들었어요.",
+    "이 로봇들이 정찰이나 폭발물 처리 같은 군사용으로도 쓰일 수 있다고 봐요."
+   ],
+   "rows": [
+    [
+     "다리 로봇",
+     "다리 달린 로봇, 바퀴 달린 다리 로봇"
+    ],
+    [
+     "관절",
+     "로봇에 들어가는 일체형 관절"
+    ],
+    [
+     "로봇 손",
+     "사람 손처럼 움직이는 손"
+    ],
+    [
+     "가르는 기준",
+     "무게, 작동 온도, 속도, 통신, 이동 능력"
+    ]
+   ],
+   "photo_query": "AGIBOT robot",
+   "photo_scene": "quadruped robot walking",
+   "photo": "photos/0f8e73300e.jpg",
+   "credit": "사진 Jorge Jaramillo · CC BY 4.0"
+  },
+  {
+   "h1": "두 발 로봇 일부는 빠졌어요.<br>그런데 <em>소프트웨어</em>는 더 넓어요",
+   "size": "s",
+   "sub": [
+    "기계 규제에서는 두 발로 걷는 로봇 일부가 빠졌어요.",
+    "대신 소프트웨어와 기술 규제가 훨씬 넓어요. 다리 로봇용 운영체제, 시뮬레이션, 데이터 수집과 모델 학습 시스템까지 들어가요.",
+    "로봇 손, 여러 감각을 합치는 기술, 동작 제어, 길 찾기, 로봇 여러 대를 함께 움직이는 기술도 대상이에요."
+   ],
+   "photo_scene": "robotic gripper picking",
+   "photo": "photos/2c24b725b7.jpg",
+   "credit": "참고 사진 Phil Massey, Lowell Obs./NOIRLab/ NSF /A · CC BY 4.0"
+  },
+  {
+   "h1": "허가는 대부분 나와도,<br><em>절차</em>가 늘어요",
+   "size": "s",
+   "sub": [
+    "중국 상무부는 요건을 갖춘 신청은 승인하겠다고 했어요.",
+    "로봇 업계 자문가 게오르크 슈틸러(Georg Stieler) 말로는 «허가가 대부분 나와도 관료 절차는 더 늘어나요».",
+    "해외 구매자에게 공급망 위험을 다시 떠올리게 한다는 말도 했어요.",
+    "시기도 나빠요. 중국 로봇 회사 다수가 국내 출혈 가격 경쟁을 피해 해외 시장을 보고 있거든요."
+   ],
+   "photo_query": "AGIBOT robot",
+   "photo_scene": "shipping containers customs",
+   "photo": "photos/3f8379bcb1.jpg",
+   "credit": "사진 Runawaymo · CC BY-SA 4.0"
+  },
+  {
+   "h1": "중국 밖 회사도<br><em>불안</em>해요",
+   "size": "s",
+   "sub": [
+    "핵심 부품을 중국에서 사 오는 해외 로봇 회사도 공급망이 흔들릴 수 있어요.",
+    "슈틸러는 «엔코스(Encos)에서 관절을 사 오는 독일 휴머노이드 회사에 투자했다면 불안해질 것»이라고 했어요.",
+    "반대로 미국 로봇 회사와 부품 회사에는 값싼 중국산이 빠진 자리를 채울 기회가 될 수 있대요.",
+    "저는 로봇 성능만큼 «부품이 어디서 오나»가 중요한 시기가 됐다고 봤어요."
+   ],
+   "photo_query": "Encos robot joint",
+   "photo_scene": "robot actuator motor",
+   "photo": "photos/b01e845b2d.jpg",
+   "credit": "참고 사진 ArnoldReinhold · CC BY-SA 4.0"
+  },
+  {
+   "h1": "내가 쓰는 로봇과 부품,<br><em>어디서</em> 왔을까요?",
+   "size": "s",
+   "sub": [
+    "로봇 사업 자문가 로버트 리틀(Robert Little) 말로는 «어디서 설계하고 어디서 만들었는지가 그 어느 때보다 중요해졌어요».",
+    "여러분 회사나 가게에서 쓰는 로봇과 부품, 어느 나라에서 왔는지 알고 계세요?",
+    "출처 The Robot Report"
+   ]
+  }
+ ],
+ "caption_ig": "미국이 외국산 로봇 수입을 제한한 지 4개월, 이번엔 중국이 수출에 허가를 걸었어요\n\n12월 29일부터 중국 회사가 다리 달린 로봇, 사람 손처럼 움직이는 로봇 손, 로봇 관절을 해외에 팔려면 중국 상무부 허가를 받아야 해요. 다리 로봇용 운영체제와 학습 시스템 같은 소프트웨어도 대상이에요.\n\n허가는 대부분 나올 수 있어요. 그래도 절차는 늘어나요. 중국에서 관절 같은 핵심 부품을 사 오는 해외 로봇 회사도 공급망이 흔들릴 수 있어요.\n\n로봇 사업 자문가 로버트 리틀은 어디서 설계하고 어디서 만들었는지가 그 어느 때보다 중요해졌다고 봐요.\n\n여러분 회사나 가게에서 쓰는 로봇과 부품, 어느 나라에서 왔는지 알고 계세요? 댓글로 알려 주세요.\n\n#로봇 #휴머노이드 #수출통제 #로봇부품 #공급망 #중국로봇 #로봇뉴스",
+ "caption_threads": "해외 손님이 필요한 중국 로봇, 정부는 왜 수출 허가제를 꺼냈을까요\n\n12월 29일부터 다리 달린 로봇, 로봇 손, 로봇 관절을 해외에 팔려면 중국 상무부 허가가 필요해요. 미국이 외국산 로봇 수입을 제한한 지 4개월 만이에요. 허가가 대부분 나와도 절차는 늘고, 중국 부품을 쓰는 해외 로봇 회사도 공급망이 흔들릴 수 있어요.\n\n여러분 회사나 가게에서 쓰는 로봇과 부품, 어느 나라에서 왔는지 알고 계세요?"
+}
