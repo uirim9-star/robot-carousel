@@ -1,0 +1,169 @@
+{
+ "no": 39,
+ "source": {
+  "title": "Enchanted Tools enters liquidation, seeks buyer",
+  "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
+  "outlet": "The Robot Report"
+ },
+ "meta": {
+  "topic": "자영업·중소기업",
+  "hook": "원인→결과",
+  "photo_cover": true
+ },
+ "facts": [
+  {
+   "ko": "1,500만 유로",
+   "quote": "closed a €15 million ($16.3M) seed round in February 2022"
+  },
+  {
+   "ko": "6개월",
+   "quote": "less than six months after Enchanted Tools unveiled a new generation of Mirokaï"
+  },
+  {
+   "ko": "6월",
+   "quote": "The June redesign tucked cables inside the robot"
+  },
+  {
+   "ko": "12월 11일",
+   "quote": "with submissions due Dec. 11"
+  },
+  {
+   "ko": "12월 중순",
+   "quote": "operations will continue through mid-December"
+  }
+ ],
+ "cards": [
+  {
+   "h1": "새 투자를 못 받자,<br>페퍼 개발자의 로봇 회사가<br><em>매물</em>로 나왔어요",
+   "sub": [
+    "매장과 호텔에서 손님을 맞으려던 프랑스 로봇 미로카이(Mirokaï)의 회사가 청산 절차에 들어갔어요"
+   ],
+   "size": "s",
+   "photo_query": "Enchanted Tools Mirokai robot",
+   "photo_cover": "robot receptionist greeting",
+   "photo_scene": "restaurant serving robot",
+   "photo": "photos/cover_41f50dca92.jpg",
+   "credit": "참고 사진 Marc Auledas-Noguera · CC BY-SA 4.0"
+  },
+  {
+   "h1": "새 로봇을 내놓은 지<br><em>6개월</em>도 안 됐어요",
+   "size": "s",
+   "sub": [
+    "지난 6월에 새 미로카이를 내놨어요. 케이블을 몸 안에 숨기고, 관절엔 손 끼임을 막는 덮개를 달았죠.",
+    "혼자 충전대를 찾아가 붙는 기능도 넣었어요.",
+    "그런데 이번엔 법원이 맡는 청산 절차에 들어갔어요. 새 투자 라운드를 끝내 마무리하지 못했대요."
+   ],
+   "photo_query": "robot charging station dock",
+   "photo_scene": "robot vacuum docking station"
+  },
+  {
+   "h1": "나오와 페퍼를 만든 사람이<br><em>다시</em> 차린 회사예요",
+   "size": "s",
+   "sub": [
+    "창업자 제롬 몽소(Jérôme Monceaux)는 로봇 회사 알데바란(Aldebaran)을 함께 세운 사람이에요.",
+    "로봇 나오(Nao)와 페퍼(Pepper)를 만드는 데 참여했어요."
+   ],
+   "rows": [
+    [
+     "창업",
+     "2021년, 프랑스"
+    ],
+    [
+     "시드 투자",
+     "2022년 2월, 1,500만 유로"
+    ],
+    [
+     "대표 로봇",
+     "미로카이(Mirokaï)"
+    ]
+   ],
+   "photo_query": "Aldebaran Robotics",
+   "photo_scene": "robot engineering lab",
+   "photo": "photos/82f1385ceb.jpg",
+   "credit": "사진 This picture belongs to Xavier Caré . Pl · CC BY-SA 4.0"
+  },
+  {
+   "h1": "공 하나 위에서<br><em>어느 쪽으로든</em> 움직여요",
+   "size": "s",
+   "sub": [
+    "미로카이는 움직이는 얼굴과 팔 두 개를 달고, 굴러가는 공 하나 위에 서 있어요.",
+    "몸을 먼저 돌리지 않아도 바로 옆으로 가요.",
+    "말소리는 50개 언어로 알아듣고, 대화하는 사람을 따라 봐요.",
+    "쓰려던 곳은 병원, 호텔, 공항, 매장이에요. 손님을 맞고 돕는 일이죠."
+   ],
+   "photo_query": "Mirokai robot",
+   "photo_scene": "hotel reception desk",
+   "photo": "photos/467c8ef418.jpg",
+   "credit": "사진 Mark · CC BY 4.0"
+  },
+  {
+   "h1": "시험은 끝났고,<br><em>살 곳</em>도 있었대요",
+   "size": "s",
+   "sub": [
+    "시제품은 이미 유럽, 미국, 일본, 사우디아라비아에서 쓰이고 있었어요. 새 모델로는 노인 돌봄과 소아과까지 넓히려 했고요.",
+    "회사 말로는 시험을 마치고 미로카이를 들이려는 고객도 있었대요. 어디인지, 몇 대인지는 말하지 않았어요.",
+    "저는 여기가 제일 아쉬웠어요. 팔 곳이 보이는데 버틸 돈을 먼저 못 구했으니까요."
+   ],
+   "photo_query": "Enchanted Tools robot",
+   "photo_scene": "hospital corridor",
+   "photo": "photos/61b5931fd9.jpg",
+   "credit": "사진 Pronoia · CC0"
+  },
+  {
+   "h1": "12월 11일까지<br><em>새 주인</em>을 찾아요",
+   "size": "s",
+   "sub": [
+    "회사는 12월 중순까지는 돌아가요. 그동안 회사를 사 갈 곳을 찾고 있어요.",
+    "입찰 마감은 12월 11일이에요. 팀과 기술, 제품을 넘겨받아 키워 줄 곳을 원한대요.",
+    "투자자 몇 곳이 강한 의지를 보였다지만, 어느 투자자였는지도 얼마를 모으려 했는지도 알리지 않았어요."
+   ],
+   "photo_query": "Mirokaï",
+   "photo_scene": "auction gavel",
+   "photo": "photos/9b63a90d69.jpg",
+   "credit": "참고 사진 Quince Media · CC BY-SA 4.0"
+  },
+  {
+   "h1": "가게에 로봇을 들인다면,<br><em>회사</em>도 보시겠어요?",
+   "size": "s",
+   "sub": [
+    "미로카이는 로봇을 다듬고 살 고객까지 찾았는데도 투자에서 막혔어요.",
+    "여러분 가게에 손님 맞는 로봇을 들인다면, 로봇 성능과 만든 회사 사정 중 무엇부터 보시겠어요?",
+    "출처 The Robot Report"
+   ]
+  }
+ ],
+ "caption_ig": "새 투자를 못 받자, 페퍼 개발자의 로봇 회사가 매물로 나왔어요\n\n매장, 호텔, 병원, 공항에서 손님을 맞고 돕게 만든 프랑스 로봇 미로카이가 있어요. 이 로봇을 만든 엔챈티드 툴스(Enchanted Tools)가 법원이 맡는 청산 절차에 들어갔어요. 새 투자 라운드를 마무리하지 못했대요.\n\n지난 6월 새 모델을 내놓은 지 6개월도 안 됐어요. 시험을 마치고 로봇을 들이려는 고객도 있었대요. 회사는 12월 중순까지 돌아가고, 12월 11일까지 회사를 사 갈 곳을 받아요.\n\n여러분 가게에 손님 맞는 로봇을 들인다면, 로봇 성능과 만든 회사 사정 중 무엇부터 보시겠어요? 댓글로 알려 주세요.\n\n#로봇 #서비스로봇 #매장로봇 #자영업 #호텔 #로봇스타트업 #로봇뉴스",
+ "caption_threads": "새 투자를 못 받자, 페퍼 개발자의 로봇 회사가 매물로 나왔어요\n\n매장과 호텔에서 손님을 맞게 만든 로봇 미로카이의 회사 엔챈티드 툴스가 청산 절차에 들어갔어요. 새 모델을 내놓은 지 6개월도 안 됐고, 로봇을 들이려는 고객도 있었대요. 새 투자 라운드를 마무리하지 못했어요. 12월 11일까지 회사를 사 갈 곳을 찾아요.\n\n여러분 가게에 손님 맞는 로봇을 들인다면, 무엇부터 확인하시겠어요?",
+ "cover_candidates": [
+  {
+   "photo": "photos/cover_5de593b8c9.jpg",
+   "credit": "참고 사진 Syced · CC0",
+   "query": "restaurant serving robot"
+  },
+  {
+   "photo": "photos/cover_39e582ee1d.jpg",
+   "credit": "참고 사진 MIKI Yoshihito from Sapporo City,Hokkaid · CC BY 2.0",
+   "query": "restaurant serving robot"
+  },
+  {
+   "photo": "photos/cover_41f50dca92.jpg",
+   "credit": "참고 사진 Marc Auledas-Noguera · CC BY-SA 4.0",
+   "query": "restaurant serving robot"
+  },
+  {
+   "photo": "photos/cover_979779081f.jpg",
+   "credit": "참고 사진 Domixlandz Huangoeiw · CC BY-SA 4.0",
+   "query": "restaurant serving robot"
+  },
+  {
+   "photo": "photos/cover_9b79a575ac.jpg",
+   "credit": "참고 사진 Domixlandz Huangoeiw · CC BY-SA 4.0",
+   "query": "restaurant serving robot"
+  },
+  {
+   "photo": "photos/cover_2c663ca10a.jpg",
+   "credit": "참고 사진 Domixlandz Huangoeiw · CC BY-SA 4.0",
+   "query": "restaurant serving robot"
+  }
+ ]
+}
