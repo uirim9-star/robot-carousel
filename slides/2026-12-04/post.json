@@ -1,0 +1,143 @@
+{
+ "no": 40,
+ "source": {
+  "title": "U.S. Air Force to test Agility's Digit humanoid in aircraft inspections",
+  "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+  "outlet": "The Robot Report"
+ },
+ "meta": {
+  "topic": "휴머노이드",
+  "hook": "왜",
+  "photo_cover": true
+ },
+ "facts": [
+  {
+   "ko": "6만 5천 시간",
+   "quote": "The humanoid has completed more than 65,000 hours of real-world operation"
+  },
+  {
+   "ko": "45만 번",
+   "quote": "Asylon has completed more than 450,000 missions"
+  }
+ ],
+ "cards": [
+  {
+   "h1": "물류 현장에서 상자 나르던<br>휴머노이드는 왜<br><em>공군 기지</em>로 갈까요",
+   "sub": [
+    "미 공군 정비 기지에서 휴머노이드 Digit이 드론, 로봇 개와 한 팀으로 항공기 점검을 시험해요"
+   ],
+   "size": "s",
+   "photo_query": "Agility Robotics Digit",
+   "photo_cover": "aircraft inspection hangar",
+   "photo_scene": "air force base hangar",
+   "photo": "photos/cover_ea1d0a17ca.jpg",
+   "credit": "참고 사진 Petty Officer 3rd Class Bryan Mai · Public domain"
+  },
+  {
+   "h1": "<em>6만 5천 시간</em> 일하며<br>주로 상자를 날랐어요",
+   "size": "s",
+   "sub": [
+    "애질리티 로보틱스(Agility Robotics)의 Digit은 지금까지 물류 현장에서만 일했어요. 주로 토트(부품 상자)를 옮겼죠.",
+    "GXO, 토요타 캐나다 공장, 셰플러(Schaeffler) 같은 회사 시설에서 쌓은 시간이에요.",
+    "이번엔 미국 조지아주 로빈스 공군기지의 정비 시설로 가요. 지난달 나스닥에 상장한 뒤 처음 잡은 새 시험 현장이에요."
+   ],
+   "photo_query": "Agility Robotics Digit",
+   "photo_scene": "distribution center conveyor boxes",
+   "photo": "photos/de2f14fbe5.jpg",
+   "credit": "참고 사진 U.S. Department of Agriculture · Public domain"
+  },
+  {
+   "h1": "드론 회사가 딴 계약에<br><em>휴머노이드</em>가 들어갔어요",
+   "size": "s",
+   "sub": [
+    "계약을 딴 건 드론 회사 아실론 로보틱스(Asylon Robotics)예요. 미 공군과 맺은 수백만 달러 규모, 18개월짜리 계약이에요.",
+    "아실론의 드론과 로봇 개는 이미 이 기지에서 항공기 육안 점검을 하고 있어요.",
+    "여러 공군 기지와 민간 현장에서 마친 임무가 45만 번이 넘는대요. 거기에 Digit이 새로 합류하는 거예요."
+   ],
+   "photo_query": "Asylon Robotics drone",
+   "photo_scene": "military aircraft maintenance depot",
+   "photo": "photos/39046272ea.jpg",
+   "credit": "참고 사진 Courtney Landsberger · Public domain"
+  },
+  {
+   "h1": "하늘, 바닥, 손을<br><em>로봇 셋</em>이 나눠 맡아요",
+   "size": "s",
+   "sub": [
+    "아실론 대표 데이먼 헨리(Damon Henry) 말로는 «드론이나 네 발 로봇이 못 하는 세밀한 손일을 Digit이 해 줘요»."
+   ],
+   "rows": [
+    [
+     "드론 Guardian",
+     "하늘에서 살펴요"
+    ],
+    [
+     "로봇 개 DroneDog",
+     "네 발로 바닥을 다녀요"
+    ],
+    [
+     "휴머노이드 Digit",
+     "손으로 하는 세밀한 일을 맡아요"
+    ]
+   ],
+   "photo_query": "Asylon DroneDog quadruped",
+   "photo_scene": "aircraft fuselage inspection",
+   "photo": "photos/84b0f91d67.jpg",
+   "credit": "참고 사진 Lowe , Jet, creator · Public domain"
+  },
+  {
+   "h1": "사람 <em>한 명</em>이<br>로봇 팀 전체를 맡아요",
+   "size": "s",
+   "sub": [
+    "아실론은 계약 기간 동안 Digit을 자사 관제 플랫폼 DroneIQ에 연결해요.",
+    "AI 관리자도 새로 만들어요. 사람 한 명이 드론, 로봇 개, 휴머노이드에 일을 나눠 주게 돕는 프로그램이에요.",
+    "목표는 작업 시간을 최대 50% 줄이는 거예요. 열 시간 걸리던 일이 다섯 시간이 되는 셈이죠."
+   ],
+   "photo_query": "Asylon Robotics",
+   "photo_scene": "drone ground control station",
+   "photo": "photos/210b1c6c6e.jpg",
+   "credit": "참고 사진 Samworthington · CC BY-SA 4.0"
+  },
+  {
+   "h1": "며칠, 몇 주 걸리던 점검을<br><em>몇 시간</em>으로 줄이려 해요",
+   "size": "s",
+   "sub": [
+    "이 시험의 목표는 안전을 높이고, 며칠에서 몇 주 걸리던 항공기 점검을 몇 시간으로 줄이는 거예요.",
+    "애질리티 사장 다니엘 디에즈(Daniel Diez) 말로는 «정비 기지는 사람에 맞춰 지어졌고, 힘든 반복 작업이 많아요».",
+    "비행기는 더 빨리 현장에 돌아가고, 군인은 더 가치 있는 일에 집중할 수 있대요.",
+    "저는 사람에 맞춰 지은 곳이라 사람 모양 로봇을 고른 거라고 봤어요."
+   ],
+   "photo_query": "Warner Robins Air Logistics Complex",
+   "photo_scene": "aircraft maintenance hangar",
+   "photo": "photos/0b0b948232.jpg",
+   "credit": "사진 United States Air Force · Public domain"
+  },
+  {
+   "h1": "사람 한 명은 지휘하고,<br>반복 점검은 <em>로봇 팀</em>이 해요",
+   "size": "s",
+   "sub": [
+    "아직은 18개월짜리 시험이에요. 실제 기지에서 얼마나 줄어드는지는 해 봐야 알아요.",
+    "여러분 일터에도 사람 손이 꼭 필요한 반복 점검이 있나요? 로봇 팀이 생긴다면 뭘 먼저 맡기시겠어요?",
+    "출처 The Robot Report"
+   ]
+  }
+ ],
+ "caption_ig": "주로 상자를 나르며 6만 5천 시간 일한 휴머노이드가, 이번엔 비행기 점검에 나서요\n\n애질리티 로보틱스의 휴머노이드 Digit이 미국 조지아주 로빈스 공군기지 정비 시설에 들어가요. 드론 회사 아실론 로보틱스가 미 공군과 맺은 18개월짜리 계약이에요.\n\n하늘은 드론, 바닥은 로봇 개, 손으로 하는 세밀한 일은 Digit이 맡아요. 사람 한 명이 AI 관리자의 도움으로 이 팀 전체에 일을 나눠 줘요. 목표는 며칠에서 몇 주 걸리던 항공기 점검을 몇 시간으로 줄이는 거예요.\n\n여러분 일터에서 로봇 팀에 맡기고 싶은 반복 점검이 있다면, 어떤 일인가요? 댓글로 알려 주세요.\n\n#로봇 #휴머노이드 #애질리티로보틱스 #Digit #항공정비 #로봇개 #드론 #로봇뉴스",
+ "caption_threads": "물류 현장에서 상자 나르던 휴머노이드는 왜 공군 기지로 갈까요\n\n주로 상자를 나르며 6만 5천 시간 일한 휴머노이드 Digit이 이번엔 미 공군 기지에서 항공기 점검을 시험해요. 드론, 로봇 개와 한 팀이고, 사람 한 명이 AI 관리자의 도움으로 셋에게 일을 나눠 줘요. 며칠에서 몇 주 걸리던 점검을 몇 시간으로 줄이는 게 목표예요.\n\n여러분 일터에서 로봇 팀에 맡기고 싶은 반복 점검은 뭔가요?",
+ "cover_candidates": [
+  {
+   "photo": "photos/cover_129177e531.jpg",
+   "credit": "참고 사진 Master Sgt. Dennis G. Plummer · Public domain",
+   "query": "aircraft inspection hangar"
+  },
+  {
+   "photo": "photos/cover_99a08a8ccf.jpg",
+   "credit": "참고 사진 Official Navy Page from United States of · Public domain",
+   "query": "aircraft inspection hangar"
+  },
+  {
+   "photo": "photos/cover_ea1d0a17ca.jpg",
+   "credit": "참고 사진 Petty Officer 3rd Class Bryan Mai · Public domain",
+   "query": "aircraft inspection hangar"
+  }
+ ]
+}
