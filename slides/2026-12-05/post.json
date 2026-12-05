@@ -1,0 +1,136 @@
+{
+ "no": 41,
+ "source": {
+  "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
+  "url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
+  "outlet": "The Robot Report"
+ },
+ "meta": {
+  "topic": "모델·소프트웨어",
+  "hook": "원인→결과",
+  "photo_cover": true
+ },
+ "facts": [
+  {
+   "ko": "10분",
+   "quote": "train the software on the CB7 Core controller in under 10 minutes"
+  },
+  {
+   "ko": "0.5~0.7mm",
+   "quote": "part-localization repeatability of 0.5 to 0.7 mm when the part is stationary"
+  },
+  {
+   "ko": "2022년",
+   "quote": "It’s why we’ve kept building with UR since 2022"
+  },
+  {
+   "ko": "1년",
+   "quote": "together with UR’s PolyScope X team over the past year"
+  }
+ ],
+ "cards": [
+  {
+   "h1": "로봇 팔의 '눈'이 로봇에 들어가자,<br>옆에 두던 <em>PC 한 대</em>가 사라졌어요",
+   "sub": [
+    "인볼트(Inbolt)의 3D 비전이 유니버설 로봇(Universal Robots) 제어기 안에서 돌아가요"
+   ],
+   "size": "s",
+   "photo_query": "Universal Robots cobot",
+   "photo_cover": "collaborative robot arm screwdriving assembly",
+   "photo_scene": "factory assembly robot arm",
+   "photo": "photos/510a98b1ea.jpg",
+   "credit": "사진 Universal Robots"
+  },
+  {
+   "h1": "부품 도면만 넣으면<br><em>10분 안에</em> 학습이 끝나요",
+   "size": "s",
+   "sub": [
+    "새 부품을 가르치는 데 10분이 안 걸린대요. 유니버설 로봇이 내놓은 수치예요.",
+    "학습용 사진을 모으거나 이름표를 붙이는 작업이 없어요. 부품의 CAD 파일(설계 도면)만 있으면 돼요.",
+    "준비물이 도면 하나로 줄어든 셈이죠."
+   ],
+   "photo_query": "Universal Robots teach pendant",
+   "photo_scene": "CAD design engineering computer",
+   "photo": "photos/54655e97da.jpg",
+   "credit": "사진 Caio.st.oliveira · CC BY-SA 4.0"
+  },
+  {
+   "h1": "부품이 조금 비뚤어져도<br>로봇이 <em>알아서 맞춰요</em>",
+   "size": "s",
+   "sub": [
+    "로봇 손목에 단 3D 카메라가 작업할 부품을 찍어요. 소프트웨어는 도면과 비교해 부품의 위치와 방향을 알아내요.",
+    "그리고 미리 가르쳐 둔 로봇의 경로를 그만큼 옮겨요. 작업할 때마다 매번요.",
+    "책상 위 컵이 조금 옮겨져 있어도 우리는 눈으로 보고 집잖아요. 로봇도 그렇게 하는 거예요.",
+    "그래서 부품을 정확한 자리에 잡아 두는 맞춤 고정 틀이 덜 필요하대요."
+   ]
+  },
+  {
+   "h1": "옆에 두던 PC도,<br>팔 밖의 <em>케이블</em>도 빠졌어요",
+   "size": "s",
+   "sub": [
+    "유니버설 로봇의 앤더스 빌레쇠 벡(Anders Billesø Beck) 부사장 말로는 «추가 장비와 설치 작업이 줄어요»."
+   ],
+   "rows": [
+    [
+     "전에는",
+     "산업용 PC를 따로 뒀어요"
+    ],
+    [
+     "이제는",
+     "로봇 제어기 안에서 돌아가요"
+    ],
+    [
+     "카메라 선",
+     "g시리즈는 팔 안쪽으로 지나가요"
+    ],
+    [
+     "생산 데이터",
+     "공장 안에 남아요"
+    ]
+   ],
+   "photo_query": "Universal Robots controller",
+   "photo_scene": "industrial robot control cabinet",
+   "photo": "photos/e228c35243.jpg",
+   "credit": "사진 Auledas · CC BY-SA 4.0"
+  },
+  {
+   "h1": "어디에 쓰냐고요?<br><em>나사 조이기</em>부터예요",
+   "size": "s",
+   "sub": [
+    "나사 조이기, 기계에 부품 넣고 빼기, 선반에 싣기, 팔레트에서 물건 내리기 같은 일이에요.",
+    "벡 부사장은 전자와 자동차 업계에 특히 맞는다고 봤어요.",
+    "유럽과 북미 제조사들은 이미 이 조합을 생산 현장에서 쓰고 있대요.",
+    "부품 위치를 찾는 오차는 0.5~0.7mm예요. 부품이 멈춰 있을 때 기준이고, 인볼트가 내놓은 수치예요."
+   ],
+   "photo_query": "Universal Robots UR10",
+   "photo_scene": "automobile assembly line",
+   "photo": "photos/6d66d2319c.jpg",
+   "credit": "참고 사진 Siyuwj · CC BY-SA 3.0"
+  },
+  {
+   "h1": "다만 <em>멈춰 있는 부품</em>에<br>맞춘 제품이에요",
+   "size": "s",
+   "sub": [
+    "제자리에 멈춰 있는 부품을 다루는 작업용이에요. 부품이 매번 비슷한 방향으로 들어와야 하고요.",
+    "g시리즈 로봇에서는 바로 돌아가요. CB7 제어기를 단 e시리즈는 카메라를 바깥 케이블로 연결해야 해요.",
+    "인볼트는 2022년부터 유니버설 로봇과 같이 만들어 왔대요. 이번 작업엔 1년이 걸렸고요.",
+    "저는 «장비가 줄었다»가 이번 소식의 핵심이라고 봤어요. 살 것과 설치할 것이 줄면 시작하기가 쉬워지니까요."
+   ],
+   "photo_query": "Universal Robots e-Series",
+   "photo_scene": "machine tending cobot CNC",
+   "photo": "photos/a9e08ecf0e.jpg",
+   "credit": "사진 Mourtyia · CC0"
+  },
+  {
+   "h1": "로봇에 눈을 다는 일에서<br><em>PC와 고정 틀</em>이 줄었어요",
+   "size": "s",
+   "sub": [
+    "대신 부품이 멈춰 있어야 한다는 조건은 그대로예요.",
+    "여러분 일터에 부품 위치가 조금씩 달라서 사람 손으로만 하던 일이 있나요? 로봇 팔에 눈이 달린다면 뭘 먼저 맡기시겠어요?",
+    "출처 The Robot Report"
+   ]
+  }
+ ],
+ "caption_ig": "로봇 팔의 '눈'이 로봇에 들어가자, 옆에 두던 PC 한 대가 사라졌어요\n\n인볼트(Inbolt)의 3D 비전 소프트웨어가 유니버설 로봇의 협동로봇 제어기 안에서 바로 돌아가요. 전에는 로봇 옆에 산업용 PC를 따로 둬야 했어요.\n\n로봇 손목의 카메라가 부품을 찍고, 도면과 비교해 위치를 알아낸 다음 로봇의 경로를 그만큼 옮겨요. 새 부품은 도면만 넣으면 10분 안에 학습이 끝난대요. 다만 멈춰 있는 부품을 다루는 작업용이에요.\n\n여러분 일터에서 로봇 팔에 눈이 달린다면 뭘 먼저 맡기시겠어요? 댓글로 알려 주세요.\n\n#로봇 #협동로봇 #유니버설로봇 #인볼트 #공장자동화 #로봇비전 #제조업 #로봇뉴스",
+ "caption_threads": "로봇 팔의 '눈'이 로봇에 들어가자, 옆에 두던 PC 한 대가 사라졌어요\n\n인볼트의 3D 비전 소프트웨어가 유니버설 로봇 제어기 안에서 바로 돌아가요. 따로 두던 산업용 PC가 빠졌어요. 새 부품은 도면만 넣으면 10분 안에 학습이 끝난대요. 사진을 모으고 이름표를 붙이는 작업이 없어요. 다만 멈춰 있는 부품을 다루는 작업용이에요.\n\n여러분 일터에서 로봇 팔에 눈이 달린다면 뭘 먼저 맡기시겠어요?"
+}
