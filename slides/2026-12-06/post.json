@@ -1,0 +1,120 @@
+{
+ "no": 42,
+ "source": {
+  "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
+  "url": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
+  "outlet": "The Robot Report"
+ },
+ "meta": {
+  "topic": "모델·소프트웨어",
+  "hook": "원인→결과",
+  "photo_cover": true
+ },
+ "facts": [
+  {
+   "ko": "1,220만 달러",
+   "quote": "with $12.2 million in seed funding"
+  }
+ ],
+ "cards": [
+  {
+   "h1": "'불이 꺼진다' 한 줄 적자,<br>로봇 시험이 <em>수십만 번</em> 돌아요",
+   "sub": [
+    "세이프월드(SafeWorld)가 엔비디아(NVIDIA)와 로봇 안전 시험 도구를 내놨어요"
+   ],
+   "size": "s",
+   "photo_query": "SafeWorld robot safety simulation",
+   "photo_cover": "worker walking past mobile robot warehouse",
+   "photo_scene": "warehouse aisle robot",
+   "photo": "photos/3dc7816460.jpg",
+   "credit": "사진 SafeWorld"
+  },
+  {
+   "h1": "실물 시험 몇 번이던 게<br><em>가상 시험 수십만 번</em>이 됐어요",
+   "size": "s",
+   "sub": [
+    "로봇을 들이기 전엔 실제로 몇 번 돌려 보는 게 보통이었대요.",
+    "세이프월드는 같은 확인을 시뮬레이션(컴퓨터 속 가상 공간)에서 수십만 번 해요. 그 결과가 안전 근거로 남고요.",
+    "로봇도 휴대폰처럼 소프트웨어 업데이트를 받아요.",
+    "공동 창업자 딩 자오(Ding Zhao) 카네기멜런대 교수 말로는 업데이트마다 같은 질문이 생겨요. «뭐가 잘못될 수 있고, 어떻게 미리 시험하죠?»"
+   ],
+   "photo_query": "Carnegie Mellon University robotics",
+   "photo_scene": "computer simulation 3D model screen",
+   "photo": "photos/23d7b1d171.jpg",
+   "credit": "사진 Dllu · CC BY-SA 4.0"
+  },
+  {
+   "h1": "시험 문제는<br><em>공장장이</em> 직접 써요",
+   "size": "s",
+   "sub": [
+    "시뮬레이션 엔지니어가 아니어도 돼요. 공장장이나 안전 담당자가 소프트웨어를 새로 내보내기 전마다 로봇을 시험해요.",
+    "위험한 상황을 평범한 영어 문장으로 적으면 돼요. «불이 꺼진다», «작업자가 전속력으로 지나간다» 같은 식이에요.",
+    "카일 웡(Kyle Wong) 대표 말로는 지금은 로봇이 우리 일터에서 어떻게 움직일지 고객이 확인하기 어렵대요.",
+    "그래서 실제로 겪는 상황을 직접 시험하게 한 거예요."
+   ]
+  },
+  {
+   "h1": "사람 곁에서 <em>멈추는지</em><br>점수를 매겨요",
+   "size": "s",
+   "sub": [
+    "공개 벤치마크(누구나 쓰는 시험 점수표)도 내놨어요. 업계 안전 기준과 실제 현장의 위험을 바탕으로 만들었대요.",
+    "지금은 창고, 사무실, 반려동물이 있는 집이 무대예요. 넣을 계획인 항목은 세 가지예요."
+   ],
+   "rows": [
+    [
+     "일",
+     "맡은 일을 끝냈나"
+    ],
+    [
+     "사람",
+     "곁에 있는 사람을 알아봤나"
+    ],
+    [
+     "정지",
+     "제때 잘 멈췄나"
+    ]
+   ],
+   "photo_query": "NVIDIA Isaac Lab",
+   "photo_scene": "dog lying living room home",
+   "photo": "photos/643eee2471.jpg",
+   "credit": "참고 사진 Faith Goble from Kentucky, USA · CC BY 2.0"
+  },
+  {
+   "h1": "로봇 AI가 할 수 있는 일엔<br><em>울타리</em>를 쳐요",
+   "size": "s",
+   "sub": [
+    "요즘 로봇엔 스스로 판단하는 AI 에이전트가 들어가요. 엔비디아의 오픈셸(OpenShell)이 이 AI가 건드릴 파일과 네트워크를 정해 둬요.",
+    "세이프월드는 AI가 그 울타리 안에 잘 머무는지 가상 공간에서 시험해요. 실제 로봇 데이터로 위험한 상황을 여러 갈래로 만들어서요.",
+    "위험한 명령은 막고, 평소 동작은 그대로 하게 둬요."
+   ],
+   "photo_query": "NVIDIA OpenShell",
+   "photo_scene": "server room network cables",
+   "photo": "photos/abbab94bb1.jpg",
+   "credit": "참고 사진 ProjectManhattan · CC BY-SA 3.0"
+  },
+  {
+   "h1": "가상 시험이 실제와 맞는지는<br>아직 <em>맞춰 보는 중</em>이에요",
+   "size": "s",
+   "sub": [
+    "세이프월드는 가상 시험 결과를 믿을 수 있게 하는 방법을 개발하고 있어요. 로봇의 실제 현장 성능과 비교해 맞추는 식이에요.",
+    "회사는 올해 시드 투자 1,220만 달러를 받으며 모습을 드러냈어요. 고객은 공장, 물류, 건설 쪽에 있고 가정용도 일부 있대요.",
+    "저는 '공장장이 직접 시험 문제를 쓴다'가 이번 소식의 핵심이라고 봤어요. 로봇을 매일 마주할 사람이 위험을 가장 잘 아니까요."
+   ],
+   "photo_query": "NVIDIA Isaac Sim",
+   "photo_scene": "construction site excavator",
+   "photo": "photos/a2e93f623e.jpg",
+   "credit": "참고 사진 W.carter · CC BY 4.0"
+  },
+  {
+   "h1": "로봇 안전 시험을<br><em>일터 사람</em>이 직접 하게 됐어요",
+   "size": "s",
+   "sub": [
+    "엔지니어가 아니어도 '이런 일이 생기면?'을 가상 공간에서 수십만 번 돌려 볼 수 있어요.",
+    "여러분 일터나 집에 로봇이 온다면, 어떤 상황부터 시험해 보고 싶으세요?",
+    "출처 The Robot Report"
+   ]
+  }
+ ],
+ "caption_ig": "실물로 몇 번 하던 로봇 안전 시험, 이제 가상으로 수십만 번 돌려요\n\n세이프월드(SafeWorld)가 엔비디아와 로봇 안전 시험 도구를 내놨어요. 공장장이나 안전 담당자가 «불이 꺼진다»처럼 위험한 상황을 문장으로 적으면, 컴퓨터 속 가상 공간에서 그 상황을 수십만 번 시험해요.\n\n로봇이 사람을 알아보고 제때 멈추는지 재는 공개 점수표도 같이 나왔어요. 창고, 사무실, 반려동물이 있는 집이 시험 무대예요. 다만 가상 시험 결과를 실제와 맞춰 보는 방법은 아직 개발 중이래요.\n\n여러분 일터나 집에 로봇이 온다면, 어떤 상황부터 시험해 보고 싶으세요? 댓글로 알려 주세요.\n\n#로봇 #로봇안전 #엔비디아 #세이프월드 #피지컬AI #시뮬레이션 #휴머노이드 #로봇뉴스",
+ "caption_threads": "'불이 꺼진다' 한 줄 적자, 로봇 시험이 수십만 번 돌아요\n\n세이프월드가 엔비디아와 로봇 안전 시험 도구를 내놨어요. 공장장이 위험한 상황을 문장으로 적으면 가상 공간에서 수십만 번 시험해요. 전에는 실물로 몇 번 돌려 보는 게 보통이었대요. 로봇 소프트웨어를 새로 내보낼 때마다 이렇게 확인할 수 있어요.\n\n여러분 일터나 집에 로봇이 온다면, 어떤 상황부터 시험해 보고 싶으세요?"
+}
