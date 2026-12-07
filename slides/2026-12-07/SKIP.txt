@@ -1,0 +1,4 @@
+2026-12-07 발행 안 함.
+이유: collect.py --fresh 96 후보 10건 중 사실 보도인 로봇 기사가 없다.
+- e-con Systems Darsi Ultra: CES 2027 전시 예고·제품 홍보 글(ROUTINE 4단계 «행사 안내, 광고성 글» 제외). source.txt는 판정 근거로 남긴다.
+- 나머지: 팟캐스트(Robot Talk, Intel 인터뷰), 기고(Orbbec, NYU 교수), 영상 모음(Video Friday), 로봇 외 소매 기사(retail-dive 4건).
