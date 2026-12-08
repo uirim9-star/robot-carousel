@@ -1,0 +1,174 @@
+{
+ "no": 43,
+ "source": {
+  "title": "AMD acquires robotics simulation developer Robotec.ai",
+  "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+  "outlet": "The Robot Report"
+ },
+ "meta": {
+  "topic": "투자·상장",
+  "hook": "왜",
+  "photo_cover": true
+ },
+ "facts": [
+  {
+   "ko": "82억 달러",
+   "quote": "The all-stock deal was valued at about $8.2 billion"
+  },
+  {
+   "ko": "3주",
+   "quote": "The announcement comes three weeks after AMD closed its acquisition of World Labs"
+  },
+  {
+   "ko": "9월",
+   "quote": "when it was announced in September"
+  },
+  {
+   "ko": "7월",
+   "quote": "AMD introduced its Kria AI Robotics Developer Platform in July"
+  },
+  {
+   "ko": "2026년 4분기",
+   "quote": "generally available in the fourth quarter of 2026"
+  }
+ ],
+ "cards": [
+  {
+   "h1": "82억 달러 회사 인수 3주 만에,<br>AMD는 왜 <em>가상 시험장</em>을 또 샀을까",
+   "sub": [
+    "칩 회사 AMD가 로봇 시뮬레이션 회사 로보텍(Robotec.ai)을 인수했어요"
+   ],
+   "size": "s",
+   "photo_query": "Robotec.ai robot simulation",
+   "photo_cover": "mobile manipulator robot arm working",
+   "photo_scene": "robotics lab",
+   "photo": "photos/cover_d441496301.jpg",
+   "credit": "참고 사진 Joe Mabel · CC BY-SA 4.0"
+  },
+  {
+   "h1": "82억 달러 인수 3주 뒤,<br>AMD가 <em>또</em> 샀어요",
+   "size": "s",
+   "sub": [
+    "칩 회사 AMD는 9월에 월드랩스(World Labs)를 사기로 했어요. 주식으로 치른 거래였고, 발표 때 가치는 약 82억 달러였어요.",
+    "월드랩스는 페이페이 리(Fei-Fei Li)가 함께 세운 AI 연구 회사예요. 리는 AMD 부사장 겸 수석 과학자가 됐어요.",
+    "그 인수를 끝낸 지 3주 만에 로보텍을 또 샀어요. 이번엔 값을 공개하지 않았어요.",
+    "두 회사 모두 로봇이 연습할 가상 세계를 만들어요."
+   ],
+   "photo_query": "AMD Ryzen processor",
+   "photo_scene": "computer chip wafer",
+   "photo": "photos/2475abc891.jpg",
+   "credit": "사진 Brian Wong · CC BY-SA 2.0"
+  },
+  {
+   "h1": "로봇 두뇌를<br><em>가상 공간</em>에서 먼저 시험해요",
+   "size": "s",
+   "sub": [
+    "로보텍은 폴란드 바르샤바에 있는 로봇 시뮬레이션(컴퓨터 속 가상 시험) 소프트웨어 회사예요.",
+    "로봇이 가상 공간에서 어떻게 움직이는지 미리 볼 수 있어요.",
+    "실제 제어 장치(로봇 두뇌)를 시뮬레이터에 연결할 수도 있어요. 가상 카메라와 센서 신호를 넣으면 두뇌가 어떻게 반응하는지 보여요.",
+    "운전 연수 시뮬레이터를 떠올려 보세요. 도로에 나가기 전에 화면 앞에서 먼저 연습하잖아요."
+   ],
+   "photo_query": "Robotec.ai",
+   "photo_scene": "driving simulator",
+   "photo": "photos/9ea6e92f0a.jpg",
+   "credit": "참고 사진 Ipareja · Public domain"
+  },
+  {
+   "h1": "AMD가 노리는 건<br><em>칩을 고르기 전</em> 시험이에요",
+   "size": "s",
+   "sub": [
+    "AMD는 이 소프트웨어로 로봇 개발팀을 도울 계획이래요. 같은 로봇 프로그램이 AMD 칩마다 어떻게 도는지 비교하게 해요.",
+    "설계를 확정하기 전에요. 노트북을 사기 전에 매장에서 프로그램을 돌려 보는 것과 비슷해요.",
+    "AMD는 7월에 로봇 개발용 플랫폼 크리아(Kria)도 내놨어요. 카메라 영상 처리와 모터 제어를 실시간으로 시험해 볼 수 있어요.",
+    "정식 판매는 2026년 4분기로 잡았대요."
+   ],
+   "photo_query": "AMD Kria",
+   "photo_scene": "circuit board processor",
+   "photo": "photos/408b43e9e4.jpg",
+   "credit": "참고 사진 Chris Whytehead · CC BY-SA 3.0"
+  },
+  {
+   "h1": "가상 창고에서<br>로봇이 <em>막힌 출구</em>를 찾았어요",
+   "size": "s",
+   "sub": [
+    "두 회사는 전에도 같이 일했어요. 로보텍이 AMD, 리퀴드AI(Liquid AI)와 창고 로봇 시연을 만들었거든요.",
+    "로보텍이 가상 창고를 짓고, 팔 달린 이동 로봇을 그 안에 넣었어요. 로봇은 바닥에 쏟아진 것과 막힌 출구를 찾아다녔어요.",
+    "로봇 소프트웨어는 진짜 미니 PC에서 돌았어요. AMD 라이젠 AI 칩이 들어간 컴퓨터예요.",
+    "창고는 가짜, 두뇌는 진짜였어요."
+   ],
+   "photo_query": "AMD Ryzen AI mini PC",
+   "photo_scene": "warehouse interior forklift shelving",
+   "photo": "photos/4213d0b164.jpg",
+   "credit": "참고 사진 Henrysz · CC BY 4.0"
+  },
+  {
+   "h1": "엔비디아가 먼저 온 판에<br>AMD가 <em>두 회사</em>를 샀어요",
+   "size": "s",
+   "sub": [
+    "경쟁사 엔비디아(NVIDIA)는 로봇 소프트웨어를 이미 갖췄어요."
+   ],
+   "rows": [
+    [
+     "아이작 심",
+     "가상 시험, 학습 데이터 만들기"
+    ],
+    [
+     "아이작 랩",
+     "로봇 훈련"
+    ],
+    [
+     "코스모스",
+     "학습 데이터 늘리기"
+    ]
+   ],
+   "photo_query": "NVIDIA Isaac Sim",
+   "photo_scene": "3D city model computer",
+   "photo": "photos/facb5fa16e.jpg",
+   "credit": "참고 사진 AccuCities · CC BY-SA 4.0"
+  },
+  {
+   "h1": "두 회사를 <em>잇는 계획</em>은<br>아직 안 나왔어요",
+   "size": "s",
+   "sub": [
+    "월드랩스의 마블(Marble)은 구글 스트리트뷰 사진을 가상 거리로 바꿔요. AMD는 마블과 로보텍을 합칠 계획을 아직 내놓지 않았어요.",
+    "저는 합쳐지는 날을 지켜볼 만하다고 봤어요. 합쳐지면 가상 시험장을 만들고 실제 칩에서 돌려 보기까지 길이 짧아질 테니까요.",
+    "여러분 가게나 창고를 컴퓨터 속에 똑같이 만들 수 있다면, 로봇에게 뭘 먼저 시켜 보시겠어요?",
+    "출처 The Robot Report"
+   ]
+  }
+ ],
+ "caption_ig": "82억 달러 인수 3주 뒤, AMD가 로봇 가상 시험 회사를 또 샀어요\n\n칩 회사 AMD가 폴란드의 로봇 시뮬레이션 회사 로보텍(Robotec.ai)을 샀어요. 값은 공개하지 않았어요. 3주 전엔 페이페이 리가 함께 세운 월드랩스 인수를 마쳤고요.\n\n로보텍 소프트웨어로는 로봇을 가상 공간에서 먼저 시험해요. AMD는 로봇 개발팀이 설계를 정하기 전에, 같은 프로그램이 AMD 칩마다 어떻게 도는지 비교하게 할 계획이래요.\n\n이 분야엔 엔비디아가 아이작 심 같은 도구로 먼저 와 있어요. AMD는 두 번의 인수로 그 자리를 넓혔어요.\n\n여러분 가게나 창고를 컴퓨터 속에 똑같이 만들 수 있다면, 로봇에게 뭘 먼저 시켜 보시겠어요? 댓글로 알려 주세요.\n\n#로봇 #AMD #엔비디아 #시뮬레이션 #피지컬AI #월드랩스 #반도체 #로봇뉴스",
+ "caption_threads": "82억 달러 회사 인수 3주 만에, AMD는 왜 가상 시험장을 또 샀을까\n\n칩 회사 AMD가 로봇 시뮬레이션 회사 로보텍을 샀어요. 3주 전 약 82억 달러짜리 월드랩스 인수를 마친 데 이어서요. 로보텍 소프트웨어로는 같은 로봇 프로그램이 AMD 칩마다 어떻게 도는지, 설계를 정하기 전에 가상 공간에서 비교해 볼 수 있어요. 엔비디아가 먼저 와 있는 자리를 AMD가 넓히고 있어요.\n\n여러분 가게나 창고를 컴퓨터 속에 똑같이 만들 수 있다면, 로봇에게 뭘 먼저 시켜 보시겠어요?",
+ "cover_candidates": [
+  {
+   "photo": "photos/cover_bf3c013107.jpg",
+   "credit": "참고 사진 Askeuhd · CC BY-SA 4.0",
+   "query": "mobile manipulator robot arm working"
+  },
+  {
+   "photo": "photos/cover_3b043f588d.jpg",
+   "credit": "참고 사진 Saiphani02 · CC BY-SA 4.0",
+   "query": "robotics lab"
+  },
+  {
+   "photo": "photos/cover_594e6b714c.jpg",
+   "credit": "참고 사진 AraqiX · CC BY-SA 4.0",
+   "query": "robotics lab"
+  },
+  {
+   "photo": "photos/cover_f4f2b74844.jpg",
+   "credit": "참고 사진 Joe Mabel · CC BY-SA 4.0",
+   "query": "robotics lab"
+  },
+  {
+   "photo": "photos/cover_d441496301.jpg",
+   "credit": "참고 사진 Joe Mabel · CC BY-SA 4.0",
+   "query": "robotics lab"
+  },
+  {
+   "photo": "photos/cover_e45080fafe.jpg",
+   "credit": "참고 사진 Yamit29 · CC BY-SA 4.0",
+   "query": "robotics lab"
+  }
+ ]
+}
