@@ -1,0 +1,130 @@
+{
+ "no": 44,
+ "source": {
+  "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+  "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+  "outlet": "TechCrunch"
+ },
+ "meta": {
+  "topic": "모델·소프트웨어",
+  "hook": "왜",
+  "photo_cover": true
+ },
+ "facts": [
+  {
+   "ko": "6~12개월",
+   "quote": "existing automation takes six to twelve months to install"
+  },
+  {
+   "ko": "6개월",
+   "quote": "it took very brilliant engineers six months just to get that simulation correct"
+  },
+  {
+   "ko": "1,200만 달러",
+   "quote": "closed a $12 million seed round in July"
+  },
+  {
+   "ko": "7월",
+   "quote": "closed a $12 million seed round in July"
+  },
+  {
+   "ko": "RM-1",
+   "quote": "its first foundation model, RM-1"
+  }
+ ],
+ "cards": [
+  {
+   "h1": "공장 로봇 설치에 6~12개월,<br>엔비디아 출신들은 왜 <em>짧은 시범</em>에 걸었을까",
+   "sub": [
+    "엔비디아 출신 연구자들이 함께 세운 리플렉션 로보틱스(Reflection Robotics)가 첫 로봇 모델 RM-1을 공개했어요"
+   ],
+   "size": "s",
+   "photo_query": "Reflection Robotics RM-1",
+   "photo_cover": "robot arm screwing circuit board assembly",
+   "photo_scene": "electronics factory assembly line",
+   "photo": "photos/b2b82280f8.jpg",
+   "credit": "사진 PhotoYari / Reflection Robotics"
+  },
+  {
+   "h1": "새 일을 가르치는 데<br><em>6~12개월</em>이 걸려요",
+   "size": "s",
+   "sub": [
+    "지금 공장 자동화는 설치에 6~12개월이 걸린대요. 비용은 수백만 달러고요.",
+    "공장 라인은 고객이 바뀔 때마다 자주 바뀌어요. 그때마다 로봇도 새 작업이나 새 순서를 익혀야 해요.",
+    "투자자 말로는 «로봇을 새 일에 투입하는 과정이 제조업에선 아주 중요한 경제적 가치»래요.",
+    "이 기간을 줄이는 게 리플렉션이 노리는 자리예요."
+   ],
+   "photo_query": "industrial robot arm factory",
+   "photo_scene": "factory automation line",
+   "photo": "photos/4213d0b164.jpg",
+   "credit": "사진 Henrysz · CC BY 4.0"
+  },
+  {
+   "h1": "짧은 시범 한 번 보고<br><em>나사 조이기</em>를 배워요",
+   "size": "s",
+   "sub": [
+    "RM-1은 이미 공장에 있는 로봇 팔 수백만 대에서 돌아가도록 만든 모델이에요.",
+    "공동 창업자 아르살란 무사비안(Arsalan Mousavian) 말로는, 짧은 시범만 보고도 분류하기와 나사 조이기를 안정적으로 배운대요.",
+    "TechCrunch가 본 영상에선 로봇 팔 여러 대가 한 라인에서 같이 일했어요. 아두이노 회로 기판을 방열 케이스에 넣고 나사로 고정했죠.",
+    "신입 직원에게 한 번 보여 주고 «이렇게 해요» 하는 것과 비슷해요."
+   ],
+   "photo_query": "Arduino circuit board",
+   "photo_scene": "robot arm screwdriver assembly",
+   "photo": "photos/2a18424f70.jpg",
+   "credit": "사진 SimonWaldherr · CC BY-SA 4.0"
+  },
+  {
+   "h1": "나사 하나 시뮬레이션에<br><em>6개월</em>이 걸렸대요",
+   "size": "s",
+   "sub": [
+    "다른 로봇 스타트업들은 컴퓨터 속 가상 연습(시뮬레이션)에 많이 기대요. 무사비안은 이 방식을 의심해요.",
+    "엔비디아에 있을 때 겪은 일 때문이래요. 너트를 나사에 끼우는 장면 하나를 뛰어난 엔지니어들이 6개월 걸려 겨우 제대로 흉내 냈대요.",
+    "그래서 실제 영상으로 학습시켜요. 학습 데이터는 수만 시간 분량 영상인데, 이 분야에선 적은 편이에요.",
+    "적은 데이터에서 더 많이 배우는 학습법이 핵심이래요."
+   ],
+   "photo_query": "nut and bolt",
+   "photo_scene": "computer simulation engineering workstation",
+   "photo": "photos/e3a3bab3a1.jpg",
+   "credit": "사진 Obviously (original autohor) · CC BY-SA 4.0"
+  },
+  {
+   "h1": "새 로봇을 파는 게 아니라<br><em>있는 로봇 팔</em>에 얹어요",
+   "size": "s",
+   "sub": [
+    "리플렉션은 로봇 몸체까지 직접 만들지 않아요. 여러 회사 로봇 팔에서 모델이 잘 돌게 하는 데 집중해요.",
+    "공장은 직원들이 관리해 온 로봇 브랜드를 선호하는 일이 많대요. 팔 끝 도구(엔드 이펙터)를 직접 맞춰 쓰는 곳도 있고요.",
+    "대신 로봇 팔에 다는 전용 카메라를 직접 설계했어요. 이 카메라 덕에 밀리미터보다 작은 오차로 움직인대요.",
+    "지금은 대형 제조사 몇 곳과 실제 생산 라인에 모델을 올리는 중이에요."
+   ],
+   "photo_query": "robot end effector gripper",
+   "photo_scene": "robot arm production line factory",
+   "photo": "photos/a2fd17a024.jpg",
+   "credit": "사진 Roman211911 · CC BY-SA 4.0"
+  },
+  {
+   "h1": "투자자는 <em>좁은 모델</em>에<br>돈을 걸었어요",
+   "size": "s",
+   "sub": [
+    "리플렉션은 7월에 시드 투자 1,200만 달러를 받았어요. 코타 캐피털(Cota Capital)과 퓨전 펀드(Fusion Fund)가 함께 이끌었어요.",
+    "코타 창업자 바비 야즈다니(Bobby Yazdani)는 «월드 모델 이야기를 들고 오면 피한다»고 했어요. 기술이 아직 그만큼 무르익지 않았다고 봐서래요.",
+    "대신 한 가지 일을 아주 정밀하게 하는 좁은 모델에 관심이 많대요.",
+    "회사를 알리지 말고 먼저 앞서 나가라고 조언했대요. 그래서 조용히 만들다 이제 공개한 거예요."
+   ],
+   "photo_query": "SMT pick and place machine",
+   "photo_scene": "printed circuit board production line",
+   "photo": "photos/16d5c446f2.jpg",
+   "credit": "사진 Peripitus · CC BY-SA 3.0"
+  },
+  {
+   "h1": "이번 이야기의 핵심은<br><em>배우는 속도</em>예요",
+   "sub": [
+    "저는 이번 이야기를 로봇이 얼마나 똑똑한지보다, 새 일을 얼마나 빨리 배우는지의 문제로 봤어요.",
+    "다만 리플렉션은 그 방법을 아직 자세히 공개하지 않았어요. 실제 라인에서 낸 결과도 더 지켜봐야 해요.",
+    "여러분 일터에 로봇 팔이 한 대 있다면, 시범 한 번으로 무엇부터 가르쳐 보시겠어요?",
+    "출처 TechCrunch"
+   ]
+  }
+ ],
+ "caption_ig": "공장 로봇 설치에 6~12개월, 엔비디아 출신들은 왜 짧은 시범에 걸었을까\n\n공장 자동화를 새로 설치하면 6~12개월이 걸린대요. 비용은 수백만 달러고요. 라인이 바뀔 때마다 로봇도 새 일을 익혀야 해요.\n\n엔비디아 출신 연구자들이 세운 리플렉션 로보틱스가 첫 모델 RM-1을 공개했어요. 짧은 시범만 보고 분류하기와 나사 조이기를 배운대요. 새 로봇을 파는 대신 공장에 있던 로봇 팔에 얹어 쓰게 만들었어요.\n\n나사 하나를 시뮬레이션으로 흉내 내는 데 6개월이 걸린 경험 때문에, 가상 연습 대신 실제 영상으로 학습시켰대요.\n\n여러분 일터에 로봇 팔이 한 대 있다면, 시범 한 번으로 무엇부터 가르쳐 보시겠어요? 댓글로 알려 주세요.\n\n#로봇 #피지컬AI #로봇팔 #공장자동화 #제조업 #엔비디아 #스타트업 #로봇뉴스",
+ "caption_threads": "공장 로봇 설치에 6~12개월, 엔비디아 출신들은 왜 짧은 시범에 걸었을까\n\n공장 자동화는 설치에 6~12개월, 비용은 수백만 달러가 든대요. 리플렉션 로보틱스의 첫 모델 RM-1은 짧은 시범만 보고 나사 조이기 같은 일을 배운대요. 공장에 이미 있는 로봇 팔에 얹어 쓰는 방식이에요. 새 일을 가르치는 시간을 줄이는 게 이 회사가 노리는 자리예요.\n\n여러분 일터에 로봇 팔이 한 대 있다면, 시범 한 번으로 무엇부터 가르쳐 보시겠어요?"
+}

@@ -41,3 +41,4 @@ https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-
 https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/
 https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/
 https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/
+https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/
