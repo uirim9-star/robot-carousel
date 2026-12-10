@@ -42,3 +42,4 @@ https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-c
 https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/
 https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/
 https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/
+https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/

@@ -1,0 +1,157 @@
+{
+ "no": 45,
+ "source": {
+  "title": "Burro's mobile robots finding new fields of work",
+  "url": "https://www.therobotreport.com/burro-mobile-robots-finding-new-fields-of-work/",
+  "outlet": "The Robot Report"
+ },
+ "meta": {
+  "topic": "자영업·중소기업",
+  "hook": "왜",
+  "photo_cover": true
+ },
+ "facts": [
+  {
+   "ko": "3천만 달러",
+   "quote": "after closing a $30 million Series C round"
+  },
+  {
+   "ko": "6년",
+   "quote": "Over the past six years, it has built a fleet of more than 800 robots"
+  },
+  {
+   "ko": "1년 전",
+   "quote": "dealers now account for roughly 65% to 70% of sales, up from the previous year"
+  }
+ ],
+ "cards": [
+  {
+   "h1": "3천만 달러 투자받은 농장 로봇 회사는 왜<br><em>대리점</em>을 늘릴까",
+   "sub": [
+    "짐 나르는 로봇을 만드는 버로(Burro)가 시리즈 C로 3천만 달러를 모았어요"
+   ],
+   "size": "s",
+   "photo_query": "Burro Grande robot",
+   "photo_cover": "harvest workers carrying crates",
+   "photo_scene": "grape harvest crates",
+   "photo": "photos/cover_2e2f1ca881.jpg",
+   "credit": "참고 사진 USDAgov · Public domain"
+  },
+  {
+   "h1": "로봇 판매의 <em>65~70%</em>,<br>대리점에서 나가요",
+   "size": "s",
+   "sub": [
+    "버로 로봇은 대부분 대리점을 거쳐 팔려요. 대리점 판매 비중은 약 65~70%예요. 1년 전보다 늘었대요.",
+    "대표 찰리 앤더슨(Charlie Anderson) 말로는 «우리는 직접 판매가 아니라 대리점 체계를 만들고 있어요.»",
+    "새로 받은 돈 일부도 대리점을 늘리는 데 쓸 계획이래요. 지점이 여러 곳인 대리점 그룹과 계약하면 손님을 더 만날 수 있다고 봤어요."
+   ],
+   "photo_query": "Burro autonomous robot",
+   "photo_scene": "farm equipment dealership",
+   "photo": "photos/46e271cda6.jpg",
+   "credit": "참고 사진 Bahnfrend · CC BY-SA 4.0"
+  },
+  {
+   "h1": "농부는 <em>수리와 부품</em>을<br>동네 대리점에 맡겨요",
+   "size": "s",
+   "sub": [
+    "앤더슨 대표는 농부와 재배 농가에 닿는 길로 대리점을 꼽았어요. 농가는 가까운 수리와 부품을 대리점에 기대거든요.",
+    "차를 떠올려 보세요. 고장 나면 회사 본사보다 가까운 정비소부터 찾잖아요.",
+    "대표 말로는 대리점은 1년 내내 팔 수 있는 물건 하나를 들여놓고 싶어 해요. 쓰던 걸 받고 새 걸로 바꿔 줄 수 있고, 중고 시세도 좋은 물건이요."
+   ],
+   "photo_query": "Burro robot orchard",
+   "photo_scene": "mechanic workshop tools",
+   "photo": "photos/c4e10a8114.jpg",
+   "credit": "참고 사진 Shixart1985 · CC BY 2.0"
+  },
+  {
+   "h1": "작은 건 <em>문 하나</em>로<br>드나들어요",
+   "size": "s",
+   "sub": [
+    "버로 로봇은 두 가지예요. 둘 다 짐을 싣고 다녀요."
+   ],
+   "rows": [
+    [
+     "작은 모델",
+     "5마력, 외바퀴 수레만큼"
+    ],
+    [
+     "버로 그란데",
+     "15마력과 44마력, 팔레트만큼"
+    ]
+   ],
+   "photo_query": "Burro Grande robot",
+   "photo_scene": "wheelbarrow garden",
+   "photo": "photos/3bc1e986a0.jpg",
+   "credit": "참고 사진 David Thomsen · CC BY-SA 4.0"
+  },
+  {
+   "h1": "포도밭에서 시작해<br>이제 <em>농장 밖</em>에서도 일해요",
+   "size": "s",
+   "sub": [
+    "버로는 2017년 미국 필라델피아에서 생겼어요. 지난 6년 동안 로봇 800대 넘게 현장에 보냈어요. 포도밭, 과수원, 묘목장, 베리 농장이에요.",
+    "요즘은 기차 차량기지, 교통 고깔 공장, 자동차 보관 주차장에도 들어가요.",
+    "대표 말로는 «이제 우리는 농업 로봇 회사가 아니에요.»"
+   ],
+   "photo_query": "Burro robot vineyard",
+   "photo_scene": "vineyard",
+   "photo": "photos/4c9d2569f2.jpg",
+   "credit": "참고 사진 Christian Ferrer · CC BY 4.0"
+  },
+  {
+   "h1": "현장이 늘자,<br><em>컴퓨터 속 시험</em>이 필요해졌어요",
+   "size": "s",
+   "sub": [
+    "현장이 이렇게 다양해지자 실제 현장에서만 시험하기가 어려워졌대요. 대표 말로는 «시뮬레이션으로 해야 해요.»",
+    "그래서 2027년에 엔지니어를 늘려 시뮬레이션(컴퓨터 속 가상 시험) 도구를 키울 계획이에요. 새 현장에 더 빨리 들어가려고요.",
+    "유럽 진출도 2027년 말로 잡았어요. 영국, 독일, 프랑스, 이탈리아, 스페인, 포르투갈이 대상이에요. 그래서 유럽 인증(CE)을 먼저 챙기고 있대요."
+   ],
+   "photo_query": "Burro robot simulation",
+   "photo_scene": "rail yard train depot",
+   "photo": "photos/0be449e6bb.jpg",
+   "credit": "참고 사진 DimiTalen · CC0"
+  },
+  {
+   "h1": "버로는 로봇 파는 길을<br><em>동네 대리점</em>에 맡겼어요",
+   "size": "s",
+   "sub": [
+    "저는 이 기사를 로봇 기술보다 로봇을 사는 방식의 이야기로 봤어요. 가까운 곳에서 사고, 고치고, 쓰던 건 중고로 넘기는 방식이요.",
+    "여러분 가게 근처 대리점에 짐 나르는 로봇이 있다면, 어떤 일부터 맡겨 보시겠어요?",
+    "출처 The Robot Report"
+   ]
+  }
+ ],
+ "caption_ig": "농장 로봇 판매의 65~70%가 대리점에서 나와요. 회사는 대리점을 더 늘린대요\n\n짐 나르는 농장 로봇을 만드는 버로(Burro)가 3천만 달러를 모았어요. 이 돈 일부로 대리점을 늘릴 계획이래요. 대표 말로는 «직접 판매가 아니라 대리점 체계를 만들고 있어요.»\n\n이유는 농가가 수리와 부품을 가까운 대리점에 기대기 때문이에요. 작은 모델은 외바퀴 수레만큼, 큰 모델은 팔레트만큼 싣고 다녀요.\n\n지금은 포도밭과 과수원을 넘어 기차 차량기지, 자동차 보관 주차장에서도 일해요. 2027년 말엔 유럽으로 갈 계획이에요.\n\n여러분 가게 근처 대리점에 짐 나르는 로봇이 있다면, 어떤 일부터 맡겨 보시겠어요? 댓글로 알려 주세요.\n\n#로봇 #농업로봇 #자영업 #중소기업 #물류로봇 #스마트농업 #피지컬AI #로봇뉴스",
+ "caption_threads": "3천만 달러 투자받은 농장 로봇 회사는 왜 대리점을 늘릴까\n\n짐 나르는 로봇을 만드는 버로(Burro)는 판매의 약 65~70%가 대리점에서 나와요. 1년 전보다 늘었대요. 농가가 수리와 부품을 가까운 대리점에 기대기 때문이에요. 새로 모은 돈 일부도 대리점을 늘리는 데 쓸 계획이래요.\n\n여러분 가게 근처 대리점에 짐 나르는 로봇이 있다면, 어떤 일부터 맡겨 보시겠어요?",
+ "cover_candidates": [
+  {
+   "photo": "photos/cover_33bdeb3c8b.jpg",
+   "credit": "참고 사진 USDAgov · Public domain",
+   "query": "harvest workers carrying crates"
+  },
+  {
+   "photo": "photos/cover_decd0b8631.jpg",
+   "credit": "참고 사진 USDAgov · Public domain",
+   "query": "harvest workers carrying crates"
+  },
+  {
+   "photo": "photos/cover_dc75836bb7.jpg",
+   "credit": "참고 사진 USDAgov · Public domain",
+   "query": "harvest workers carrying crates"
+  },
+  {
+   "photo": "photos/cover_cc5fe1bf02.jpg",
+   "credit": "참고 사진 USDAgov · Public domain",
+   "query": "harvest workers carrying crates"
+  },
+  {
+   "photo": "photos/cover_c6da7f0a56.jpg",
+   "credit": "참고 사진 USDAgov · Public domain",
+   "query": "harvest workers carrying crates"
+  },
+  {
+   "photo": "photos/cover_2e2f1ca881.jpg",
+   "credit": "참고 사진 USDAgov · Public domain",
+   "query": "harvest workers carrying crates"
+  }
+ ]
+}
