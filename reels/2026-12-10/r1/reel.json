@@ -1,0 +1,14 @@
+{
+ "id": "2612.14151",
+ "title": "From a Rider's Manual to Riding Like a Pro: Skill-Retaining Reinforcement Learning for a Humanoid on a Self-Balancing Wheel",
+ "page": "https://aliarb.github.io/humanoid-ride/",
+ "meta": {"topic": "휴머노이드", "where": "시뮬레이션"},
+ "hook": ["외바퀴에 올라탄 휴머노이드", "회전 0번에서 87% 이상"],
+ "clips": [
+  {"video": "v2.mp4", "start": 0, "end": 24.4, "speed": 1.5, "label": "시뮬레이션"},
+  {"video": "v0.mp4", "start": 0, "end": 20, "speed": 2, "label": "시뮬레이션"}
+ ],
+ "caption_ig": "설명서 몇 줄로 시작한 휴머노이드가 혼자 균형을 잡는 외바퀴를 타요. 설명서대로만 할 땐 회전을 한 번도 못 했는데, 연습 뒤엔 87% 이상 성공했어요.\n\n휴머노이드가 외바퀴 보드 위에서 원 세 개를 차례로 도는 장면이에요. 로봇은 바퀴에 명령을 내리지 않아요. 몸을 앞으로 기울여서 가고, 엉덩이를 비틀어서 방향을 틀어요. 사람이 외바퀴를 배우는 방식 그대로예요.\n\n방법: 연구진은 «기울이면 간다, 엉덩이를 비틀면 돈다, 브레이크는 일찍» 같은 설명서 규칙을 손으로 기본 제어기에 옮겼어요. 그 위에 강화학습 정책이 보정을 더해요. 정책은 앞서 익힌 기술을 새 시험 에피소드에서 다시 통과할 때만 더 큰 권한을 받아요. 새 기술을 배우다 옛 기술을 잊지 않게 하는 장치예요.\n\n결과(MuJoCo 시뮬레이션, 학습 실행 한 번): 설명서 제어기만으로는 앞 방향 회전을 한 번도 끝내지 못했어요. 연습 뒤에는 바닥 마찰을 바꿔 가며 시험해도 회전 성공률 87% 이상, 다각형 코스 성공률 90% 이상이었어요. 다시 학습하지 않고 길찾기 층만 얹자 처음 보는 미로와 공원 코스 성공률이 17%에서 91%로 올랐어요.\n\n한계: 결과는 전부 시뮬레이션이고 실제 로봇 시험은 없어요. 학습 실행도 설정마다 한 번뿐이에요. 저자들이 내세운 «옛 기술 유지» 검사는 이번 논문에서 아직 돌리지 않았고, 시뮬레이션에서 발바닥을 보드에 붙여 두었어요.\n\n영상: 프로젝트 페이지의 시뮬레이션 영상을 1.5배속과 2배속으로 줄였어요.\n\n논문: From a Rider's Manual to Riding Like a Pro: Skill-Retaining Reinforcement Learning for a Humanoid on a Self-Balancing Wheel\n저자: Aliasghar Arab, Farshad Khorrami (뉴욕대)\narXiv: https://arxiv.org/abs/2612.14151\n영상 출처: 프로젝트 페이지 https://aliarb.github.io/humanoid-ride/ (시뮬레이션 영상)\n\n#로봇 #휴머노이드 #강화학습 #논문리뷰 #오늘의로봇",
+ "caption_threads": "설명서 몇 줄로 시작한 휴머노이드가 혼자 균형을 잡는 외바퀴를 타요. 설명서대로만 할 땐 회전을 한 번도 못 했는데, 연습 뒤엔 87% 이상 성공했어요.\n\n몸을 기울여 가고 엉덩이를 비틀어 도는 방식이에요. 길찾기 층을 얹자 처음 보는 코스 성공률이 17%에서 91%로 올랐어요.\n\n한계: 전부 시뮬레이션 결과예요.\n\n논문(뉴욕대): https://arxiv.org/abs/2612.14151",
+ "facts": []
+}

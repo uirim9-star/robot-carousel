@@ -1,5 +1,7 @@
 # robot-carousel
 
+**2026-12-10부터 논문 릴스로 교체.** 밤 22:00 PC 루틴(`ROUTINE_REELS.md`)이 arXiv 로봇 논문 10편을 릴스로 만들고(`papers.py` → `reel.py fetch/render/check/upload`, 영상은 GitHub Release), Actions(`reels.yml`)가 09~22시에 1편씩 Buffer로 올린다(`publish_reel.py`). 아래 캐러셀 설명은 이전 방식이며 `publish.yml`은 손으로만 돈다.
+
 해외 로봇 뉴스 1건을 매일 한국어 캐러셀(7장)로 만들어 인스타그램·스레드에 자동 발행한다.
 디자인은 창업기자단 EP04 카드뉴스(2026-10-13)를 그대로 옮겼다.
 

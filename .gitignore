@@ -4,3 +4,12 @@ __pycache__/
 data/local.log
 slides/*/cards.html
 slides/*/source.txt
+reels/*/*/raw/
+reels/*/*/seg/
+reels/*/*/*.mp4
+reels/*/*/source.txt
+reels/*/*/*.txt.tmp
+reels/*/*/brand.txt
+reels/*/*/credit.txt
+reels/*/*/hook*.txt
+reels/*/*/label*.txt

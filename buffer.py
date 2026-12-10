@@ -27,23 +27,61 @@ def gql(query, **variables):
 def channels():
     """{'instagram': 채널id, 'threads': 채널id}. config.json의 channels에 적힌 계정 이름만 쓴다 —
     같은 Buffer에 다른 용도의 계정(vibe_bizmaker 등)이 함께 연결돼 있어서다."""
+    return find()[1]
+
+
+def find():
+    """(채널이 든 조직 id, {'instagram': 채널id, ...}). 영상 업로드에 조직 id가 필요하다."""
     want = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "config.json"), encoding="utf-8"))["channels"]
-    out = {}
+    out, org_id = {}, None
     for org in gql("query { account { organizations { id } } }")["account"]["organizations"]:
         for c in gql("query($o: OrganizationId!) { channels(input: {organizationId: $o}) { id name service } }",
                      o=org["id"])["channels"]:
             if c["service"] in SERVICES and c["name"] == want.get(c["service"]):
                 out.setdefault(c["service"], c["id"])
-    return out
+                org_id = org_id or org["id"]
+    return org_id, out
 
 
-def create(channel_id, service, text, urls):
+def upload_url(url, name, org_id):
+    """공개 주소의 영상을 Buffer 저장소로 가져오게 하고 asset id를 돌려준다 (키에 assets:write 범위가 필요하다).
+    developers.buffer.com/guides/hosting-media.html «Upload from a URL»: 200 = 도착, 202 = 아직 받는 중."""
+    key = os.environ["BUFFER_API_KEY"].strip("\ufeff \r\n")
+    req = urllib.request.Request("https://uploads.buffer.com/uploads/url", method="POST",
+                                 data=json.dumps({"url": url, "metadata": {"name": name, "organizationId": org_id}}).encode(),
+                                 headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json", "Prefer": "wait=30"})
+    try:
+        with urllib.request.urlopen(req, timeout=90) as r:
+            return json.loads(r.read())["id"]
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"Buffer 업로드 {e.code}: {e.read().decode()[:300]}") from None
+
+
+def wait_asset(asset_id, org_id):
+    """asset이 ready가 될 때까지 5초부터 두 배씩, 최대 60초 간격으로 묻는다 (문서의 권장 간격)."""
+    import time
+    delay = 5
+    for _ in range(8):
+        time.sleep(delay)
+        edges = gql(f'query {{ assets(input: {{organizationId: "{org_id}", ids: ["{asset_id}"]}}) '
+                    '{ edges { node { id status } } } }')["assets"]["edges"]
+        st = edges[0]["node"]["status"] if edges else "missing"
+        if st == "ready":
+            return
+        if st in ("failed", "missing"):
+            raise RuntimeError(f"Buffer asset {asset_id}: {st}")
+        delay = min(delay * 2, 60)
+    raise RuntimeError(f"Buffer asset {asset_id}: 시간 안에 준비되지 않음")
+
+
+def create(channel_id, service, text, urls=(), video_id=None):
     """이미지 여러 장 = 캐러셀(인스타는 type을 post로 두면 여러 장이 캐러셀이 된다 — carousel 값은 거부됨).
-    바로 발행(shareNow)한다 — 예약은 Actions의 cron이 맡는다."""
+    video_id를 주면 영상 한 편(인스타는 릴스). 바로 발행(shareNow)한다 — 예약은 Actions의 cron이 맡는다."""
+    assets = [{"video": {"id": video_id}}] if video_id else [{"image": {"url": u}} for u in urls]
     inp = {"channelId": channel_id, "text": text, "mode": "shareNow", "schedulingType": "automatic",
-           "needsApproval": False, "assets": [{"image": {"url": u}} for u in urls]}
+           "needsApproval": False, "assets": assets}
     if service == "instagram":  # AI가 쓴 글이라 인스타 «AI 정보» 표시를 켠다
-        inp["metadata"] = {"instagram": {"type": "post", "shouldShareToFeed": True, "isAiGenerated": True}}
+        inp["metadata"] = {"instagram": {"type": "reel" if video_id else "post", "shouldShareToFeed": True, "isAiGenerated": True}}
     d = gql("""mutation($i: CreatePostInput!) { createPost(input: $i) {
               ... on PostActionSuccess { post { id } }
               ... on MutationError { message } } }""", i=inp)["createPost"]
