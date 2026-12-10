@@ -1,0 +1,16 @@
+{
+ "id": "2612.14470",
+ "title": "Hierarchical Central Pattern Generators for Zero-Shot Multi-Task Transfer of Evolved Morphologies and Controllers",
+ "page": "https://www.youtube.com/watch?v=Ms0vFOrgaI0",
+ "meta": {"topic": "진화 로봇", "where": "실제 로봇과 시뮬레이션"},
+ "hook": ["공 쫓는 모듈 로봇", "걷기 제어기 하나로 과제 9개"],
+ "clips": [
+  {"video": "v0.mp4", "start": 83.0, "end": 87.3, "speed": 1, "label": "실제 로봇"},
+  {"video": "v0.mp4", "start": 87.6, "end": 92.2, "speed": 1, "label": "실제 로봇"},
+  {"video": "v0.mp4", "start": 8.4, "end": 28.0, "speed": 2, "label": "시뮬레이션"},
+  {"video": "v0.mp4", "start": 37.0, "end": 46.0, "speed": 1, "label": "시뮬레이션, 20배속"}
+ ],
+ "caption_ig": "블록을 이어 만든 모듈 로봇이 카메라로 주황색 공을 찾아 쫓아가요. 앞으로 걷기만 배운 제어기 하나에 맨 위 층만 바꿔 과제 9개를 다시 학습 없이 풀게 했어요.\n\n영상 앞부분은 실제 로봇이에요. 3D 프린터로 뽑은 블록과 모터로 만든 거미 모양 로봇이 사람과 공놀이를 해요. 이어서 같은 구조를 얹은 Unitree Go1이 사람이 게임패드로 내린 방향 명령을 따라 개구리처럼 뛰어요. 뒷부분은 시뮬레이션에서 몸과 제어기가 함께 진화하는 장면과 여러 과제를 푸는 장면이에요. 진화로 만든 로봇은 보통 앞으로 걷기 한 가지만 풀어요. 몸과 제어기를 함께 찾는 계산이 비싸서예요.\n\n방법: 아래층은 CPG(중앙 패턴 생성기, 리듬을 만들어 관절을 움직이는 회로)예요. 앞으로 걷기만 학습해요. 가운데 층은 숫자 두 개로 한쪽 관절을 눌러 방향을 틀고, 앞뒤 속도를 정해요. 맨 위 층이 과제마다 이 두 숫자를 정해요. 몸과 걷기 제어기는 그대로 두고 맨 위 층만 바꿔 길 따라가기, 장애물 피하기, 공 가져오기, 짐 나르기, 주차를 해요.\n\n결과(MuJoCo 시뮬레이션, 진화 실험 10번): 10번 중 9번에서 나온 로봇이 주차와 일부 짐 나르기를 빼고 모든 과제를 해냈어요. 한 번은 성공률 11%로 거의 쓸 수 없었어요. 관절 범위를 줄인 Unitree Go1 모델은 과제의 75%를 해냈어요.\n\n한계: 실제 로봇 결과는 저자들이 정성적 증거라고 밝힌 시연이고, 시행 횟수와 성공률이 없어요. 몸이 좌우 대칭인 로봇에서만 잘 작동해요. 맨 위 층 정책은 과제마다 사람이 직접 짰어요. 실제 로봇은 방향이 틀어져서 수동 조종 때 사람이 방향 명령으로 보정했어요.\n\n영상: 저자 유튜브 요약 영상이에요. 실제 로봇 장면은 원래 속도, 진화 장면은 2배속이에요. 과제 장면은 원본에 표시된 20배속 그대로예요.\n\n논문: Hierarchical Central Pattern Generators for Zero-Shot Multi-Task Transfer of Evolved Morphologies and Controllers\n저자: Kevin Godin-Dubois, Anna V. Kononova, Anil Yaman (논문에 기관 표기 없음)\narXiv: https://arxiv.org/abs/2612.14470\n영상 출처: 저자 유튜브 요약 영상 https://www.youtube.com/watch?v=Ms0vFOrgaI0 (실제 로봇, 시뮬레이션 영상)\n\n#로봇 #진화로봇 #보행로봇 #논문리뷰 #오늘의로봇",
+ "caption_threads": "블록을 이어 만든 모듈 로봇이 카메라로 주황색 공을 찾아 쫓아가요. 앞으로 걷기만 배운 제어기 하나에 맨 위 층만 바꿔 과제 9개를 다시 학습 없이 풀게 했어요.\n\n시뮬레이션 진화 실험 10번 중 9번에서 나온 로봇이 주차와 일부 짐 나르기를 빼고 모든 과제를 해냈어요.\n\n한계: 실제 로봇은 시연뿐이고 성공률 숫자가 없어요.\n\n논문(Godin-Dubois 외): https://arxiv.org/abs/2612.14470",
+ "facts": []
+}

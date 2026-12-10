@@ -1,0 +1,24 @@
+{
+ "id": "2612.14348",
+ "title": "Balanced Population Evolution for Coordinated Teamplay in Multi-Agent Robot Soccer",
+ "published": "Thu, 10 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://aplumcat.github.io/balanced-population-evolution-website/"
+ ],
+ "videos": [
+  "https://aplumcat.github.io/balanced-population-evolution-website/videos/g1/3v3-passsequence.mp4",
+  "https://aplumcat.github.io/balanced-population-evolution-website/videos/g1/3v3-passsequence-mobile.mp4",
+  "https://aplumcat.github.io/balanced-population-evolution-website/videos/q1/hero-3v3.mp4",
+  "https://aplumcat.github.io/balanced-population-evolution-website/videos/g1/marladona-ours-vs-FXP.mp4",
+  "https://aplumcat.github.io/balanced-population-evolution-website/videos/g1/marladona-ours-vs-sp.mp4",
+  "https://aplumcat.github.io/balanced-population-evolution-website/videos/q1-skills/dribble.mp4",
+  "https://aplumcat.github.io/balanced-population-evolution-website/videos/q1-skills/kick.mp4",
+  "https://aplumcat.github.io/balanced-population-evolution-website/videos/q1-skills/smooth-transition.mp4",
+  "https://aplumcat.github.io/balanced-population-evolution-website/videos/g1/locomotion.mp4",
+  "https://aplumcat.github.io/balanced-population-evolution-website/videos/g1/dribble.mp4",
+  "https://aplumcat.github.io/balanced-population-evolution-website/videos/g1/smooth-transition.mp4",
+  "https://aplumcat.github.io/balanced-population-evolution-website/videos/g1/curriculum-marl.mp4"
+ ],
+ "authors": "Jiayi Zhao, Haitong He, Kangyu Huang, Pucheng Shao, Jianfeng Liao, Zhongyu Li, Zike Yan",
+ "summary": "Multi-agent robot soccer is a challenging mixed cooperative-competitive game, combining long-horizon decision making, complex physical interactions, and complex coordination strategies. Such a setting exhibits substantial non-transitivity, making population-based training a promising approach for effective multi-agent reinforcement learning (MARL). Fictitious Cross-Play (FXP) combines continuous policy learning with counter-policy training to overcome suboptimal team strategies in methods based on self-play (SP) while alleviating the high cost of iteratively training best responses (BRs). However, in robot soccer, with its high-dimensional control and large joint action spaces, we observe that FXP can stagnate in overly conservative play, while growing populations incur increasing evaluation costs. We propose FXP*, a variant of FXP with balanced population evolution that combines empirical dominance pruning with an additive sampling floor to maintain exposure to moderately challenging opponents that can provide useful training signals while reducing payoff evaluation costs. We further introduce causal message aggregation (CMA) to leverage teammate information for better team performance. The framework is instantiated with a hierarchical policy that combines high-level teamplay with pretrained low-level skills. We evaluate the proposed method in wheeled robot soccer, where it outperforms all compared methods in direct competition, with ablation studies supporting the contribution of each component. We further demonstrate teamplay with mid-sized and small-sized humanoids up to 3v3 matches, where the learned policies exhibit emergent coordination behaviours including passing, division of labour, and tactical off-ball movement. More complex teamplay behaviours are showcased on our project page: https://aplumcat.github.io/balanced-population-evolution-website/"
+}

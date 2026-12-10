@@ -1,0 +1,1 @@
+2612.14271 FreeGround: 로봇 영상 4개는 프로젝트 페이지가 «Animations for illustrative purposes only (not a simulation on model outputs)»라고 밝힌 연출 애니메이션이고, 논문에 로봇 실험이 없다.

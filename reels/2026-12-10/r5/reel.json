@@ -1,0 +1,15 @@
+{
+ "id": "2612.15470",
+ "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+ "page": "https://manifoldai-research.github.io/phycoder/",
+ "meta": {"topic": "모델·소프트웨어", "where": "시뮬레이션"},
+ "hook": ["스도쿠 푸는 로봇 팔의 두뇌", "GPU 시간 10분의 1 이하"],
+ "clips": [
+  {"video": "v1.mp4", "start": 0, "end": 35, "speed": 2, "label": "실제 로봇"},
+  {"video": "v0.mp4", "start": 0, "end": 25, "speed": 2, "label": "실제 로봇"},
+  {"video": "v2.mp4", "start": 0, "end": 37, "speed": 2, "label": "실제 로봇"}
+ ],
+ "caption_ig": "로봇 팔이 스도쿠와 틱택토를 풀어요. 이 모델은 시뮬레이션 학습에서 성공률을 8.1%에서 75.0%까지 올렸고, GPU 시간은 비교 모델의 10분의 1도 안 썼어요.\n\n영상 속 로봇 팔은 판을 보고 빈칸에 맞는 숫자 말을 집어 옮겨요. 규칙을 따지는 추론과 물체를 집는 동작을 한 모델이 함께 해야 해서 어려워요.\n\n방법: Phycoder는 범용 시각언어모델(VLM, 그림과 글을 함께 다루는 모델)이 먼저 생각을 적고, 로봇 팔의 움직임을 코드처럼 짧은 동작 묶음으로 내보내게 해요. 기존 방식은 지난 화면과 생각을 전부 이어 붙여서 입력이 256k 토큰 한도까지 길어졌어요. Phycoder는 지금 화면과 직전 동작의 실행 결과만 보고 다음 동작을 정해요. 시범 데이터 없이 시뮬레이터가 주는 성공, 실패 신호만으로 강화학습했어요.\n\n결과(시뮬레이션, LIBERO 40개 과제): Qwen3.8-27B 기본 모델에서 출발해 성공률이 8.1%에서 75.0%가 됐어요. 비교 모델 PEAR는 74.4%까지 H100 GPU 33k시간을 썼고, Phycoder는 3.1k시간을 썼어요. 학습 때 못 본 조건을 섞은 LIBERO-Plus에서는 72.5%로 PEAR(62.2%)보다 높았어요.\n\n한계: 논문의 숫자는 전부 시뮬레이션 결과예요. 영상 속 실제 로봇 시연은 본문에 성공률이 나오지 않고, 저자가 따로 밝힌 한계 단락도 없어요. LIBERO 성공률은 75.0%와 74.4%로 PEAR와 차이가 작고, 앞선 점은 계산량이에요.\n\n영상: 프로젝트 페이지의 실제 로봇 영상(스도쿠, 틱택토, 숫자 퍼즐)을 2배속으로 줄였어요.\n\n논문: Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use\n저자: Xvyuan Liu, Honglin Zhang 외 22명 (칭화대, Manifold AI 등)\narXiv: https://arxiv.org/abs/2612.15470\n영상 출처: 프로젝트 페이지 https://manifoldai-research.github.io/phycoder/ (실제 로봇 영상)\n\n#로봇 #로봇팔 #강화학습 #논문리뷰 #오늘의로봇",
+ "caption_threads": "로봇 팔이 스도쿠와 틱택토를 풀어요. 이 모델은 시뮬레이션 학습에서 성공률을 8.1%에서 75.0%까지 올렸고, GPU 시간은 비교 모델의 10분의 1도 안 썼어요.\n\n결과: LIBERO 시뮬레이션 75.0%로 PEAR(74.4%)와 비슷하고, H100 GPU 시간은 33k에서 3.1k로 줄었어요.\n\n한계: 숫자는 전부 시뮬레이션 결과이고, 실제 로봇 시연의 성공률은 논문에 없어요.\n\n논문(칭화대 등): https://arxiv.org/abs/2612.15470",
+ "facts": []
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2612.14348",
+ "title": "Balanced Population Evolution for Coordinated Teamplay in Multi-Agent Robot Soccer",
+ "page": "https://aplumcat.github.io/balanced-population-evolution-website/",
+ "meta": {"topic": "휴머노이드", "where": "시뮬레이션"},
+ "hook": ["휴머노이드끼리 3대3 축구", "56.8% 승, 32.4% 패"],
+ "clips": [
+  {"video": "v2.mp4", "start": 0, "end": 14.0, "speed": 1, "label": "시뮬레이션 (QYRO Q1)"},
+  {"video": "v0.mp4", "start": 0, "end": 14.6, "speed": 1, "label": "시뮬레이션 (Unitree G1)"},
+  {"video": "v6.mp4", "start": 0, "end": 14.4, "speed": 2, "label": "시뮬레이션 (QYRO Q1)"}
+ ],
+ "caption_ig": "휴머노이드 로봇 세 대씩 두 팀이 축구를 해요. 패스를 가르친 적이 없는데 서로 공을 주고받고, 기존 학습법 팀과 붙으면 56.8%를 이겼어요.\n\n화면은 MuJoCo 시뮬레이션 속 Unitree G1과 QYRO Q1 휴머노이드예요. 한 선수가 공을 몰면 다른 선수는 빈 공간으로 뛰어가고, 패스를 받아 슛을 해요. 온몸으로 균형을 잡으면서 팀 전술까지 맞춰야 해서 어려워요.\n\n방법: 걷기, 드리블, 킥 세 가지 기본 기술을 먼저 따로 학습해 고정하고, 그 위에서 팀 전략을 다중 에이전트 강화학습으로 배워요. 상대 정책을 여럿 모아 두고 번갈아 붙이는 기존 방식(FXP)은 로봇 축구에서 지지 않는 데만 매달리는 소극적 플레이에 갇혔어요. 연구진은 확실히 밀리는 상대를 후보에서 빼고, 적당히 어려운 상대가 계속 뽑히도록 최소 확률을 둔 FXP*를 만들었어요. 팀원 정보를 모아 쓰는 메시지 장치(CMA)도 더했어요.\n\n결과(시뮬레이션, Unitree G1, 3대3까지): 같은 G1끼리 붙였을 때 기존 방식(MAPPO+FSP)을 상대로 56.8% 이기고 32.4% 졌어요. 바퀴 로봇 축구(시뮬레이션, 3대3 1,024경기)에서는 기존 FXP를 더 학습할수록 같은 상대에게 승률이 14.6%에서 0.2%로 떨어지고 무승부가 95.9%로 늘었어요. 새 방법은 같은 상대에게 42.5%를 이겼어요.\n\n한계: 전부 MuJoCo 시뮬레이션 결과이고 실제 로봇 경기는 없어요. 저자들은 기본 기술의 종류가 적고, 팀원끼리 주고받는 신호를 해석하기 어렵다고 밝혔어요. 휴머노이드 실험은 계산 비용 때문에 승률 비교만 했고, 바퀴 로봇에서 한 세부 실험은 반복하지 않았어요.\n\n영상: 프로젝트 페이지의 시뮬레이션 영상이에요. 마지막 킥 장면은 2배속으로 줄였어요.\n\n논문: Balanced Population Evolution for Coordinated Teamplay in Multi-Agent Robot Soccer\n저자: Jiayi Zhao, Haitong He 외 5명 (홍콩중문대, QYRO 등)\narXiv: https://arxiv.org/abs/2612.14348\n영상 출처: 프로젝트 페이지 https://aplumcat.github.io/balanced-population-evolution-website/ (시뮬레이션 영상)\n\n#로봇 #휴머노이드 #로봇축구 #논문리뷰 #오늘의로봇",
+ "caption_threads": "휴머노이드 로봇 세 대씩 두 팀이 축구를 해요. 패스를 가르친 적이 없는데 서로 공을 주고받고, 기존 학습법 팀과 붙으면 56.8%를 이겼어요.\n\n결과: G1 휴머노이드 시뮬레이션에서 기존 방식(MAPPO+FSP) 상대로 56.8% 승, 32.4% 패였어요.\n\n한계: 전부 시뮬레이션 결과이고 실제 로봇 경기는 없어요.\n\n논문(홍콩중문대 등): https://arxiv.org/abs/2612.14348",
+ "facts": []
+}

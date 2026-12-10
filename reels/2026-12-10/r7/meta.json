@@ -1,0 +1,13 @@
+{
+ "id": "2612.15093",
+ "title": "RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding",
+ "published": "Thu, 10 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://robolive-latent2target.github.io/"
+ ],
+ "videos": [
+  "https://robolive-latent2target.github.io/assets/video/robolive_overview.mp4"
+ ],
+ "authors": "Bingxuan Li, Yizhuo Wu, Siqi Song, Rui Yang, Tong Zhang, Huan Zhang",
+ "summary": "General-purpose vision-language models (VLMs) enable robots to follow novel instructions without task-specific policy training, yet existing VLM-based agentic robots frameworks or robot use agents are too slow for dynamic environments, because they pause to generate code or invoke tools. Motivated by the hypothesis that the frozen VLM's internal attention already encodes rich spatial and action information, we present Latent2Target, a control interface that reads continuous action targets directly from VLM latents. The lightweight probe extracts these targets from attention maps after the prefill, requiring neither token decoding nor external perception models. The trained probe with Latent2Target localizes targets more accurately than decoded bounding boxes, decoded points, and VLM-assisted SAM~3, while running 17 times faster than decoded boxes. Built around Latent2Target, we develop RoboLive to leverage the VLM to compose compact motion blocks into task-specific plans, executed by a multi-rate harness that decouples event-driven composition, continuous latent grounding, and 20\\,Hz control. On LIBERO-PRO evaluated without pausing the simulator, \\SystemName{} succeeds 6 times faster than the strongest robot use agent baseline, and achieves the highest success rate at every time budget. On a real-time benchmark for grasping moving objects, RoboLive succeeds where all baselines fail, and it transfers zero-shot to a real robot without retraining."
+}

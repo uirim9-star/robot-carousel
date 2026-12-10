@@ -1,0 +1,19 @@
+{
+ "id": "2612.15470",
+ "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+ "published": "Thu, 10 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://manifoldai-research.github.io/phycoder/"
+ ],
+ "videos": [
+  "https://manifoldai-research.github.io/phycoder/assets/real-tictactoe-clean.mp4",
+  "https://manifoldai-research.github.io/phycoder/assets/real-sudoku-clean.mp4",
+  "https://manifoldai-research.github.io/phycoder/assets/real-puzzle-clean.mp4",
+  "https://manifoldai-research.github.io/phycoder/assets/sim-cube-place-continuous.mp4",
+  "https://manifoldai-research.github.io/phycoder/assets/sim-red-mug-place-continuous.mp4",
+  "https://manifoldai-research.github.io/phycoder/assets/sim-can-place-continuous.mp4",
+  "https://manifoldai-research.github.io/phycoder/assets/sim-white-mug-place-continuous.mp4"
+ ],
+ "authors": "Xvyuan Liu, Honglin Zhang, Zhiheng Zheng, Zhaolu Wang, Zhuohang Li, Jingbo Xu, Yuwei Du, Jianjie Fang, Xin Zhang, Rongze Tang, Wentao Jiang, Zinuo Zhang, Changxi Wen, Xinchang Zhang, Zekai Chen, Lihong Wang, Liangwei Qin, Yiping Ma, Shuohang Zhang, Haisheng Su, Fengli Xu, Chen Gao, Wei Wu, Yong Li",
+ "summary": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillation pipelines rely on closed-source teachers and external 3D tools that sacrifice native reasoning. We trace this bottleneck to two root causes: conflating per-turn deliberation depth with cross-turn transcript length, and applying single-state text RL across branching physical trajectories. We present Phycoder, a physical coding model trained directly from binary simulation rewards via SPARK, our efficient robot-use RL framework. Inside a constant Markov state of live RGB views and verified physical receipts, Phycoder compiles scene understanding into executable 6-DoF motion chunks while preserving native <think>, optimized by SPARK through state-aligned credit assignment, balanced thought-action gradients, and frontier self-replay with zero demonstrations, zero 3D tools, and zero manual curricula. Trained from the Qwen3.8-27B base model across all 40 LIBERO tasks from Step 0, Phycoder surpasses PEAR at 75.0% versus 74.4% in 3.1k H100 GPU-hours, using over 10x less compute, 6.8x fewer interaction rounds, and zero context overflow. It further reaches 72.5% zero-shot on LIBERO-Plus, leading PEAR by 10.3 percentage points overall and doubling initial-state robustness to 80.0%."
+}

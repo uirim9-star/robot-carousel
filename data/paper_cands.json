@@ -31,26 +31,6 @@
   "summary": "Vision-language-action (VLA) models have shown strong performance in robotic manipulation, but their performance can degrade when camera viewpoints and object poses differ from those encountered during training. Existing VLAs enhance spatial perception through multi-view fusion or explicit geometric representations, yet often cannot effectively model the relative geometry between visual observations and the robot's end-effector or integrate this geometry into action generation. To address this limitation, we propose Gaia-VLA, a hierarchical VLA framework with Visual-Action Spatial Guidance. Gaia-VLA transforms spatial geometric embeddings corresponding to external-view image regions into the end-effector coordinate frame, with global task semantics extracted by a vision-language model (VLM). With a task-guided geometry-aware attention mechanism, the model jointly fuses global task semantics, explicit visual-action geometric representations, and local observations for low-level action generation. This builds an explicit spatial bridge between high-level task understanding and local action execution. We evaluate Gaia-VLA on robosuite, ManiSkill, LIBERO-Spatial, and a real robotic platform. Across three simulation benchmarks, Gaia-VLA achieves the highest average success rates among the compared baselines under all three out-of-distribution settings. Under jointly unseen object and camera poses, Gaia-VLA achieves an average success rate of 59.3%, outperforming the representative geometry-aware VLA baseline and a large-scale VLA model by 7.3% and 14.3%, respectively."
  },
  {
-  "id": "2612.14151",
-  "title": "From a Rider's Manual to Riding Like a Pro: Skill-Retaining Reinforcement Learning for a Humanoid on a Self-Balancing Wheel",
-  "published": "Thu, 10 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://aliarb.github.io/humanoid-ride/"
-  ],
-  "videos": [
-   "https://aliarb.github.io/humanoid-ride/static/videos/polygon_sideways.mp4",
-   "https://aliarb.github.io/humanoid-ride/static/videos/prior_fails.mp4",
-   "https://aliarb.github.io/humanoid-ride/static/videos/polygon.mp4",
-   "https://aliarb.github.io/humanoid-ride/static/videos/posture_forced.mp4",
-   "https://aliarb.github.io/humanoid-ride/static/videos/posture_quarter.mp4",
-   "https://aliarb.github.io/humanoid-ride/static/videos/no_lean.mp4",
-   "https://aliarb.github.io/humanoid-ride/static/videos/stop_then_turn.mp4",
-   "https://aliarb.github.io/humanoid-ride/static/videos/no_prior.mp4"
-  ],
-  "authors": "Aliasghar Arab, Farshad Khorrami",
-  "summary": "Can a humanoid learn to ride a self-balancing wheel the way a person does: from a few vague rules in a manual, through supervised practice, to riding like a pro? The rider never commands the wheel; it leans to move and twists its hips to turn. We write the manual as goal and failure predicates, a safe set, and sign rules, and pose each new skill as a constrained problem: improve it while every earlier skill keeps its certificate. Earned-Authority Apprenticeship gives a residual policy more authority over a manual-based prior one tier at a time and keeps a checkpoint only when fresh episodes certify the earlier skills; we prove that kept checkpoints retain them with probability at least $1-\\delta$. In MuJoCo, practice turns a prior that completes no turn into a rider with at least 87% turn and 90% polygon success, a navigation layer added without retraining raises held-out maze and park success from 17% to 91%, and with an earned posture schedule the rider keeps a quarter of the pro crouch, finishing 9 of 10 polygons without a fall, but does not hold half of it. The retention filter has not yet been run, and all results are single-seed simulation. Videos and interactive demonstrations are at https://aliarb.github.io/humanoid-ride/."
- },
- {
   "id": "2612.14276",
   "title": "TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands",
   "published": "Thu, 10 Dec 2026 00:00:00 -0500",
@@ -330,5 +310,20 @@
   ],
   "authors": "Seunghun Baek, Minjae Lee, Won Hwa Kim",
   "summary": "Pretrained vision-language-action models (VLAs) heavily rely on wrist views that may be unavailable at deployment. We introduce RayWrist, a learned adapter that completes missing wrist features while keeping the pretrained visual encoder and policy frozen. Robot-camera geometry selects a tool-centered crop to expose local interaction cues and organizes its features in a tool-frame grid. A learned readout aggregates spatial evidence along wrist-camera rays to complete the policy's native wrist tokens. Deployment uses retained RGB observations, robot state, and camera calibration, without depth sensing or additional cameras. Since pretrained weights stay unchanged, the same policy can handle both full-view and missing-wrist settings by enabling adapters only as needed. With full-view conditioning alignment during adapter training, RayWrist exceeds native fine-tuning on LIBERO without wrist RGB by 7.7pp and 5.15pp for $\\pi_{0.5}$ and GR00T N1.7, respectively. Experiments on RoboTwin 2.0 and a bimanual real robot further demonstrate effective adaptation to wrist-view loss. Beyond adaptation, jointly training RayWrist with the policy also improves head-camera-only learning on RoboCasa."
+ },
+ {
+  "id": "2612.14840",
+  "title": "DUO: Detailing Unknown Objects via Active Mapping on Online Semantic Gaussian Splatting",
+  "published": "Thu, 10 Dec 2026 00:00:00 -0500",
+  "pages": [
+   "https://rvp-group.github.io/duo-detailing-unknown-objects/"
+  ],
+  "videos": [
+   "https://rvp-group.github.io/duo-detailing-unknown-objects/static/video/hero.mp4?v=6",
+   "https://rvp-group.github.io/duo-detailing-unknown-objects/static/video/flythrough.mp4?v=5",
+   "https://rvp-group.github.io/duo-detailing-unknown-objects/static/video/supplementary.mp4?v=1"
+  ],
+  "authors": "Valerio Spagnoli, Lorenzo De Rebotti, Emanuele Giacomini, Giorgio Grisetti, Luca Di Giammarino",
+  "summary": "Active mapping decides how a camera should move to reconstruct an unknown environment with a limited number of views. Existing methods value all the surfaces of the environment in the same way and end the flight regardless of how well the details of the scene and its objects have been observed. A flight can thus end with the environment covered and its objects still coarse or under-reconstructed. We propose DUO, an object-centric active mapping framework that maps the objects in detail without sacrificing the quality of the environment. DUO plans on a semantic 3D Gaussian Splatting map optimized online from the RGB-D frames. The object classes stored in this map guide the choice of the next best view. Unlike the surface coverage gain, which values a surface only until it is first observed, we value what a view still adds to each object, so the camera keeps seeking closer views and new directions until the object is complete. The quality reached on each class also decides when the flight ends. Since existing protocols evaluate unknown environments only as a whole, we also propose an object-level protocol with dedicated test views around each object. On Replica and Matterport3D, DUO reconstructs scenes and objects better than state-of-the-art active semantic mapping systems, with a fraction of their views. Project page: https://rvp-group.github.io/duo-detailing-unknown-objects/"
  }
 ]
