@@ -163,7 +163,8 @@ def render(R):
 
 
 def digest(R):
-    return hashlib.sha256(io.open(os.path.join(R, "reel.json"), "rb").read()).hexdigest()[:16]
+    # 줄바꿈을 맞춘 뒤 잰다: Windows 작업본(CRLF)과 Actions 체크아웃(LF)의 지문이 같아야 한다
+    return hashlib.sha256(io.open(os.path.join(R, "reel.json"), "rb").read().replace(b"\r\n", b"\n")).hexdigest()[:16]
 
 
 def check(R):
