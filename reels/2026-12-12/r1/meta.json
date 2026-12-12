@@ -1,0 +1,22 @@
+{
+ "id": "2612.16256",
+ "title": "GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior",
+ "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://lzrbit.github.io/GeoAlign-WAM/"
+ ],
+ "videos": [
+  "https://lzrbit.github.io/GeoAlign-WAM/assets/real-stack-cup.mp4",
+  "https://lzrbit.github.io/GeoAlign-WAM/assets/real-color-match.mp4",
+  "https://lzrbit.github.io/GeoAlign-WAM/assets/real-pick-cup.mp4",
+  "https://lzrbit.github.io/GeoAlign-WAM/assets/libero.mp4",
+  "https://lzrbit.github.io/GeoAlign-WAM/assets/viewpoint.mp4",
+  "https://lzrbit.github.io/GeoAlign-WAM/assets/occlusion.mp4",
+  "https://lzrbit.github.io/GeoAlign-WAM/assets/libero-cloud.mp4",
+  "https://lzrbit.github.io/GeoAlign-WAM/assets/viewpoint-cloud.mp4",
+  "https://lzrbit.github.io/GeoAlign-WAM/assets/occlusion-cloud.mp4",
+  "https://lzrbit.github.io/GeoAlign-WAM/assets/imagination.mp4"
+ ],
+ "authors": "Zirui Li, Yujie Yan, Zhi Hou, Runjia Tan, Lei Yang, Yangang Ren, Ziwei Liu, Chen Lv",
+ "summary": "Video foundation models provide temporal priors for robot manipulation, but plausible image prediction does not explicitly constrain the relationship between scene geometry and Cartesian control. Image pixels identify viewing rays rather than unique metric locations, whereas end-effector commands must resolve spatial relationships in the robot workspace. We present GeoAlign-WAM, a geometry-aware world action model that combines a pretrained video prior with pixel-aligned pointmaps in the robot base frame. RGB and pointmap features are encoded into compatible latent grids and concatenated along the spatial width dimension to jointly represent appearance, three-dimensional structure, and temporal evolution. An action expert predicts executable action chunks from the current multimodal context. A lightweight convolutional head reads the predicted future latent to produce an auxiliary action chunk, and a symmetric geometry-action alignment loss penalizes disagreement between the two predictions. Structured attention prevents the action branch from accessing future tokens, allowing the future-generation branch and auxiliary head to be removed at deployment. GeoAlign-WAM achieves 97.4% success on LIBERO, 81.0% on LIBERO-Plus, 83.1% on LIBERO-Occ, and 84.0% across three real-robot tasks. Compared with Fast WAM, mean success increases by 11.9 percentage points under occlusion and 13.3 points on the real robot. LIBERO-Plus results show substantial gains under camera shifts, although weaknesses remain under some language and lighting perturbations. Project page: https://lzrbit.github.io/GeoAlign-WAM/"
+}

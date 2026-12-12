@@ -1,0 +1,24 @@
+{
+ "id": "2612.17166",
+ "title": "What Can My Robot Do? Revealing Policy Modes through Guided Diffusion for Shared Autonomy",
+ "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://compass-hri.github.io/"
+ ],
+ "videos": [
+  "https://compass-hri.github.io/static/videos/overview.mp4",
+  "https://compass-hri.github.io/static/videos/teaser-mode0-cleanup.mp4",
+  "https://compass-hri.github.io/static/videos/teaser-mode1-serve-milk.mp4",
+  "https://compass-hri.github.io/static/videos/teaser-mode2-serve-cookie.mp4",
+  "https://compass-hri.github.io/static/videos/teaser-mode3-wait.mp4",
+  "https://compass-hri.github.io/static/videos/steering_SnackPack.mp4",
+  "https://compass-hri.github.io/static/videos/COMPASS_SnackPack.mp4",
+  "https://compass-hri.github.io/static/videos/outcomes_compass.mp4",
+  "https://compass-hri.github.io/static/videos/step_decision_points.mp4",
+  "https://compass-hri.github.io/static/videos/itps_pass_through.mp4",
+  "https://compass-hri.github.io/static/videos/itps_ood.mp4",
+  "https://compass-hri.github.io/static/videos/recover_milk.mp4"
+ ],
+ "authors": "Y. Isabel Liu, Abraham George, Dong-Ki Kim, Rumi Loghmani, Shayegan Omidshafiei, Tom Silver, Mohamed Kari",
+ "summary": "Diffusion policies for shared autonomy enable robot operators to communicate their manipulation intent with motion guidance. However, in this established paradigm, information flows only in one direction: from the operator to the robotic system. The operator's steering signal can be ineffective or accidentally steer the robot out of distribution. In this paper, we aim to invert the flow of information such that the robot communicates its action capabilities to the user first. To this end, we propose COMPASS, a shared-autonomy system which provides previews of distinct behaviors the robot can perform in the current context, and subsequently enables the operator to select among them to express intent. COMPASS represents a behavior by its outcome, the task-relevant configuration it will reach in the near future. COMPASS uncovers the available behavior modes by repelling successive denoising samples from those already found. Throughout, the policy's weights remain unchanged. On three long-horizon bimanual tasks with a Unitree G1 robot, we show that COMPASS follows the operator's intent in more than 80% of episodes. Compared with policy steering baselines, it doubles success rate while cutting operator interactions from 8-14 to 2-6 inputs and the out-of-distribution rate from 8-34% to 0-2%. Compared with alternative sampling and clustering techniques, it uncovers more true and rare modes from the policy, without fabricating spurious ones. These results suggest that shared autonomy benefits from showing the operator what the robot can do before asking what it should do. Project page: https://compass-hri.github.io/"
+}

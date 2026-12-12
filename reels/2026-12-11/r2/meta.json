@@ -1,0 +1,11 @@
+{
+ "id": "2612.16671",
+ "title": "BriLL: Bridging the Perception Gap in LiDAR Height Maps for Humanoid Locomotion",
+ "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+ "pages": [],
+ "videos": [
+  "https://www.youtube.com/watch?v=Fq-KC2Ob_04"
+ ],
+ "authors": "Yiwen Wang, Sicen Li, Xikun Liu, Ruiqi Yu, Linqiang Zheng, Chao Li, Jun Wu, Qiuguo Zhu",
+ "summary": "Humanoid robots require reliable terrain perception when traversing complex terrains such as stairs, high platforms, and gaps. Light detection and ranging (LiDAR) height maps can provide structured terrain information, but point cloud noise, occlusion, and odometry drift cause real-world height maps to deviate from simulation inputs, degrading foot-placement accuracy and locomotion stability. To this end, we propose BriLL, a perceptive locomotion framework for humanoids that combines a Height-Reference-Invariant Terrain Representation with onboard mapping. We subtract the map mean to remove uniform vertical offsets. An encoder fuses the resulting height map with proprioceptive observation history to produce a terrain representation for the policy. During training, a decoder reconstructs the noise-free height map from this representation. The onboard mapping pipeline fuses point clouds from multiple frames, combining tread-structure-guided completion with high-frequency pose alignment to improve the geometric quality of the height map. In simulation, the average success rate across the five terrain classes approaches that of the ideal-map reference. We deploy a single policy zero-shot on a full-size humanoid robot, achieving stable traversal of diverse terrains as well as reliable locomotion under challenging conditions such as water puddles and low light at night."
+}

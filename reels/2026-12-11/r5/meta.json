@@ -1,0 +1,24 @@
+{
+ "id": "2612.16334",
+ "title": "STARFlow Policy: Learning Robot Actions with Normalizing Flows",
+ "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://starflow-policy.github.io/"
+ ],
+ "videos": [
+  "https://starflow-policy.github.io/static/supplementary/media/heroes/teaser-tiles-wide.mp4",
+  "https://starflow-policy.github.io/static/supplementary/media/heroes/teaser-tiles-mobile.mp4",
+  "https://starflow-policy.github.io/static/images/action-sampling-1560p.mp4?v=sampling-avc2",
+  "https://starflow-policy.github.io/static/images/action-sampling-1040p.mp4?v=sampling-avc2",
+  "https://starflow-policy.github.io/static/images/action-sampling-plan-1560p.mp4?v=sampling-avc2",
+  "https://starflow-policy.github.io/static/images/action-sampling-plan-1040p.mp4?v=sampling-avc2",
+  "https://starflow-policy.github.io/static/supplementary/media/video/mug-rack-03.mp4?v=4k16x60v2",
+  "https://starflow-policy.github.io/static/supplementary/media/video/mug-rack-04.mp4?v=4k16x60v2",
+  "https://starflow-policy.github.io/static/supplementary/media/video/mug-rack-05.mp4?v=4k16x60v2",
+  "https://starflow-policy.github.io/static/supplementary/media/video/mug-rack-07.mp4?v=4k16x60v2",
+  "https://starflow-policy.github.io/static/supplementary/media/video/cup-cabinet-upright-01.mp4?v=4k16x60v2",
+  "https://starflow-policy.github.io/static/supplementary/media/video/cup-cabinet-upright-02.mp4?v=4k16x60v2"
+ ],
+ "authors": "Ruichen Deng, Mutian Tong, Qinyu Zhao, Wanxi Dong, Yong-Hyun Park, Liang Zheng, Lingjie Liu, Jiatao Gu",
+ "summary": "We introduce STARFlow Policy, a generative model that uses autoregressive normalizing flows to learn the joint distribution of a robot's next several continuous actions given its observations and task. Building on recent advances in TARFlow-based image generation, we model each action chunk with invertible Transformer blocks that alternate between forward and reverse temporal order. The flow evaluates the exact log-likelihood of a chunk in one pass. We maximize this likelihood end to end on noise-smoothed demonstrations and invert the flow to sample action chunks at inference. With a pretrained vision--language backbone, the model can state its next subtask in words and then sample continuous actions conditioned on that plan within a single autoregressive sequence. For reinforcement learning, we use the plan probability and the conditional density of the chunk as originally sampled to compute a joint policy ratio. On bimanual block handover, fine-tuning with binary rewards improves test success both with and without plans. The same formulation controls a physical arm during drawer manipulation and a simulated humanoid that replans whole-body joint targets from proprioceptive feedback and either a language instruction or sparse motion targets."
+}

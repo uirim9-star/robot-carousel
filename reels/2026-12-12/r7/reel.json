@@ -1,0 +1,46 @@
+{
+ "id": "2612.17331",
+ "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
+ "page": "https://clintonenwerem.com/dexreach/",
+ "meta": {
+  "topic": "로봇 손",
+  "where": "시뮬레이션"
+ },
+ "hook": [
+  "로봇 손, 캔과 병 옮기기",
+  "57.1%에서 86.9%로"
+ ],
+ "clips": [
+  {
+   "video": "v7.mp4",
+   "start": 2.5,
+   "end": 10.3,
+   "speed": 1,
+   "label": "시뮬레이션, Franka 팔+Ability 손"
+  },
+  {
+   "video": "v3.mp4",
+   "start": 0,
+   "end": 9.9,
+   "speed": 1,
+   "label": "시뮬레이션, xArm7 팔+L6 손"
+  },
+  {
+   "video": "v5.mp4",
+   "start": 1.5,
+   "end": 10.3,
+   "speed": 1,
+   "label": "시뮬레이션, Franka 팔+LEAP 손"
+  },
+  {
+   "video": "v9.mp4",
+   "start": 0,
+   "end": 11.6,
+   "speed": 1,
+   "label": "시뮬레이션, 휴머노이드 Unitree G1"
+  }
+ ],
+ "caption_ig": "로봇 팔에 달린 손이 캔과 병을 집어 옮겨요. 시뮬레이션에서 끝까지 옮긴 비율이 57.1%에서 86.9%로 올랐어요.\n\n세 가지 팔과 손 조합이 수프 캔과 머스터드병을 집어 들고, 옮기고, 내려놓고, 손을 빼요. 마지막 장면은 허리를 고정한 휴머노이드 Unitree G1이 125g 상자를 드는 모습이에요. 손가락이 낼 수 있는 힘은 팔 자세에 따라 달라져요. 그래서 손만 따로 떼어 고른 잡기 자세가 팔에 붙이고 나면 무게를 못 버티기도 해요.\n\n방법: DexReach는 팔이 실제로 도달한 자세에서 손가락 힘이 작업에 필요한 힘을 버티는지 GPU로 한꺼번에 검사해요. 통과한 잡기 후보마다 집기부터 손 빼기까지 전체 궤적을 만들고, 마찰과 무게를 흔든 시뮬레이션을 돌려 순위를 매겨요. 같은 GPU 계산을 실행 중 안전 필터(기울기, 충돌, 힘 조건을 지키도록 동작을 고치는 장치)에도 다시 써요.\n\n결과(Isaac Lab 시뮬레이션, xArm7+L6, Franka+LEAP, Franka+Ability, 물체 5개, 450회): 손가락 마찰 여유만 보고 고른 잡기는 257/450(57.1%)을 끝까지 옮겼어요. 옮기기를 시뮬레이션으로 미리 돌려 순위를 다시 매기자 391/450(86.9%), 시작 자세 보정까지 더하자 410/450(91.1%)이 됐어요. 177개 물체 시험(시뮬레이션, 로봇 4종, 로봇마다 1,593회)에서는 손만 따로 고르는 방식보다 끝까지 옮긴 횟수가 24%에서 182% 많았어요. G1 시뮬레이션에서는 평가한 잡기 10개가 모두 상자를 9.91cm 넘게 들었어요.\n\n실제 로봇(26자유도 양팔 RealHand A7+L6)에서는 위가 열린 그릇을 18도 이하로 세운 채 옮기며 움직이는 장애물을 피했어요(30.0초 막대 침입 시험 1번, 사람 팔 침입 3번). 이 실제 로봇 장면은 릴스 영상에 없어요.\n\n한계: 여러 물체로 낸 통계는 전부 시뮬레이션(Isaac Lab, Newton, MuJoCo) 결과예요. 실제 로봇 시험은 물체 형상 복원과 그릇 옮기기 시연이고, 많은 물체로 하는 실제 옮기기 실험은 저자들이 다음 과제로 남겼어요. Franka+LEAP는 머스터드병을 30번 중 9번만 옮겼고, UR10e+Shadow 손은 72번 중 12번만 옮겼어요. 8GB Jetson Orin NX에서는 안전 필터 계산이 데스크톱 GPU보다 8배 느렸어요(36.0ms 대 4.3ms).\n\n영상: 프로젝트 페이지의 시뮬레이션 영상 4개를 원래 속도로 실었어요.\n\n논문: DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering\n저자: Clinton Enwerem, John S. Baras, Calin Belta (메릴랜드대)\narXiv: https://arxiv.org/abs/2612.17331\n영상 출처: 프로젝트 페이지 https://clintonenwerem.com/dexreach/ (시뮬레이션 영상)\n\n#로봇 #로봇손 #시뮬레이션 #논문리뷰 #오늘의로봇",
+ "caption_threads": "로봇 팔에 달린 손이 캔과 병을 집어 옮겨요. 시뮬레이션에서 끝까지 옮긴 비율이 57.1%에서 86.9%로 올랐어요.\n\n팔이 도달한 자세에서 손가락 힘을 GPU로 검사하고, 옮기기를 미리 시뮬레이션해 잡기 순위를 다시 매긴 결과예요(Isaac Lab, 로봇 3종, 450회).\n\n한계: 통계 실험은 전부 시뮬레이션이고, 실제 로봇은 그릇 옮기기 시연 수준이에요.\n\n논문(메릴랜드대): https://arxiv.org/abs/2612.17331",
+ "facts": []
+}

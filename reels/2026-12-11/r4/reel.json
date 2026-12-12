@@ -1,0 +1,16 @@
+{
+ "id": "2612.17334",
+ "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations",
+ "page": "https://generative-action-synthesis.github.io",
+ "meta": {"topic": "로봇 손", "where": "실제 로봇"},
+ "hook": ["장갑 시연으로 배운 로봇 손", "원격조종 55%, 장갑 86%"],
+ "clips": [
+  {"video": "v2.mp4", "start": 0, "end": 7.5, "speed": 1, "label": "실제 로봇"},
+  {"video": "v4.mp4", "start": 0, "end": 7.5, "speed": 1, "label": "실제 로봇"},
+  {"video": "v8.mp4", "start": 0, "end": 7.5, "speed": 1, "label": "실제 로봇"},
+  {"video": "v0.mp4", "start": 2, "end": 14, "speed": 1.5, "label": "실제 로봇"}
+ ],
+ "caption_ig": "사람이 장갑을 끼고 보여 준 동작만으로 로봇 손이 시험관을 꽂아요. 같은 수고를 들였을 때 원격조종 데이터로 배운 정책은 평균 55%, 장갑 데이터로 배운 정책은 86% 성공했어요.\n\n손가락 관절이 20개인 로봇 손이 시험관을 집어 꽂이에 넣고, 머그컵을 들고, 수건을 접는 장면이에요. 장갑은 손 모양만 기록하고 로봇에 내릴 관절 명령은 기록하지 않아요. 물체를 쥘 때는 눈에 보이는 손 모양보다 더 오므리라고 명령해야 힘이 실리는데, 장갑 데이터에는 그 차이가 없어요.\n\n방법: 연구진은 로봇 원격조종 데이터에서 «명령한 관절값과 실제 관절값의 차이»를 생성 모델에 학습시켰어요. 모델은 앞뒤 영상과 관절 상태를 보고 그 차이를 추정해서 장갑 시연에 행동 라벨을 붙여요. 이름은 GAS예요. 평가한 과제의 로봇 데이터는 어느 단계에서도 쓰지 않았어요.\n\n결과(실제 로봇, Tianji 팔과 Wuji Hand, 과제와 조건마다 20번): 라벨을 그대로 재생했을 때 손 상태를 복사한 방식보다 평균 성공률이 57.1%p 높았어요. 그 라벨로 정책을 학습시켰을 때는 54%p 높았어요. 장갑은 한 사람이 한 시간에 모으는 시연이 원격조종의 3.1–7.2배라서, 같은 수고로 모은 데이터끼리 비교하면 86% 대 55%였어요.\n\n한계: 시연 개수를 똑같이 맞추면 원격조종 데이터가 네 과제 모두에서 앞섰어요(평균 65% 대 50%, 과제마다 10번). 학습 데이터에 없던 종류의 명령은 만들기 어렵고, 힘을 직접 다루지 않아요. 손이나 제어기가 바뀌면 원격조종 데이터를 새로 모아 다시 학습해야 해요.\n\n영상: 프로젝트 페이지의 실제 로봇 영상이에요. 마지막 장면만 1.5배속으로 줄였어요.\n\n논문: Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations\n저자: Elvis Hsieh, Wen-Han Hsieh, Zu Wang, Jiahe Pan, André Gonçalves Gomes, Xiaowen Qiu 외 2명 (코넬대, 카네기멜런대, Genesis AI)\narXiv: https://arxiv.org/abs/2612.17334\n영상 출처: 프로젝트 페이지 https://generative-action-synthesis.github.io (실제 로봇 영상)\n\n#로봇 #로봇손 #모방학습 #논문리뷰 #오늘의로봇",
+ "caption_threads": "사람이 장갑을 끼고 보여 준 동작만으로 로봇 손이 시험관을 꽂아요. 같은 수고를 들였을 때 원격조종 데이터로 배운 정책은 평균 55%, 장갑 데이터로 배운 정책은 86% 성공했어요.\n\n장갑에는 없는 관절 명령을 생성 모델이 추정해서 붙이는 방식이에요. 실제 로봇에서 과제마다 20번 시험했어요.\n\n한계: 시연 개수를 똑같이 맞추면 원격조종 데이터가 앞섰어요(평균 65% 대 50%).\n\n논문(코넬대, Genesis AI): https://arxiv.org/abs/2612.17334",
+ "facts": []
+}

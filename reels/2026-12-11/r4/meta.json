@@ -1,0 +1,24 @@
+{
+ "id": "2612.17334",
+ "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations",
+ "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://generative-action-synthesis.github.io"
+ ],
+ "videos": [
+  "https://generative-action-synthesis.github.io/media/project-film.mp4?v=cut-108b",
+  "https://generative-action-synthesis.github.io/media/tasks/test-tube-human.mp4",
+  "https://generative-action-synthesis.github.io/media/tasks/test-tube-policy.mp4",
+  "https://generative-action-synthesis.github.io/media/tasks/mug-rim-human.mp4",
+  "https://generative-action-synthesis.github.io/media/tasks/mug-rim-policy.mp4",
+  "https://generative-action-synthesis.github.io/media/tasks/mug-top-human.mp4",
+  "https://generative-action-synthesis.github.io/media/tasks/mug-top-policy.mp4",
+  "https://generative-action-synthesis.github.io/media/tasks/towel-human.mp4",
+  "https://generative-action-synthesis.github.io/media/tasks/towel-policy.mp4",
+  "https://generative-action-synthesis.github.io/media/tasks/bottle-cap-human.mp4",
+  "https://generative-action-synthesis.github.io/media/tasks/bottle-cap-policy.mp4",
+  "https://generative-action-synthesis.github.io/media/tasks/test-tube-replay.mp4?v=gallery-aligned"
+ ],
+ "authors": "Elvis Hsieh, Wen-Han Hsieh, Zu Wang, Jiahe Pan, Andr\\'e Gon\\c{c}alves Gomes, Xiaowen Qiu, Preston Culbertson, Zhenjia Xu",
+ "summary": "For dexterous hands, kinematic demonstrations from motion-capture gloves and DexUMI-style exoskeletons are easier and faster to collect than demonstrations collected via robot teleoperation, but they record only observed hand motion, not the corresponding joint commands. This missing information is crucial during contact, when applying forces to objects or the environment requires joint commands to differ from the hand's observed configuration. Robot teleoperation data directly capture this missing information through the residual between commanded joint targets and observed hand states. In this work, we propose Generative Action Synthesis (GAS), which trains a conditional generative model of these residuals from robot teleoperation data and uses it to synthesize action labels for kinematic-only demonstrations. For each frame, the model uses past and future visual observations together with observed joint states to sample plausible command residuals for relabeling kinematic-only demonstrations. GAS synthesizes useful actions zero-shot across diverse manipulation tasks beyond its training distribution, including mug grasping, towel folding, cap twisting, test tube insertion, USB unplugging, and Rubik's-cube manipulation. With these synthesized actions, we train policies for mug grasping, test tube insertion, cap twisting, and towel folding that achieve high success rates and outperform both naive state-as-action baselines and constant heuristic offsets. These results suggest that robot data can provide supervision for converting action-free kinematic demonstrations into useful training data for robot policies. More videos are available at https://generative-action-synthesis.github.io"
+}

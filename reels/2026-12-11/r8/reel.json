@@ -1,0 +1,15 @@
+{
+ "id": "2612.16256",
+ "title": "GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior",
+ "page": "https://lzrbit.github.io/GeoAlign-WAM/",
+ "meta": {"topic": "로봇 파운데이션 모델", "where": "실제 로봇"},
+ "hook": ["로봇 팔이 컵을 겹쳐 쌓아요", "성공률 68%에서 84%로"],
+ "clips": [
+  {"video": "v0.mp4", "start": 1, "end": 19, "speed": 2, "label": "실제 로봇"},
+  {"video": "v1.mp4", "start": 5, "end": 23, "speed": 2, "label": "실제 로봇"},
+  {"video": "v2.mp4", "start": 0, "end": 20, "speed": 2, "label": "실제 로봇"}
+ ],
+ "caption_ig": "로봇 팔이 컵을 집어 다른 컵 안에 겹쳐 넣어요. 색 영상만 본 모델은 25번 중 68% 성공했고, 깊이 정보를 함께 본 모델은 84% 성공했어요.\n\nFranka 로봇 팔이 컵을 다른 컵 안에 넣고, 노란 컵을 같은 색 접시에 올리는 장면이에요. 사진 속 한 점은 «이 방향 어딘가»만 알려 주고 거리는 알려 주지 않아요. 로봇 손은 실제 공간의 정확한 위치로 가야 하니까 컵 입구처럼 좁은 목표에서 자주 빗나가요.\n\n방법: 연구진은 영상 생성 모델로 미래 장면과 행동을 함께 예측하는 모델(월드 액션 모델)에 포인트맵을 더했어요. 포인트맵은 화소마다 로봇 기준 3차원 좌표를 적은 지도예요. 모델은 미래의 모습과 3차원 구조를 같이 예측하고, 그 예측에서 읽은 행동과 행동 전용 모듈이 낸 행동이 어긋나면 벌점을 받아요. 실행할 때는 미래 예측 부분을 떼어 내요. 이름은 GeoAlign-WAM이에요.\n\n결과(실제 로봇, Franka 팔, 과제마다 시연 50개와 시험 25번): 세 과제 평균 성공률이 84.0%였어요. 색 영상만 쓰는 Fast WAM은 70.7%, π0.5는 62.7%였어요. 컵 겹치기 과제는 π0.5 48%, Fast WAM 68%, 이 모델 84%였어요.\n결과(시뮬레이션): LIBERO 97.4%, 물체를 가린 LIBERO-Occ 83.1%로 Fast WAM보다 11.9%p 높았어요.\n\n한계: 저자들은 실제 로봇 수치가 과제마다 25번 시험에서 나온 추정값이라고 밝혔어요. 이 비교로는 성능 차이가 정렬 손실 덕분인지, 깊이 입력 덕분인지 가를 수 없어요. 보정된 깊이 카메라가 있어야 하고, 지시문이나 조명을 바꾼 일부 시험에서는 약점이 남았어요.\n\n영상: 프로젝트 페이지의 실제 로봇 영상을 2배속으로 줄였어요.\n\n논문: GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior\n저자: Zirui Li, Yujie Yan, Zhi Hou, Runjia Tan, Lei Yang, Yangang Ren 외 2명 (난양공대, ACE Robotics)\narXiv: https://arxiv.org/abs/2612.16256\n영상 출처: 프로젝트 페이지 https://lzrbit.github.io/GeoAlign-WAM/ (실제 로봇 영상)\n\n#로봇 #로봇팔 #월드모델 #논문리뷰 #오늘의로봇",
+ "caption_threads": "로봇 팔이 컵을 집어 다른 컵 안에 겹쳐 넣어요. 색 영상만 본 모델은 25번 중 68% 성공했고, 깊이 정보를 함께 본 모델은 84% 성공했어요.\n\n미래 장면을 예측하는 모델에 화소마다 3차원 좌표를 적은 지도를 더한 방식이에요. 실제 로봇 세 과제 평균은 84.0%였어요.\n\n한계: 과제마다 25번 시험한 추정값이고, 보정된 깊이 카메라가 있어야 해요.\n\n논문(난양공대): https://arxiv.org/abs/2612.16256",
+ "facts": []
+}

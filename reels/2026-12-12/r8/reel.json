@@ -1,0 +1,18 @@
+{
+ "id": "2612.16040",
+ "title": "When Does Tracking Error Matter in UMI? An Empirical Study of Pose Noise and Manipulation Performance",
+ "page": "https://lihongcs.github.io/robopose/",
+ "meta": {"topic": "로봇 팔", "where": "실제 로봇과 시뮬레이션"},
+ "hook": ["자세 오차 키워 배운 로봇 팔", "실제 로봇 56%에서 1%로"],
+ "clips": [
+  {"video": "v10.mp4", "start": 0, "end": 6.1, "speed": 1, "label": "시뮬레이션"},
+  {"video": "v4.mp4", "start": 0, "end": 28.2, "speed": 1.5, "label": "그림: 실제 로봇 실험 결과"},
+  {"video": "v2.mp4", "start": 0, "end": 53.3, "speed": 2, "label": "그림: 시뮬레이션 결과"}
+ ],
+ "caption_ig": "로봇이 배우는 시연 데이터에 위치 추적 오차를 일부러 섞었어요. 실제 로봇 평균 성공률이 오차 없을 때 56%에서, 시험한 가장 큰 오차(L9)에서 1%로 떨어졌어요.\n\nUMI(Universal Manipulation Interface)는 사람이 로봇과 같은 집게를 손에 들고 시연해 데이터를 모으는 방식이에요. 집게 위치는 VR 추적기나 스마트폰 같은 추적기가 재요. 추적기가 틀리면 로봇은 틀린 궤적을 그대로 배워요. 영상은 RoboTwin 시뮬레이션에서 두 팔 로봇이 카드를 치우는 장면, 실제 로봇 실험 결과 그래프, 오차를 키울수록 궤적이 흐트러지는 그림 순서예요.\n\n방법: 연구진은 추적기 5종(Meta Quest 3S, HTC VIVE Ultimate Tracker, RoboBaton Mini, iPhone 15 Pro, Insta360 X5)을 로봇 팔 끝과 손잡이 장치에 함께 달고 같은 움직임을 동시에 기록했어요. 기준 궤적과 비교해 추적기 오차 분포를 재고, 그 분포에서 뽑은 오차를 단계별로 키워 시연 데이터에 넣었어요. 그 데이터로 정책(로봇 동작을 내는 모델)을 학습시켜 성능을 비교했어요.\n\n결과(실제 로봇, Flexiv Rizon 4, 정책 π0.5, 과제와 데이터 조합 5가지에서 20회씩, 단계마다 100회): 프레임마다 쌓이는 상대 자세 오차를 넣자 평균 성공률이 56%에서 L3 단계 30%, L9 단계(한 걸음에 5.474 mm, 0.593°) 1%로 내려갔어요.\n결과(RoboTwin 시뮬레이션, 과제 6개, 과제마다 40회): 상대 자세 오차가 이동 4.5 mm, 회전 0.7° 아래면 성능 하락이 10% 미만이었어요. L8에서 L10으로 가자 정규화한 과제 진행도가 기준의 14% 수준으로 떨어졌어요. 오차 데이터로 먼저 배우고 오차 없는 시연 소량으로 다시 학습하는 2단계 방식은 L10에서 오차 데이터만 쓸 때보다 진행도가 59.8%p 높았어요.\n추적기 비교에서는 HTC VIVE Ultimate Tracker의 오차가 가장 작았어요.\n\n한계: 저자들이 밝힌 대로 과제 수와 오차 범위가 좁고, UMI 시연은 추적기 한 종(Meta Quest 3S)으로만 모았어요. 오차는 실제 추적기 기록이 아니라 분포에서 뽑아 넣은 값이고, 실제 로봇 실험은 설정마다 20회예요. 실제 로봇이 시뮬레이션보다 오차에 더 민감했는데, 저자들은 손목 카메라 하나만 쓴 점 등을 이유로 들었어요.\n\n영상: 프로젝트 페이지의 시뮬레이션 영상과 결과 그림 영상이에요. 실제 로봇 영상은 없어요. 그림 영상은 1.5배속과 2배속으로 줄였어요.\n\n논문: When Does Tracking Error Matter in UMI? An Empirical Study of Pose Noise and Manipulation Performance\n저자: Hong Li, Yue Xu, Yankang Dong (상하이교통대), Yujun Shen, Nan Xue (앤트그룹), Yong-Lu Li (상하이교통대, 상하이혁신연구원)\narXiv: https://arxiv.org/abs/2612.16040\n영상 출처: 프로젝트 페이지 https://lihongcs.github.io/robopose/ (시뮬레이션 영상, 결과 그림)\n\n#로봇 #로봇학습 #모방학습 #논문리뷰 #오늘의로봇",
+ "caption_threads": "로봇이 배우는 시연 데이터에 위치 추적 오차를 일부러 섞었어요. 실제 로봇 평균 성공률이 오차 없을 때 56%에서, 시험한 가장 큰 오차(L9)에서 1%로 떨어졌어요.\n\n시뮬레이션에서는 오차가 이동 4.5 mm, 회전 0.7° 아래면 성능 하락이 10% 미만이었어요.\n\n한계: 오차는 분포에서 뽑아 넣은 값이고, 실제 로봇 실험은 설정마다 20회예요.\n\n논문(상하이교통대, 앤트그룹): https://arxiv.org/abs/2612.16040",
+ "facts": [
+  {"ko": "56%", "quote": "56.00%"},
+  {"ko": "30%", "quote": "30.00%"}
+ ]
+}

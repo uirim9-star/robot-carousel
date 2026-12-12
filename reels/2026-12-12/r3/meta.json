@@ -1,0 +1,13 @@
+{
+ "id": "2612.16675",
+ "title": "SHEAR: Shaping Contact-Rich Assembly Policies with 1-DOF Compressive Force Feedback at Demonstration Time",
+ "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://jdi-5701.github.io/SHEAR"
+ ],
+ "videos": [
+  "https://jdi-5701.github.io/SHEAR_video.mp4"
+ ],
+ "authors": "Junsheng Ding, Yaoshi Luo, Yanbing Liu, Weihang Li, Benjamin Busam, Michael Beetz",
+ "summary": "In contact-rich assembly, the quality of a learned policy is bounded by the demonstrations it is trained on, yet the SpaceMouse, the common interface for collecting them, provides no operator-side force feedback, so the demonstrations fail to capture the force-regulated behavior on which task success depends. We address this with SHEAR, a compressive force rendering mechanism that extends the SpaceMouse with an open-source $50 1-DOF haptic knob while retaining its low cost and portability: the contact force is projected onto the commanded motion direction and rendered as resistance on the knob that also sets the progression, closing a kinesthetic loop. We validate SHEAR on tight-clearance, high-friction peg-in-hole insertion by fine-tuning a simulation-trained policy on 30 SHEAR demonstrations gathered in 10 minutes. The fine-tuned policy reaches 25% higher success rates at consistently lower contact forces than with SpaceMouse demonstrations, persisting across unseen sizes, cross-section contact regimes, and fine-tuning objectives. To characterize stalling as the dominant insertion failure, we propose the Stall Contact Ratio (SCR), which shows that the force-regulated behavior transfers from SHEAR demonstrations to the policy, reducing stalling by 89% in demonstrations and 40% in the policy. Project page: https://jdi-5701.github.io/SHEAR"
+}

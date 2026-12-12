@@ -1,0 +1,23 @@
+{
+ "id": "2612.16207",
+ "title": "Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation",
+ "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://nangongyeee.github.io/Emelia/"
+ ],
+ "videos": [
+  "https://www.youtube.com/watch?v=UJVgbieKh4k",
+  "https://nangongyeee.github.io/Emelia/real/goalpose_onetake.mp4",
+  "https://nangongyeee.github.io/Emelia/real/real_one_take_cut.mp4",
+  "https://nangongyeee.github.io/Emelia/real/largebox_carry_01.mp4",
+  "https://nangongyeee.github.io/Emelia/real/smallbox_carry_01.mp4",
+  "https://nangongyeee.github.io/Emelia/real/largebox_push_01.mp4",
+  "https://nangongyeee.github.io/Emelia/real/largebox_pull_02.mp4",
+  "https://nangongyeee.github.io/Emelia/real/crate_carry_01.mp4",
+  "https://nangongyeee.github.io/Emelia/real/crate_push_03.mp4",
+  "https://nangongyeee.github.io/Emelia/real/emilia.mp4",
+  "https://nangongyeee.github.io/Emelia/real/emelia_4g1_10x.mp4"
+ ],
+ "authors": "Tongye Xu, Yumeng Liu, Yijun Fan, Jian Deng, Haojian Lu, Yiyi Liao, Rong Xiong, Yue Wang",
+ "summary": "Humanoid locomanipulation controllers act largely as reference trackers, so their capability is bounded by their reference library. Yet references from teleoperation, mocap, or generative models are costly, require retargeting, and may fail on the robot. We present Emelia, a self-improving loop that builds a destination-only policy and its robot-executable reference library jointly. Each round, an exploration policy attempts sparse targets, and executions passing outcome and process checks join the library. A mastery policy then rehearses these references in closed loop, and DAgger distills that feedback mastery back into the explorer. Unlike outcome-only filtering, tightened process checks prevent gait degradation and preserve cross-simulator transfer, while a diffusion world-action explorer accelerates OOD discovery. From 651 demonstrations, three rounds expand coverage from 32% to 100% and raise OOD success from 52.9% to 77.9%. On a Unitree G1, a policy distilled from the expanded library succeeds in 122/128 trials across six tasks with zero falls. Project page: https://nangongyeee.github.io/Emelia/"
+}

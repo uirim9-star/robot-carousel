@@ -1,0 +1,23 @@
+{
+ "id": "2612.16040",
+ "title": "When Does Tracking Error Matter in UMI? An Empirical Study of Pose Noise and Manipulation Performance",
+ "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://lihongcs.github.io/robopose/"
+ ],
+ "videos": [
+  "https://lihongcs.github.io/robopose/media/trajectory-comparison.mp4?v=poses",
+  "https://lihongcs.github.io/robopose/media/tracker-accuracy-results.mp4",
+  "https://lihongcs.github.io/robopose/media/pose-noise-sweep-slow.mp4",
+  "https://lihongcs.github.io/robopose/media/noise-ablation-comparison.mp4",
+  "https://lihongcs.github.io/robopose/media/real-robot-noise-comparison.mp4",
+  "https://lihongcs.github.io/robopose/media/noise-training-comparison.mp4",
+  "https://lihongcs.github.io/robopose/media/app-moving-cup.mp4?v=poses",
+  "https://lihongcs.github.io/robopose/media/app-stacking-cups.mp4?v=poses",
+  "https://lihongcs.github.io/robopose/media/app-toss.mp4?v=poses",
+  "https://lihongcs.github.io/robopose/media/press-bell.mp4?v=poses",
+  "https://lihongcs.github.io/robopose/media/move-card.mp4?v=poses"
+ ],
+ "authors": "Hong Li, Yue Xu, Yankang Dong, Yujun Shen, Nan Xue, Yong-Lu Li",
+ "summary": "Data quality is critical to robot learning, encompassing acquisition quality and scene, object, and trajectory diversity. Previous studies primarily focus on increasing data diversity and selecting informative demonstrations, while intrinsic sensing quality remains less explored, with exceptions such as Robo-Fisheye's investigation of camera selection. In this work, we evaluate pose-tracker errors and their effects on policy learning. To this end, we mount multiple pose trackers in robot-end-effector and handheld configurations to simultaneously record the same motions and develop metrics to evaluate tracking accuracy. Building on this evaluation, we systematically investigate how trajectory noise affects task performance. Extensive experiments reveal three findings: (1) All evaluated trackers exhibit non-negligible error relative to the robot reference, with higher motion speeds increasing tracking errors. The HTC VIVE Ultimate Tracker achieves the highest overall accuracy in our evaluation. (2) Policies are robust within a limited noise range, and mild noise can improve task performance in some cases. Specifically, performance degradation is less than 10 % when relative pose noise is below 4.5 mm in translation and 0.7 degrees in rotation, or absolute pose noise is below 17 mm and 3 degrees, respectively. (3) Incorporating clean teleoperation data with two-stage training strategy can mitigate performance degradation caused by noisy tracjectory. Project page: https://lihongcs.github.io/robopose/."
+}
