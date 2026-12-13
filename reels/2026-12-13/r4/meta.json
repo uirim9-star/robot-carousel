@@ -1,0 +1,26 @@
+{
+ "id": "2612.16126",
+ "title": "Live Imitation: Robot Learning in Minutes",
+ "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://aneeshers.github.io",
+  "https://ankile.com",
+  "https://johnyao93.github.io"
+ ],
+ "videos": [
+  "https://ankile.com/images/projects/live_imitation.mp4",
+  "https://ankile.com/images/projects/mulligan.mp4",
+  "https://ankile.com/images/projects/resfit_rl_timelapse_40x.mp4",
+  "https://ankile.com/images/projects/casher.mp4",
+  "https://ankile.com/images/projects/dexhub_instant_task_switching.mp4",
+  "https://ankile.com/images/projects/ankile2024resip.mp4",
+  "https://ankile.com/images/projects/video-dppo-real-hb.mp4",
+  "https://ankile.com/images/projects/juicer.mp4",
+  "https://ankile.com/images/projects/book_tracker.mp4",
+  "https://ankile.com/images/projects/threeggle.mp4",
+  "https://ankile.com/images/projects/wherefore.mp4",
+  "https://ankile.com/images/projects/run_track.mp4"
+ ],
+ "authors": "Aneesh Muppidi, Lars Ankile, John Hua Yao, Ajay Sridhar, Brian Kim, Chelsea Finn",
+ "summary": "Learning a reliable policy for a new manipulation task still takes hours or days of wall-clock time. Prior research has made significant progress optimizing for sample-efficient rather than time-efficient learning, often by collecting offline demonstrations and then using online human interventions and experience to improve the policy with imitation or reinforcement learning (RL). We find that a strikingly simple algorithm, which we call live imitation, can improve both the time and sample efficiency of learning over more complex prior approaches. Its core principle is to update the policy as quickly as possible: performing gradient steps concurrently with intervention collection and deploying the latest weights at every policy query, even mid-episode. We start this process from a randomly initialized policy, bypassing offline demonstration collection and pretraining. When precise human corrections are hard to provide, the data collected during live imitation can also seed residual RL, again without offline data. Across nine real-world bimanual tasks, live imitation, with optional RL, reaches 88 to 100% success on seven tasks in 17 to 40 minutes from robot power-on, and 63 to 69% on the two hardest tasks within an hour. On three of the four tasks where we compare against prior methods, it reaches high success before they even begin online learning. With the same online learning time, live imitation, with optional RL, outperforms prior human-in-the-loop imitation and RL methods by 12 to 25 percentage points with comparable or fewer online samples, even though these past methods use significant offline data and training."
+}

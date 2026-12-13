@@ -49,28 +49,6 @@
   "summary": "Learning a reliable policy for a new manipulation task still takes hours or days of wall-clock time. Prior research has made significant progress optimizing for sample-efficient rather than time-efficient learning, often by collecting offline demonstrations and then using online human interventions and experience to improve the policy with imitation or reinforcement learning (RL). We find that a strikingly simple algorithm, which we call live imitation, can improve both the time and sample efficiency of learning over more complex prior approaches. Its core principle is to update the policy as quickly as possible: performing gradient steps concurrently with intervention collection and deploying the latest weights at every policy query, even mid-episode. We start this process from a randomly initialized policy, bypassing offline demonstration collection and pretraining. When precise human corrections are hard to provide, the data collected during live imitation can also seed residual RL, again without offline data. Across nine real-world bimanual tasks, live imitation, with optional RL, reaches 88 to 100% success on seven tasks in 17 to 40 minutes from robot power-on, and 63 to 69% on the two hardest tasks within an hour. On three of the four tasks where we compare against prior methods, it reaches high success before they even begin online learning. With the same online learning time, live imitation, with optional RL, outperforms prior human-in-the-loop imitation and RL methods by 12 to 25 percentage points with comparable or fewer online samples, even though these past methods use significant offline data and training."
  },
  {
-  "id": "2612.16256",
-  "title": "GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://lzrbit.github.io/GeoAlign-WAM/"
-  ],
-  "videos": [
-   "https://lzrbit.github.io/GeoAlign-WAM/assets/real-stack-cup.mp4",
-   "https://lzrbit.github.io/GeoAlign-WAM/assets/real-color-match.mp4",
-   "https://lzrbit.github.io/GeoAlign-WAM/assets/real-pick-cup.mp4",
-   "https://lzrbit.github.io/GeoAlign-WAM/assets/libero.mp4",
-   "https://lzrbit.github.io/GeoAlign-WAM/assets/viewpoint.mp4",
-   "https://lzrbit.github.io/GeoAlign-WAM/assets/occlusion.mp4",
-   "https://lzrbit.github.io/GeoAlign-WAM/assets/libero-cloud.mp4",
-   "https://lzrbit.github.io/GeoAlign-WAM/assets/viewpoint-cloud.mp4",
-   "https://lzrbit.github.io/GeoAlign-WAM/assets/occlusion-cloud.mp4",
-   "https://lzrbit.github.io/GeoAlign-WAM/assets/imagination.mp4"
-  ],
-  "authors": "Zirui Li, Yujie Yan, Zhi Hou, Runjia Tan, Lei Yang, Yangang Ren, Ziwei Liu, Chen Lv",
-  "summary": "Video foundation models provide temporal priors for robot manipulation, but plausible image prediction does not explicitly constrain the relationship between scene geometry and Cartesian control. Image pixels identify viewing rays rather than unique metric locations, whereas end-effector commands must resolve spatial relationships in the robot workspace. We present GeoAlign-WAM, a geometry-aware world action model that combines a pretrained video prior with pixel-aligned pointmaps in the robot base frame. RGB and pointmap features are encoded into compatible latent grids and concatenated along the spatial width dimension to jointly represent appearance, three-dimensional structure, and temporal evolution. An action expert predicts executable action chunks from the current multimodal context. A lightweight convolutional head reads the predicted future latent to produce an auxiliary action chunk, and a symmetric geometry-action alignment loss penalizes disagreement between the two predictions. Structured attention prevents the action branch from accessing future tokens, allowing the future-generation branch and auxiliary head to be removed at deployment. GeoAlign-WAM achieves 97.4% success on LIBERO, 81.0% on LIBERO-Plus, 83.1% on LIBERO-Occ, and 84.0% across three real-robot tasks. Compared with Fast WAM, mean success increases by 11.9 percentage points under occlusion and 13.3 points on the real robot. LIBERO-Plus results show substantial gains under camera shifts, although weaknesses remain under some language and lighting perturbations. Project page: https://lzrbit.github.io/GeoAlign-WAM/"
- },
- {
   "id": "2612.16385",
   "title": "DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing",
   "published": "Fri, 11 Dec 2026 00:00:00 -0500",
@@ -97,33 +75,6 @@
   ],
   "authors": "Panagiotis Petropoulakis, Tamira Wrabel, Mohammad Reza Kolani, Sebastian Esser, Suhyung Jang, Andr\\'e Borrmann, Alois Christian Knoll",
   "summary": "Integrating heterogeneous robots into construction workflows requires connecting construction information with robot-specific capabilities, tasks, and operational requirements. Rigid information structures are difficult to adapt as new robots and task types are introduced, while available information may be incomplete or inconsistent. To address these limitations, this paper proposes a set of modular information contracts that form the core of a task-centric extension to the Information Backbone for Robotic Construction (IBRC). These contracts facilitate adaptability and extensibility. Configurable information-resolution policies support the controlled resolution of information gaps. Layered validation and static screening identify inconsistencies across related contracts and unresolved task-specific execution prerequisites. The framework further connects execution feedback and observations with task-specific verification criteria, distinguishing reported completion from evidence-supported outcomes. The proposed framework is evaluated through controlled offline experiments, complemented by initial integration with the IBRC and robotic applications involving a Clearpath Husky A200 mobile manipulator and an autonomous tower crane. Supplementary materials are available in the project repository."
- },
- {
-  "id": "2612.16675",
-  "title": "SHEAR: Shaping Contact-Rich Assembly Policies with 1-DOF Compressive Force Feedback at Demonstration Time",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://jdi-5701.github.io/SHEAR"
-  ],
-  "videos": [
-   "https://jdi-5701.github.io/SHEAR_video.mp4"
-  ],
-  "authors": "Junsheng Ding, Yaoshi Luo, Yanbing Liu, Weihang Li, Benjamin Busam, Michael Beetz",
-  "summary": "In contact-rich assembly, the quality of a learned policy is bounded by the demonstrations it is trained on, yet the SpaceMouse, the common interface for collecting them, provides no operator-side force feedback, so the demonstrations fail to capture the force-regulated behavior on which task success depends. We address this with SHEAR, a compressive force rendering mechanism that extends the SpaceMouse with an open-source $50 1-DOF haptic knob while retaining its low cost and portability: the contact force is projected onto the commanded motion direction and rendered as resistance on the knob that also sets the progression, closing a kinesthetic loop. We validate SHEAR on tight-clearance, high-friction peg-in-hole insertion by fine-tuning a simulation-trained policy on 30 SHEAR demonstrations gathered in 10 minutes. The fine-tuned policy reaches 25% higher success rates at consistently lower contact forces than with SpaceMouse demonstrations, persisting across unseen sizes, cross-section contact regimes, and fine-tuning objectives. To characterize stalling as the dominant insertion failure, we propose the Stall Contact Ratio (SCR), which shows that the force-regulated behavior transfers from SHEAR demonstrations to the policy, reducing stalling by 89% in demonstrations and 40% in the policy. Project page: https://jdi-5701.github.io/SHEAR"
- },
- {
-  "id": "2612.16706",
-  "title": "Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://lzrbit.github.io/ALTER/"
-  ],
-  "videos": [
-   "https://lzrbit.github.io/ALTER/assets/videos/explainer.mp4?v=4",
-   "https://lzrbit.github.io/ALTER/assets/videos/compare.mp4?v=3"
-  ],
-  "authors": "Zirui Li, Zhiqi Mao, Dongming Wu, Qihang Huang, Yangang Ren, Boyu Ma, Ziwei Liu, Chen Lv",
-  "summary": "Vision-language-action (VLA) policies must keep acquiring skills after deployment, but fine-tuning them on a new task can erase the skills they already have. We present, to the best of our knowledge, the first study of weight-space programming (WSP) for continual learning of VLA manipulation policies, in which a language-model agent reads and edits network weights directly. In our learn-then-edit method, ALTER (Agent-Led Tuning-free Editing for Robots), gradient-based LoRA fine-tuning learns the new task; an LLM agent, GPT-6 Astra, then writes a short, gradient-free program that keeps the low-rank update active on new-task inputs and suppresses it on old-task inputs, using seven tools and a fixed budget of closed-loop practice rollouts. On $\\pi_{0.5}$ with LIBERO-PRO tasks that swap the objects of a known instruction, LoRA raises new-task success from 20.0% to 73.7% but lowers old-task success from 97.5% to 26.0%. In four independent agent sessions of under one hour each, editing cuts this forgetting by 88-94%. Fixed editing programs retain 30-58 points more old-task success than EWC-, O-LoRA- and InfLoRA-style training at comparable new-task success, and the effect holds across tasks, seeds and a two-task sequence."
  },
  {
   "id": "2612.16773",
@@ -154,49 +105,6 @@
   "summary": "Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation. However, traffic events and participant behavior remain encoded in externally supplied layouts and trajectories rather than generated autonomously as the world evolves. We introduce DriveVerse, an agentic driving world model that autonomously constructs safety-critical scenarios and supports closed-loop interaction with driving policies. Built around a shared harness, DriveVerse integrates VLM-based subagents, a traffic execution layer, and a controllable multi-view video generator. Its inner interaction loop couples event composition, online actor control, state updates, and multi-view synthesis, while its outer refinement loop uses reference-grounded solvability assessment and experience memory to guide scenario construction. Using this framework, we construct the DriveVerse Benchmark of 90 Waymo-grounded scenarios featuring compound traffic conflicts, each supported by a successful reference rollout. Across 720 closed-loop rollouts, eight driving-policy configurations achieve success rates of only 20--50%, exposing substantial capability gaps. Further experiments validate targeted online actor control, reference-policy competence, and experience-guided scenario refinement. Our pipeline and benchmark will be publicly released."
  },
  {
-  "id": "2612.17166",
-  "title": "What Can My Robot Do? Revealing Policy Modes through Guided Diffusion for Shared Autonomy",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://compass-hri.github.io/"
-  ],
-  "videos": [
-   "https://compass-hri.github.io/static/videos/overview.mp4",
-   "https://compass-hri.github.io/static/videos/teaser-mode0-cleanup.mp4",
-   "https://compass-hri.github.io/static/videos/teaser-mode1-serve-milk.mp4",
-   "https://compass-hri.github.io/static/videos/teaser-mode2-serve-cookie.mp4",
-   "https://compass-hri.github.io/static/videos/teaser-mode3-wait.mp4",
-   "https://compass-hri.github.io/static/videos/steering_SnackPack.mp4",
-   "https://compass-hri.github.io/static/videos/COMPASS_SnackPack.mp4",
-   "https://compass-hri.github.io/static/videos/outcomes_compass.mp4",
-   "https://compass-hri.github.io/static/videos/step_decision_points.mp4",
-   "https://compass-hri.github.io/static/videos/itps_pass_through.mp4",
-   "https://compass-hri.github.io/static/videos/itps_ood.mp4",
-   "https://compass-hri.github.io/static/videos/recover_milk.mp4"
-  ],
-  "authors": "Y. Isabel Liu, Abraham George, Dong-Ki Kim, Rumi Loghmani, Shayegan Omidshafiei, Tom Silver, Mohamed Kari",
-  "summary": "Diffusion policies for shared autonomy enable robot operators to communicate their manipulation intent with motion guidance. However, in this established paradigm, information flows only in one direction: from the operator to the robotic system. The operator's steering signal can be ineffective or accidentally steer the robot out of distribution. In this paper, we aim to invert the flow of information such that the robot communicates its action capabilities to the user first. To this end, we propose COMPASS, a shared-autonomy system which provides previews of distinct behaviors the robot can perform in the current context, and subsequently enables the operator to select among them to express intent. COMPASS represents a behavior by its outcome, the task-relevant configuration it will reach in the near future. COMPASS uncovers the available behavior modes by repelling successive denoising samples from those already found. Throughout, the policy's weights remain unchanged. On three long-horizon bimanual tasks with a Unitree G1 robot, we show that COMPASS follows the operator's intent in more than 80% of episodes. Compared with policy steering baselines, it doubles success rate while cutting operator interactions from 8-14 to 2-6 inputs and the out-of-distribution rate from 8-34% to 0-2%. Compared with alternative sampling and clustering techniques, it uncovers more true and rare modes from the policy, without fabricating spurious ones. These results suggest that shared autonomy benefits from showing the operator what the robot can do before asking what it should do. Project page: https://compass-hri.github.io/"
- },
- {
-  "id": "2612.17172",
-  "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://dagroup-pku.github.io/PyRUA-Lean/coder/"
-  ],
-  "videos": [
-   "https://dagroup-pku.github.io/PyRUA-Lean/coder/assets/teaser/clips/little-prince_20x.mp4",
-   "https://dagroup-pku.github.io/PyRUA-Lean/coder/assets/teaser/clips/sort-toys-2_20x.mp4",
-   "https://dagroup-pku.github.io/PyRUA-Lean/coder/assets/teaser/clips/toy-search_20x.mp4",
-   "https://dagroup-pku.github.io/PyRUA-Lean/coder/assets/teaser/clips/pour-beaker_20x.mp4",
-   "https://dagroup-pku.github.io/PyRUA-Lean/coder/assets/teaser/clips/blocks-da_20x.mp4",
-   "https://dagroup-pku.github.io/PyRUA-Lean/coder/assets/teaser/clips/towel_20x.mp4",
-   "https://dagroup-pku.github.io/PyRUA-Lean/coder/assets/teaser/clips/tidy-desk-6_20x.mp4"
-  ],
-  "authors": "Ruiyang Si, Guodong Lv, Jiayu Huang, Haoqing Wang, Xiaoyi Zhang, Kewei Zhang, Feixiang Ruan, Yintianrun Zhang, Yufan Deng, Yichen Liu, Xu Huang, Ye Huang, Yihao Zhang, Hao Chen, Shukai Gong, Duomin Wang, Haiwen Feng, Xiuyu Li, Zhen Dong, Daquan Zhou",
-  "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context."
- },
- {
   "id": "2612.17324",
   "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
   "published": "Fri, 11 Dec 2026 00:00:00 -0500",
@@ -218,30 +126,6 @@
   ],
   "authors": "Jieneng Chen, Ruihong Shen, Chengxin Qian, Evans Han, Haowen Zhou, Sean Wu, Joshua B. Tenenbaum, Zhanpeng He, James Zou, Jiajun Wu",
   "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills when tilted, details a robot can learn only by trying. We present PhysHow, which grounds written procedures into simulation environments where such details become physical experience. From a guide, a coding agent writes the scene, subgoals with safety constraints, and physical interaction rules, and revises them from simulation diagnostics until the environment passes a physical fail-to-pass check. The goal must stay unmet when the robot stays still, and a closed-loop expert must reach it in every sampled scene, so environments are verified without human inspection. PhysHow achieves over 90% physical validity and produces PhysHow-Studio, a collection of 500 environments. Frontier agentic policies achieve at most 28.9% success on the evaluation set, revealing their limited ability to handle the diverse physical tasks. Practice in PhysHow-Studio raises average success across two models on unseen tasks from 25.0% to 37.5%, while expert demonstrations improve a $\\pi_{0.5}$ policy from 0% to 14.5% without human teleoperation. Surprisingly, PhysHow-derived experience also improves real-world robot execution without live human guidance: on tube insertion, two agentic models each succeed in all five trials, compared with three of five for a human-guided baseline, while more than halving mean trial duration. PhysHow paves a way for robots to turn written procedures into physical experience at scale."
- },
- {
-  "id": "2612.17331",
-  "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://clintonenwerem.com/dexreach/"
-  ],
-  "videos": [
-   "https://clintonenwerem.com/videos/dexreach_overview.mp4?v=1f0e3d091eab",
-   "https://clintonenwerem.com/videos/dexreach_overview.mp4",
-   "https://clintonenwerem.com/dexreach/static/videos/xarm7_l6_mustard.mp4?v=92e59851e221",
-   "https://clintonenwerem.com/dexreach/static/videos/xarm7_l6_mustard.mp4",
-   "https://clintonenwerem.com/dexreach/static/videos/franka_leap_soup.mp4?v=23aed2617e19",
-   "https://clintonenwerem.com/dexreach/static/videos/franka_leap_soup.mp4",
-   "https://clintonenwerem.com/dexreach/static/videos/franka_ability_soup.mp4?v=58f3d9b99273",
-   "https://clintonenwerem.com/dexreach/static/videos/franka_ability_soup.mp4",
-   "https://clintonenwerem.com/dexreach/static/videos/g1_dex3_box.mp4?v=33b53fd89e22",
-   "https://clintonenwerem.com/dexreach/static/videos/g1_dex3_box.mp4",
-   "https://clintonenwerem.com/dexreach/static/media/xarm7-leap-isaac.mp4?v=a26cef8fbf85",
-   "https://clintonenwerem.com/dexreach/static/media/xarm7-leap-isaac.mp4"
-  ],
-  "authors": "Clinton Enwerem, John S. Baras, Calin Belta",
-  "summary": "Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, receptacle placement, release, and withdrawal. Because contact Jacobians and gravity torques vary across the chain, floating-hand load checks can fail after arm inverse kinematics (IK), leaving downstream constraints unverified until trajectories and feedback barriers are evaluated. We present DexReach, a GPU-accelerated, task-driven whole-body grasp, contact-aware motion, and online safety formulation. DexReach runs batched GPU signed-distance closure, arm IK, posture re-closure, and a batched GPU interior-point LP to certify polyhedral task-wrench sets ($3.01\\times$ faster than C++ HiGHS at 3,584 LPs), ranks grasps lexicographically over receptacle-filtered GPU transfers ($15\\times$ faster detours, 0.72 ms/query) and parallel perturbed rollouts, co-optimizes motion and forces in $O(Tn_b^3)$ work via a banded GPU Gauss-Newton solver over $T$ paired-knot blocks of dimension $n_b$, and reuses the shared GPU primitives in an online tilt, barrier, and wrench safety filter. Across 177 objects and four embodiments, DexReach completed 24% to 182% more transfers than decoupled floating-hand selection (10.9% to 14.6% gain), exceeded static capacity ranking by 2.6% to 9.4% and BODex/FRoGGeR by 12.5% to 45.8%, solved 99.2% vs. 87.5% of constrained motion queries (CAMP), lifted 88% vs. 56% of HOPE trials (GraspGen-X), and raised perturbed concurrent bimanual completion from 49.4% to 65.4%. On a physical 26-DoF bimanual robot, DexReach fused depth onboard an 8 GB Jetson Orin NX in 1.51 s, gated displaced grasps via tactile feedback, and completed closed-loop relocation around moving obstacles on an RTX 5070 Ti (4.3 ms solve, 24.3 ms RTT) and 8 GB Orin NX (36.0 ms solve, 54.2 ms RTT)."
  },
  {
   "id": "2612.15683",
@@ -266,24 +150,6 @@
   ],
   "authors": "Daniel Zou, Shalin Jain, Xianghui Xie, Ziqiang Huang, Hang Qiu, Umar Iqbal, Jiefeng Li, Jingrui Yu, Aleksandr Efitorov, Xinghao Zhu, Huihua Zhao, Jan Kautz, Yan Chang, Soha Pouya, Stan Birchfield, Hesam Rabeti, Bowen Wen",
   "summary": "Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move. Existing 4D HOI datasets, however, remain small, because they rely on markers, wearable sensors, or manual annotation. We introduce FORM-HOI, a large-scale 4D HOI dataset captured without markers or wearable sensors, with 43.6 hours of multiview stereo video of 50 subjects interacting with 96 everyday objects. An automatic pipeline annotates the recordings by fusing per-view predictions of vision foundation models into whole-body motion and metric 6-DoF object trajectories. Automated checks and a lightweight human review then flag failure segments without changing any pose. Against marker-based motion capture, the annotations reach centimeter-level accuracy. We further retarget the interactions onto a humanoid robot and learn loco-manipulation policies in physics simulation, yielding successful policy trajectories for every object. Training with FORM-HOI improves the cross-domain generalization of 4D HOI reconstruction and motion forecasting methods. It also makes humanoid policy learning substantially more reliable. Project page: https://nvidia-isaac.github.io/FORM-HOI/"
- },
- {
-  "id": "2612.14139",
-  "title": "Gaia-VLA: A Geometric Spatial-Adaptive Vision-Language-Action Model",
-  "published": "Thu, 10 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://xxinliu.github.io/Gaia-VLA-project/"
-  ],
-  "videos": [
-   "https://xxinliu.github.io/Gaia-VLA-project/assets/video/Gaia-VLA-overview-v8-1080p.mp4",
-   "https://xxinliu.github.io/Gaia-VLA-project/assets/video/Gaia-VLA-real-world-tasks.mp4",
-   "https://xxinliu.github.io/Gaia-VLA-project/assets/video/Gaia-VLA-failure-DOC-handle.mp4",
-   "https://xxinliu.github.io/Gaia-VLA-project/assets/video/Gaia-VLA-failure-DOC-closing.mp4",
-   "https://xxinliu.github.io/Gaia-VLA-project/assets/video/Gaia-VLA-failure-TWG-grasp.mp4",
-   "https://xxinliu.github.io/Gaia-VLA-project/assets/video/Gaia-VLA-failure-TWG-alignment.mp4"
-  ],
-  "authors": "Xin Liu, Qichen Tan, Ziyi Liu, Pingfu Chao, Zhijun Li",
-  "summary": "Vision-language-action (VLA) models have shown strong performance in robotic manipulation, but their performance can degrade when camera viewpoints and object poses differ from those encountered during training. Existing VLAs enhance spatial perception through multi-view fusion or explicit geometric representations, yet often cannot effectively model the relative geometry between visual observations and the robot's end-effector or integrate this geometry into action generation. To address this limitation, we propose Gaia-VLA, a hierarchical VLA framework with Visual-Action Spatial Guidance. Gaia-VLA transforms spatial geometric embeddings corresponding to external-view image regions into the end-effector coordinate frame, with global task semantics extracted by a vision-language model (VLM). With a task-guided geometry-aware attention mechanism, the model jointly fuses global task semantics, explicit visual-action geometric representations, and local observations for low-level action generation. This builds an explicit spatial bridge between high-level task understanding and local action execution. We evaluate Gaia-VLA on robosuite, ManiSkill, LIBERO-Spatial, and a real robotic platform. Across three simulation benchmarks, Gaia-VLA achieves the highest average success rates among the compared baselines under all three out-of-distribution settings. Under jointly unseen object and camera poses, Gaia-VLA achieves an average success rate of 59.3%, outperforming the representative geometry-aware VLA baseline and a large-scale VLA model by 7.3% and 14.3%, respectively."
  },
  {
   "id": "2612.14276",
@@ -327,26 +193,6 @@
   ],
   "authors": "Mattia Racca, Guillaume Bono, Yeonsoo Park, Steeven Janny, Tomi Silander, Tommaso Colombino, Gianluca Monaci, Christian Wolf",
   "summary": "Safe navigation among people is a long-standing challenge for mobile robots, but training reinforcement-learning policies in human-populated environments requires crowd simulation that is either costly to render or too simplistic to transfer. We show that it is possible to achieve strong human-aware navigation behaviour by finetuning a pretrained, map-less point-goal agent inside a fast 2D crowd simulator synchronized with a 3D scene, such that pedestrians are perceived only through the agent's range sensor and a dedicated crowd encoder trained from scratch. The human-aware behaviour of our agent is fully emergent from RL training in simulation alone, carried out in a crowd simulation populated with pedestrian behaviours such as waypoint chaining, idling, and group formation, which we generate procedurally from the navigation mesh of each scene rather than handcraft per environment. Expanding the social capabilities of the base agent was also enabled by extending the agent's input modalities and its action space with an explicit wait action, without degrading the base navigation skills. Results in simulation show strong navigation and human compliant behaviour. We deploy the policy on a differential-drive service robot and evaluate it in three in-situ studies, including a user study with 24 participants. The policy matches its baseline's navigation performance while key social navigation behaviours emerge like yielding instead of rerouting at blocked doorways, or slowing down at blind intersections."
- },
- {
-  "id": "2612.14929",
-  "title": "SpecRUA: Speculative Robot-Use Agents",
-  "published": "Thu, 10 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://lamda-effml.github.io/blogs/specrua/"
-  ],
-  "videos": [
-   "https://lamda-effml.github.io/blogs/specrua/assets/videos/libero-black-bowl-ora-16s.mp4",
-   "https://lamda-effml.github.io/blogs/specrua/assets/videos/libero-black-bowl-specrua-a89-16s.mp4",
-   "https://lamda-effml.github.io/blogs/specrua/assets/videos/robotwin-burger-head-ora-16s.mp4",
-   "https://lamda-effml.github.io/blogs/specrua/assets/videos/robotwin-burger-head-specrua-a99-16s.mp4",
-   "https://lamda-effml.github.io/blogs/specrua/assets/videos/libero-pudding-basket-ora-16s.mp4",
-   "https://lamda-effml.github.io/blogs/specrua/assets/videos/libero-pudding-basket-specrua-a89-16s.mp4",
-   "https://lamda-effml.github.io/blogs/specrua/assets/videos/robotwin-shoe-blue-mat-head-ora-16s.mp4",
-   "https://lamda-effml.github.io/blogs/specrua/assets/videos/robotwin-shoe-blue-mat-head-specrua-a99-16s.mp4"
-  ],
-  "authors": "Yu-Yang Qian, Xinghao Xie, Yuanbo Yang, Lanxiang Hu, Shaoxiong Duan, Hao Zhang, Peng Zhao",
-  "summary": "Robot-use agents (RUAs) have emerged as a promising paradigm for robotic manipulation, where a large language model (LLM) operates a robot through a multi-turn loop of reasoning, tool calls, and actions. However, a critical issue of RUAs is the high end-to-end latency, since each action requires multiple rounds of reasoning and tool calls. Speculation is a natural way to reduce such latency and improve efficiency, but it is challenging to extend existing speculation from digital agents to the physical world, where actions are irreversible, slow, and state-changing. In this work, we propose SpecRUA (Speculative Robot-Use Agents), a parallel speculation framework tailored to physical embodied agents. SpecRUA uses a fast local drafter to overlap speculative work with both LLM reasoning and robot execution. Specifically, we view an RUA episode as a sequence of stages separated by actions, and introduce two components: (i) read-only speculation, which, within a stage, predicts the tool calls needed by the LLM and executes them in parallel with its reasoning, thereby reducing the query rounds of the LLM; and (ii) action speculation, which, between stages, prepares the follow-up tool calls during robot execution, and completes them on the actual new observation. Experiments on LIBERO-Pro and RoboTwin demonstrate that SpecRUA reduces the end-to-end latency by up to 19.0% and the output tokens of the LLM by up to 20.3%, with comparable task success rates."
  },
  {
   "id": "2612.15352",

@@ -1,0 +1,13 @@
+{
+ "id": "2612.16512",
+ "title": "Modular Information Contracts for Robotic Construction Tasks",
+ "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://petropoulakispanagiotis.github.io/construction-robotics-task-contracts/"
+ ],
+ "videos": [
+  "https://petropoulakispanagiotis.github.io/construction-robotics-task-contracts/assets/video_experiments.mp4"
+ ],
+ "authors": "Panagiotis Petropoulakis, Tamira Wrabel, Mohammad Reza Kolani, Sebastian Esser, Suhyung Jang, Andr\\'e Borrmann, Alois Christian Knoll",
+ "summary": "Integrating heterogeneous robots into construction workflows requires connecting construction information with robot-specific capabilities, tasks, and operational requirements. Rigid information structures are difficult to adapt as new robots and task types are introduced, while available information may be incomplete or inconsistent. To address these limitations, this paper proposes a set of modular information contracts that form the core of a task-centric extension to the Information Backbone for Robotic Construction (IBRC). These contracts facilitate adaptability and extensibility. Configurable information-resolution policies support the controlled resolution of information gaps. Layered validation and static screening identify inconsistencies across related contracts and unresolved task-specific execution prerequisites. The framework further connects execution feedback and observations with task-specific verification criteria, distinguishing reported completion from evidence-supported outcomes. The proposed framework is evaluated through controlled offline experiments, complemented by initial integration with the IBRC and robotic applications involving a Clearpath Husky A200 mobile manipulator and an autonomous tower crane. Supplementary materials are available in the project repository."
+}
