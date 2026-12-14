@@ -1,0 +1,20 @@
+{
+ "id": "2612.14063",
+ "title": "Learn from Color, Deploy without it: Open-Vocabulary LiDAR Segmentation across Sensors",
+ "published": "Thu, 10 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://k-shenbagaraj.github.io/learn-from-color/"
+ ],
+ "videos": [
+  "https://k-shenbagaraj.github.io/learn-from-color/assets/video/scene-reel.mp4",
+  "https://k-shenbagaraj.github.io/learn-from-color/assets/video/project-film.mp4",
+  "https://k-shenbagaraj.github.io/learn-from-color/assets/video/method-loop.mp4",
+  "https://k-shenbagaraj.github.io/learn-from-color/assets/beams/beam-256.mp4",
+  "https://k-shenbagaraj.github.io/learn-from-color/assets/beams/beam-128.mp4",
+  "https://k-shenbagaraj.github.io/learn-from-color/assets/beams/beam-64.mp4",
+  "https://k-shenbagaraj.github.io/learn-from-color/assets/beams/beam-32.mp4",
+  "https://k-shenbagaraj.github.io/learn-from-color/assets/beams/beam-16.mp4"
+ ],
+ "authors": "Shenbagaraj Kannapiran, Junmin Liu, Ian Miller, Vibhor Sood, Eric Eaton, Camillo Jose Taylor",
+ "summary": "Recent color LiDAR releases record appearance alongside 3D measurements, opening a path to automatic segmentation supervision that can benefit sensors without color capability. We use visual foundation models to generate semantic pseudo-labels, independent query masks, and language-aligned region features from these recordings, then distill both forms of supervision into a text-queryable LiDAR network. To accommodate differences in sensor sampling, a residual angular canonicalizer maps calibrated rays from native beam layouts to a shared grid. With color processing confined to supervision generation, the trained network predicts semantic labels and independent text-conditioned masks from LiDAR measurements and calibration alone, allowing related concepts such as \"tree\" and \"tree trunk\" to select overlapping regions. Frozen-model evaluation achieves 71.30%, 55.13%, and 59.09% mIoU on unseen PandaSet, GOOSE, and SemanticPOSS data under a shared five-class taxonomy of vehicle, ground, building, person, and vegetation. Complementary studies examine KITTI fine-tuning, indoor teacher agreement, and reduced beam density, connecting automatic pseudo-label generation to reusable segmentation for robotic perception. Code, the color LiDAR dataset, and an interactive demo are available at https://k-shenbagaraj.github.io/learn-from-color/."
+}

@@ -1,0 +1,24 @@
+{
+ "id": "2612.15683",
+ "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+ "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://nvidia-isaac.github.io/FORM-HOI/"
+ ],
+ "videos": [
+  "https://nvidia-isaac.github.io/FORM-HOI/assets/video/project-video.mp4?v=60e0dd3d2780",
+  "https://nvidia-isaac.github.io/FORM-HOI/assets/video/project-video.mp4?v=60e0dd3d2780#t=29",
+  "https://nvidia-isaac.github.io/FORM-HOI/assets/video/project-video.mp4?v=60e0dd3d2780#t=40",
+  "https://nvidia-isaac.github.io/FORM-HOI/assets/video/project-video.mp4?v=60e0dd3d2780#t=68",
+  "https://nvidia-isaac.github.io/FORM-HOI/assets/video/project-video.mp4?v=60e0dd3d2780#t=93",
+  "https://nvidia-isaac.github.io/FORM-HOI/assets/video/project-video.mp4?v=60e0dd3d2780#t=132",
+  "https://nvidia-isaac.github.io/FORM-HOI/assets/video/example-wide.mp4?v=dcf029285e67",
+  "https://nvidia-isaac.github.io/FORM-HOI/assets/video/example-mobile.mp4?v=55dbe82bc8f1",
+  "https://nvidia-isaac.github.io/FORM-HOI/assets/video/vicon-detergent.mp4",
+  "https://nvidia-isaac.github.io/FORM-HOI/assets/video/vicon-watering-can.mp4",
+  "https://nvidia-isaac.github.io/FORM-HOI/assets/video/vicon-wet-floor-sign.mp4",
+  "https://nvidia-isaac.github.io/FORM-HOI/assets/video/reconstruction.mp4?v=39c2d5784b9a"
+ ],
+ "authors": "Daniel Zou, Shalin Jain, Xianghui Xie, Ziqiang Huang, Hang Qiu, Umar Iqbal, Jiefeng Li, Jingrui Yu, Aleksandr Efitorov, Xinghao Zhu, Huihua Zhao, Jan Kautz, Yan Chang, Soha Pouya, Stan Birchfield, Hesam Rabeti, Bowen Wen",
+ "summary": "Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move. Existing 4D HOI datasets, however, remain small, because they rely on markers, wearable sensors, or manual annotation. We introduce FORM-HOI, a large-scale 4D HOI dataset captured without markers or wearable sensors, with 43.6 hours of multiview stereo video of 50 subjects interacting with 96 everyday objects. An automatic pipeline annotates the recordings by fusing per-view predictions of vision foundation models into whole-body motion and metric 6-DoF object trajectories. Automated checks and a lightweight human review then flag failure segments without changing any pose. Against marker-based motion capture, the annotations reach centimeter-level accuracy. We further retarget the interactions onto a humanoid robot and learn loco-manipulation policies in physics simulation, yielding successful policy trajectories for every object. Training with FORM-HOI improves the cross-domain generalization of 4D HOI reconstruction and motion forecasting methods. It also makes humanoid policy learning substantially more reliable. Project page: https://nvidia-isaac.github.io/FORM-HOI/"
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2612.17071",
+ "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+ "published": "Fri, 11 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://young-tianyi.github.io/driveverse/"
+ ],
+ "videos": [
+  "https://young-tianyi.github.io/driveverse/assets/driveverse-film.mp4",
+  "https://young-tianyi.github.io/driveverse/assets/driveverse-film.mp4?v=20261210-v6",
+  "https://young-tianyi.github.io/driveverse/assets/df-cutin-compare3.mp4?v=20261210-v8"
+ ],
+ "authors": "Tianyi Yang, Chenjin Wang, Zexuan Wen, Tiangang Luo, Tianle Chen, Zihan Zhou, Jun Gao, Wenzheng Chen",
+ "summary": "Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation. However, traffic events and participant behavior remain encoded in externally supplied layouts and trajectories rather than generated autonomously as the world evolves. We introduce DriveVerse, an agentic driving world model that autonomously constructs safety-critical scenarios and supports closed-loop interaction with driving policies. Built around a shared harness, DriveVerse integrates VLM-based subagents, a traffic execution layer, and a controllable multi-view video generator. Its inner interaction loop couples event composition, online actor control, state updates, and multi-view synthesis, while its outer refinement loop uses reference-grounded solvability assessment and experience memory to guide scenario construction. Using this framework, we construct the DriveVerse Benchmark of 90 Waymo-grounded scenarios featuring compound traffic conflicts, each supported by a successful reference rollout. Across 720 closed-loop rollouts, eight driving-policy configurations achieve success rates of only 20--50%, exposing substantial capability gaps. Further experiments validate targeted online actor control, reference-policy competence, and experience-guided scenario refinement. Our pipeline and benchmark will be publicly released."
+}

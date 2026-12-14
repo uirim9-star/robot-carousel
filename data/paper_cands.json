@@ -1,5 +1,101 @@
 [
  {
+  "id": "2612.17692",
+  "title": "Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search",
+  "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+  "pages": [
+   "https://skill-mosaic.github.io/"
+  ],
+  "videos": [
+   "https://skill-mosaic.github.io/assets/media/mosaic/mosaic-static-obs.mp4",
+   "https://skill-mosaic.github.io/assets/media/lazy/sim_cover.mp4",
+   "https://skill-mosaic.github.io/assets/media/upcoming/parallel_montage.mp4"
+  ],
+  "authors": "Itamar Mishani, Mukund Krishnakumar, Oren Salzman, Maxim Likhachev",
+  "summary": "Composing diverse skills enables robots to solve long-horizon manipulation tasks. Yet planning such compositions is computationally expensive, as it requires searching a vast space of parameterized skill sequences while evaluating candidate skills with a high-fidelity world model, such as a physics simulator. This leads to prohibitively long planning times, which limits the use of skill planners in online deployment. We introduce Fast-MOSAIC, a parallel skill-centric planner that distributes these evaluations asynchronously across many workers. The key insight is that in non-sequential planning, as in MOSAIC and its variant Lazy-MOSAIC, different parts of a plan can be evaluated without waiting for one another. In sequential planning, each skill starts from a state that earlier skills produce, so a plan of L skills needs L evaluations in sequence, however many workers are available. In non-sequential planning, generators can produce behaviors from sampled states and connectors link them, so the number of evaluations in sequence need not grow with L, and added workers can shorten planning time even on long horizons. Exploiting this structure, Fast-MOSAIC decouples plan construction from skill evaluation to sample skills, evaluate them, and validate candidate plans in parallel. On simulated cluttered manipulation tasks, Fast-MOSAIC achieves significant speedups over baselines while solving more tasks, often reducing planning time from dozens or hundreds of seconds to a few seconds. On a physical robot, this enables online full-horizon planning and replanning during execution in response to perception updates. Visit https://skill-mosaic.github.io/."
+ },
+ {
+  "id": "2612.17795",
+  "title": "Hide, Erase, or Replace? An Empirical Study of Cross-Gripper Policy Transfer",
+  "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+  "pages": [
+   "https://umi2umi.github.io"
+  ],
+  "videos": [
+   "https://umi2umi.github.io/hero.mp4",
+   "https://umi2umi.github.io/rollout_cup_source_cat.mp4",
+   "https://umi2umi.github.io/rollout_cup_umiair_success.mp4",
+   "https://umi2umi.github.io/cup_original_cat_uw.mp4",
+   "https://umi2umi.github.io/cup_hide_cat_uw.mp4",
+   "https://umi2umi.github.io/cup_erase_cat_uw.mp4",
+   "https://umi2umi.github.io/cup_replace_cat_uw.mp4",
+   "https://umi2umi.github.io/rollout_pusht_source_cat.mp4",
+   "https://umi2umi.github.io/rollout_pusht_umiair_success.mp4",
+   "https://umi2umi.github.io/pusht_original_cat_uw.mp4",
+   "https://umi2umi.github.io/pusht_hide_cat_uw.mp4",
+   "https://umi2umi.github.io/pusht_erase_cat_uw.mp4"
+  ],
+  "authors": "Jack Goler, Austin Patel, Chuer Pan, Shuran Song",
+  "summary": "Policies trained on wrist-camera observations are coupled to the gripper that collected them and degrade when deployed on another gripper. Proposed remedies hide the end-effector out of the model's attention, erase it from the image, or replace it with the target gripper. Prior works proposing these remedies find narrow cases where they shine. What is missing is a comprehensive evaluation across manipulation domains, diverse embodiments, and gripper transfer methodologies. We thus conduct an empirical study to compare three representative gripper transfer approaches against the unmodified-data control under matched conditions on six manipulation experiments. These experiments span prehensile and non-prehensile contact modes, manipulation domains beyond pick-and-place, and conflicting embodiment-specific manipulation strategies. We also study differing embodiments: grippers with varying finger geometry in the UMI family, human hand to dexterous hand, and varied gripper cameras. Surprisingly, unmodified source data consistently matched or outperformed other strategies under both zero-shot and finetuning conditions. Gripper transfer methods that edit the source data end up destroying fine-grained contact details or introduce artifacts that outweigh the benefits of narrowing the visual gap. Datasets collected on the wrong end-effector improve performance and are a pretraining resource rather than a liability, but current visual adaptation methods cost more than they return."
+ },
+ {
+  "id": "2612.17922",
+  "title": "Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification",
+  "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+  "pages": [
+   "https://ori-drs.github.io/SAGE-Map"
+  ],
+  "videos": [
+   "https://www.youtube.com/watch?v=YsneWGLRHEA",
+   "https://ori-drs.github.io/video/fly.mp4"
+  ],
+  "authors": "Siqi Tan, Jan Quenzel, Benjamin Aaron Snowdon, Yuhao Zhang, Dongjiao He, Daniele De Martini, Maurice Fallon",
+  "summary": "Large-scale dense metric 3D semantic mapping requires accurate geometry and generalizable semantics, which are difficult to achieve simultaneously with a single model or objective. Existing approaches either tightly couple semantics and geometry, compromising geometric accuracy and long-sequence scalability, or keep them separate, limiting information exchange. In this work, we propose SAGE-Map, a training-free, decoupled system for open-vocabulary mapping with controlled Semantic And Geometric Exchanges. In our system, SLAM provides metric poses and multi-view depth recovers dense geometry, with vision-language features fused into a semantic voxel map. To exchange information between decoupled stages, we introduce a proposal-verification mechanism: pose and depth priors generate correspondences filtered by semantic similarity for depth-scale correction, while semantic similarity ranking proposes revisits for geometric verification in loop closure. These exchanges recover depth accuracy under pose drift on TartanAir and halve the trajectory error on EuRoC-MH. For evaluation, we factor completion-aware IoU into labeling, coverage, and placement. On indoor and outdoor benchmarks, our system matches or surpasses recent methods in 3D semantic map quality. We further share our parkland dataset with accurate trajectories, semantic labels, and point clouds, and deploy it on an embedded device. Homepage: https://ori-drs.github.io/SAGE-Map"
+ },
+ {
+  "id": "2612.18403",
+  "title": "WorldMemory: Unifying Recall and Prediction in World Action Models",
+  "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+  "pages": [
+   "https://worldmemory-anonymous.github.io/"
+  ],
+  "videos": [
+   "https://worldmemory-anonymous.github.io/media/toast.mp4"
+  ],
+  "authors": "Jiahao Liu, Yupeng Zheng, Chaoyue Li, Yuhang Zheng, Zhongpu Xia, Haoran Li, Dongbin Zhao",
+  "summary": "World action models (WAMs) generate robot actions while predicting how these actions will change the scene. Nearly identical scenes may call for very different actions depending on what happened earlier. In long-horizon manipulation, a robot may need to keep an event in memory to choose the right action many steps later. During the intervening steps, a WAM can accurately predict scene changes and act correctly yet fail to retain the information needed for that decision. To address this problem, we introduce WorldMemory, an efficient WAM with native memory, in which a single visual diffusion transformer (World DiT) unifies historical recall and future prediction. The World DiT updates its memory recurrently based on the current observation. During training, it uses the same memory to predict future scenes and reconstruct video clips from different points in the past. Past observations thus provide direct supervision for memory updates, helping to reduce forgetting over long interactions. We also use roughly 3,500 hours of diverse robot manipulation trajectories for memory pretraining. At inference, the model reads a fixed number of memory tokens to predict future scenes and generate actions without recall queries, so the cost of processing history per decision does not grow with trajectory length. WorldMemory achieves task success rates of 86.67% on RMBench and 82.46% on RoboMemArena, surpassing the strongest baseline on each benchmark. Across four real-world manipulation tasks, it achieves a mean success rate of 70.83%, outperforming the strongest baseline by 30 percentage points. Project page: https://worldmemory-anonymous.github.io/"
+ },
+ {
+  "id": "2612.18819",
+  "title": "DexAnchor: Relation-Space Retargeting for Body-Referenced Geometry on Dexterous Humanoids",
+  "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+  "pages": [
+   "https://leggedrobotics.github.io/dexanchor/"
+  ],
+  "videos": [
+   "https://www.youtube.com/watch?v=-Wvp91Pzv6Y"
+  ],
+  "authors": "Gilbert Tanner, Matthias Heyrman, Mayank Mittal, Shengzhi Wang, Marco Hutter",
+  "summary": "Humanoid motion retargeting often tracks independently mapped body landmarks. This representation is poorly suited to motions where meaning depends on spatial relationships between body parts rather than on individual landmark positions. For instance, in sign language, placing a hand at the chin rather than the chest changes the lexical meaning. We present DexAnchor, a video-to-robot system built around a relation-space retargeter that preserves these interactions across embodiments. The retargeter transfers semantic surface anchors from a parametric human model to the robot's own surface geometry. It then maps distances between anchor pairs so that contact is preserved while larger separations scale with reach. A sparse whole-trajectory optimization uses these relational targets to generate smooth motions while accounting for joint limits and self-collision. DexAnchor combines this with fused body and hand reconstruction from monocular video and a gloss-conditioned policy covering 5,348 signs, and we demonstrate execution on a physical humanoid. Compared to prior baselines, DexAnchor reaches 77% of the labeled body contacts against 50%, with contact error 41 to 60% lower in every relation class, while matching them on standard whole-body metrics. We further demonstrate the applicability of the same retargeting formulation to conversational co-speech gestures and two additional humanoid embodiments. Additional material can be found at: https://leggedrobotics.github.io/dexanchor/"
+ },
+ {
+  "id": "2612.17667",
+  "title": "EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work",
+  "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+  "pages": [
+   "https://irvlutd.github.io/EgoREACH/"
+  ],
+  "videos": [
+   "https://irvlutd.github.io/EgoREACH/assets/video/hero_mesh.mp4",
+   "https://irvlutd.github.io/EgoREACH/assets/video/hero_plain.mp4",
+   "https://irvlutd.github.io/EgoREACH/assets/video/pipeline.mp4",
+   "https://irvlutd.github.io/EgoREACH/assets/video/vla_microwave_standard.mp4",
+   "https://irvlutd.github.io/EgoREACH/assets/video/vla_microwave_distractors.mp4"
+  ],
+  "authors": "Jikai Wang, Tianrui Wang, Justin Yue, Bowen Wen, Ziqian Wang, Kuan Fang, Hang Qiu, Xiaochen Liu, Yu Xiang",
+  "summary": "Capturing diverse human manipulation skills in real-world environments is essential for advancing visual understanding and robot learning, yet obtaining accurate 3D motion annotations at scale remains challenging. We introduce EgoREACH, a large-scale egocentric dataset capturing workers performing their everyday jobs, combining diverse real-world manipulation activities with spatially consistent camera trajectories, 3D hand poses, and time-aligned atomic-action descriptions. To generate these annotations at scale, we develop StereoREACH, an automatic pipeline that integrates stereo geometry, camera tracking, and inertial measurements to reconstruct camera and hand motion in a shared, gravity-aligned metric coordinate frame. We validate annotation accuracy against an independent multi-camera reference and demonstrate the use of EgoREACH for downstream learning. Downstream experiments show that EgoREACH improves egocentric hand pose estimation and makes pretrained robot policies more robust to unseen distractors in simulation. EgoREACH contains 433 hours of calibrated stereo video spanning 49,967 episodes, 37 workplace types, and 8 domains. To support research on human activity understanding, robot learning, and world modeling, we release EgoREACH and StereoREACH at https://irvlutd.github.io/EgoREACH/."
+ },
+ {
   "id": "2612.16040",
   "title": "When Does Tracking Error Matter in UMI? An Empirical Study of Pose Noise and Manipulation Performance",
   "published": "Fri, 11 Dec 2026 00:00:00 -0500",
@@ -21,60 +117,6 @@
   ],
   "authors": "Hong Li, Yue Xu, Yankang Dong, Yujun Shen, Nan Xue, Yong-Lu Li",
   "summary": "Data quality is critical to robot learning, encompassing acquisition quality and scene, object, and trajectory diversity. Previous studies primarily focus on increasing data diversity and selecting informative demonstrations, while intrinsic sensing quality remains less explored, with exceptions such as Robo-Fisheye's investigation of camera selection. In this work, we evaluate pose-tracker errors and their effects on policy learning. To this end, we mount multiple pose trackers in robot-end-effector and handheld configurations to simultaneously record the same motions and develop metrics to evaluate tracking accuracy. Building on this evaluation, we systematically investigate how trajectory noise affects task performance. Extensive experiments reveal three findings: (1) All evaluated trackers exhibit non-negligible error relative to the robot reference, with higher motion speeds increasing tracking errors. The HTC VIVE Ultimate Tracker achieves the highest overall accuracy in our evaluation. (2) Policies are robust within a limited noise range, and mild noise can improve task performance in some cases. Specifically, performance degradation is less than 10 % when relative pose noise is below 4.5 mm in translation and 0.7 degrees in rotation, or absolute pose noise is below 17 mm and 3 degrees, respectively. (3) Incorporating clean teleoperation data with two-stage training strategy can mitigate performance degradation caused by noisy tracjectory. Project page: https://lihongcs.github.io/robopose/."
- },
- {
-  "id": "2612.16126",
-  "title": "Live Imitation: Robot Learning in Minutes",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://aneeshers.github.io",
-   "https://ankile.com",
-   "https://johnyao93.github.io"
-  ],
-  "videos": [
-   "https://ankile.com/images/projects/live_imitation.mp4",
-   "https://ankile.com/images/projects/mulligan.mp4",
-   "https://ankile.com/images/projects/resfit_rl_timelapse_40x.mp4",
-   "https://ankile.com/images/projects/casher.mp4",
-   "https://ankile.com/images/projects/dexhub_instant_task_switching.mp4",
-   "https://ankile.com/images/projects/ankile2024resip.mp4",
-   "https://ankile.com/images/projects/video-dppo-real-hb.mp4",
-   "https://ankile.com/images/projects/juicer.mp4",
-   "https://ankile.com/images/projects/book_tracker.mp4",
-   "https://ankile.com/images/projects/threeggle.mp4",
-   "https://ankile.com/images/projects/wherefore.mp4",
-   "https://ankile.com/images/projects/run_track.mp4"
-  ],
-  "authors": "Aneesh Muppidi, Lars Ankile, John Hua Yao, Ajay Sridhar, Brian Kim, Chelsea Finn",
-  "summary": "Learning a reliable policy for a new manipulation task still takes hours or days of wall-clock time. Prior research has made significant progress optimizing for sample-efficient rather than time-efficient learning, often by collecting offline demonstrations and then using online human interventions and experience to improve the policy with imitation or reinforcement learning (RL). We find that a strikingly simple algorithm, which we call live imitation, can improve both the time and sample efficiency of learning over more complex prior approaches. Its core principle is to update the policy as quickly as possible: performing gradient steps concurrently with intervention collection and deploying the latest weights at every policy query, even mid-episode. We start this process from a randomly initialized policy, bypassing offline demonstration collection and pretraining. When precise human corrections are hard to provide, the data collected during live imitation can also seed residual RL, again without offline data. Across nine real-world bimanual tasks, live imitation, with optional RL, reaches 88 to 100% success on seven tasks in 17 to 40 minutes from robot power-on, and 63 to 69% on the two hardest tasks within an hour. On three of the four tasks where we compare against prior methods, it reaches high success before they even begin online learning. With the same online learning time, live imitation, with optional RL, outperforms prior human-in-the-loop imitation and RL methods by 12 to 25 percentage points with comparable or fewer online samples, even though these past methods use significant offline data and training."
- },
- {
-  "id": "2612.16385",
-  "title": "DriveSurgeon: LLM Agents Repair Autonomous Driving Policies by Weight Space Editing",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://lzrbit.github.io/DriveSurgeon/"
-  ],
-  "videos": [
-   "https://lzrbit.github.io/DriveSurgeon/assets/videos/S7_h_11_base.mp4",
-   "https://lzrbit.github.io/DriveSurgeon/assets/videos/S7_h_11_edit.mp4",
-   "https://lzrbit.github.io/DriveSurgeon/assets/videos/DriveSurgeon_promo.mp4"
-  ],
-  "authors": "Zirui Li, Zhiqi Mao, Dongming Wu, Qihang Huang, Zhan Chen, Zhidong Wang, Zitong Shan, Ziwei Liu, Chen Lv",
-  "summary": "A driving policy that fails in a specific situation is usually repaired by fine-tuning on demonstrations, which needs expert actions where it fails and can erode behaviour that worked before. We present DriveSurgeon, to our knowledge the first application of weight-space programming (WSP) to end-to-end autonomous driving: a large language model (LLM) agent repairs a frozen driving policy by editing a few of its weights directly. The agent reads weights and recorded features, writes new values in closed form, tests them in budgeted closed-loop rollouts, and may submit only a candidate that passes retention checks on ordinary driving; it uses no backpropagation and no expert actions in the failing situation. In CARLA, the agent edits 265 of the 69 million parameters of a TransFuser v6 policy, turning a never-active neuron into a detector of a car cutting in and wiring it to the brake. On cut-in-and-brake routes in two towns the agent never drove, strict success rises from 25.0 % to 83.3 %, and to 75.0 % in a repeat pass, with no route broken, and on 141 ordinary routes it completes 93.6 % in a single pass with no reproducible regression and unchanged route times; an agent that practised only on the failing scenario instead stalled the car on 27.7 % of them. In MetaDrive, all 18 sessions significantly improve a policy under localization drift; with retention checks, drifted success doubles from 21.0 % to 42.9 % while clean success stays at 98.8 %."
- },
- {
-  "id": "2612.16512",
-  "title": "Modular Information Contracts for Robotic Construction Tasks",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://petropoulakispanagiotis.github.io/construction-robotics-task-contracts/"
-  ],
-  "videos": [
-   "https://petropoulakispanagiotis.github.io/construction-robotics-task-contracts/assets/video_experiments.mp4"
-  ],
-  "authors": "Panagiotis Petropoulakis, Tamira Wrabel, Mohammad Reza Kolani, Sebastian Esser, Suhyung Jang, Andr\\'e Borrmann, Alois Christian Knoll",
-  "summary": "Integrating heterogeneous robots into construction workflows requires connecting construction information with robot-specific capabilities, tasks, and operational requirements. Rigid information structures are difficult to adapt as new robots and task types are introduced, while available information may be incomplete or inconsistent. To address these limitations, this paper proposes a set of modular information contracts that form the core of a task-centric extension to the Information Backbone for Robotic Construction (IBRC). These contracts facilitate adaptability and extensibility. Configurable information-resolution policies support the controlled resolution of information gaps. Layered validation and static screening identify inconsistencies across related contracts and unresolved task-specific execution prerequisites. The framework further connects execution feedback and observations with task-specific verification criteria, distinguishing reported completion from evidence-supported outcomes. The proposed framework is evaluated through controlled offline experiments, complemented by initial integration with the IBRC and robotic applications involving a Clearpath Husky A200 mobile manipulator and an autonomous tower crane. Supplementary materials are available in the project repository."
  },
  {
   "id": "2612.16773",
@@ -105,29 +147,6 @@
   "summary": "Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation. However, traffic events and participant behavior remain encoded in externally supplied layouts and trajectories rather than generated autonomously as the world evolves. We introduce DriveVerse, an agentic driving world model that autonomously constructs safety-critical scenarios and supports closed-loop interaction with driving policies. Built around a shared harness, DriveVerse integrates VLM-based subagents, a traffic execution layer, and a controllable multi-view video generator. Its inner interaction loop couples event composition, online actor control, state updates, and multi-view synthesis, while its outer refinement loop uses reference-grounded solvability assessment and experience memory to guide scenario construction. Using this framework, we construct the DriveVerse Benchmark of 90 Waymo-grounded scenarios featuring compound traffic conflicts, each supported by a successful reference rollout. Across 720 closed-loop rollouts, eight driving-policy configurations achieve success rates of only 20--50%, exposing substantial capability gaps. Further experiments validate targeted online actor control, reference-policy competence, and experience-guided scenario refinement. Our pipeline and benchmark will be publicly released."
  },
  {
-  "id": "2612.17324",
-  "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
-  "published": "Fri, 11 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://physhow.github.io"
-  ],
-  "videos": [
-   "https://physhow.github.io/media/a/stage.mp4",
-   "https://physhow.github.io/media/a/tube_s4.mp4",
-   "https://physhow.github.io/media/a/s5_expert.mp4",
-   "https://physhow.github.io/media/a/s6_seed3_fail.mp4",
-   "https://physhow.github.io/media/a/s6_seed3_pass.mp4",
-   "https://physhow.github.io/media/a/s6_seed0.mp4",
-   "https://physhow.github.io/media/a/s6_seed1.mp4",
-   "https://physhow.github.io/media/a/s6_seed2.mp4",
-   "https://physhow.github.io/media/a/s6_seed4.mp4",
-   "https://physhow.github.io/media/b/robot/s10_astra.mp4",
-   "https://physhow.github.io/media/b/robot/s10_hil.mp4"
-  ],
-  "authors": "Jieneng Chen, Ruihong Shen, Chengxin Qian, Evans Han, Haowen Zhou, Sean Wu, Joshua B. Tenenbaum, Zhanpeng He, James Zou, Jiajun Wu",
-  "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills when tilted, details a robot can learn only by trying. We present PhysHow, which grounds written procedures into simulation environments where such details become physical experience. From a guide, a coding agent writes the scene, subgoals with safety constraints, and physical interaction rules, and revises them from simulation diagnostics until the environment passes a physical fail-to-pass check. The goal must stay unmet when the robot stays still, and a closed-loop expert must reach it in every sampled scene, so environments are verified without human inspection. PhysHow achieves over 90% physical validity and produces PhysHow-Studio, a collection of 500 environments. Frontier agentic policies achieve at most 28.9% success on the evaluation set, revealing their limited ability to handle the diverse physical tasks. Practice in PhysHow-Studio raises average success across two models on unseen tasks from 25.0% to 37.5%, while expert demonstrations improve a $\\pi_{0.5}$ policy from 0% to 14.5% without human teleoperation. Surprisingly, PhysHow-derived experience also improves real-world robot execution without live human guidance: on tube insertion, two agentic models each succeed in all five trials, compared with three of five for a human-guided baseline, while more than halving mean trial duration. PhysHow paves a way for robots to turn written procedures into physical experience at scale."
- },
- {
   "id": "2612.15683",
   "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
   "published": "Fri, 11 Dec 2026 00:00:00 -0500",
@@ -150,32 +169,6 @@
   ],
   "authors": "Daniel Zou, Shalin Jain, Xianghui Xie, Ziqiang Huang, Hang Qiu, Umar Iqbal, Jiefeng Li, Jingrui Yu, Aleksandr Efitorov, Xinghao Zhu, Huihua Zhao, Jan Kautz, Yan Chang, Soha Pouya, Stan Birchfield, Hesam Rabeti, Bowen Wen",
   "summary": "Learning to reconstruct, forecast, and imitate human-object interactions (HOI) requires 4D data that records how both the person and the object move. Existing 4D HOI datasets, however, remain small, because they rely on markers, wearable sensors, or manual annotation. We introduce FORM-HOI, a large-scale 4D HOI dataset captured without markers or wearable sensors, with 43.6 hours of multiview stereo video of 50 subjects interacting with 96 everyday objects. An automatic pipeline annotates the recordings by fusing per-view predictions of vision foundation models into whole-body motion and metric 6-DoF object trajectories. Automated checks and a lightweight human review then flag failure segments without changing any pose. Against marker-based motion capture, the annotations reach centimeter-level accuracy. We further retarget the interactions onto a humanoid robot and learn loco-manipulation policies in physics simulation, yielding successful policy trajectories for every object. Training with FORM-HOI improves the cross-domain generalization of 4D HOI reconstruction and motion forecasting methods. It also makes humanoid policy learning substantially more reliable. Project page: https://nvidia-isaac.github.io/FORM-HOI/"
- },
- {
-  "id": "2612.14276",
-  "title": "TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands",
-  "published": "Thu, 10 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://jingliangli.com/",
-   "https://jiajindou.com/",
-   "https://si-lhouette.github.io/"
-  ],
-  "videos": [
-   "https://jiajindou.com/images/ADAPT_mini.mp4",
-   "https://jiajindou.com/images/APEX_mini.mp4",
-   "https://jiajindou.com/images/MARS_mini.mp4",
-   "https://jiajindou.com/images/FWM_mini.mp4",
-   "https://jiajindou.com/images/FLASH_mini.mp4",
-   "https://jiajindou.com/images/PhyFilter_mini.mp4",
-   "https://jiajindou.com/images/A2A_mini.mp4",
-   "https://jiajindou.com/images/ICRA_26_mini.mp4",
-   "https://jiajindou.com/images/IJRR_mini.mp4",
-   "https://www.youtube.com/watch?v=1sLnpcTjXg4",
-   "https://jiajindou.com/images/TRO_mini.mp4",
-   "https://www.youtube.com/watch?v=1t8NqQ5C3Co"
-  ],
-  "authors": "Jingliang Li, Jindou Jia, Yuman Gao, Jiahua Dong, Yuxuan Hu, Tuo An, Jinpeng Liu, Daoyuan Zhu, Bofan Lyu, Jiayi Li, Jianfei Yang",
-  "summary": "Dexterous hands could let robots handle everyday objects as humans do. Toward this goal, flow-matching policies are increasingly used to imitate dexterous skills from diverse demonstrations. However, when the load, friction, or fragility of an object changes beyond the demonstrations, even policies with tactile input often fail to adapt their grip force, since imitation alone cannot handle such changes. This paper introduces TACT, which adaptively controls the grip force of a flow-matching policy by tuning its initial noise. During training, each demonstration is paired with an initial noise whose component along a fixed force axis increases with its grip force. For an optimally trained policy, we prove that each value of this component commands a fixed quantile of the demonstrated grip forces, so moving the noise along this axis changes how firmly the hand grasps. During execution, TACT moves the noise along this axis toward the grip force that the load requires, in a closed loop with fingertip tactile feedback. With further real-time chunk interpolation, each correction takes effect within the current action chunk, so sudden load changes need not wait for the next policy inference. In simulation, on four tasks with unknown load, friction, and fragility, TACT keeps a stable grasp in 85.7% of episodes, against 57.3% to 73.0% for the same architecture trained with prevalent flow matching, tactile input, or a force condition. On a real hand, it succeeds in 81.3% of 80 trials across two tasks with unknown loads, against at most 51.3% for the baselines."
  },
  {
   "id": "2612.14572",
@@ -210,27 +203,6 @@
   ],
   "authors": "Jiaji Deng, Hao Chen, Yue Wu, Zhaoyang Liu, Bolin Ding",
   "summary": "Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting continual human interaction, persistent physical state, and cross-day self-improvement. To address this gap, we introduce Robot Daily Exam (RDE), a benchmark in which an agent works 10 consecutive workdays in each of six realistic workplaces: Home, Office, Hospital, Library, Restaurant, and Supermarket. Each workplace includes a stateful user simulator that models daily routines and human-robot collaboration. Agents must operate continuously across workdays and distill interactive feedback into reusable workspace notes and control code, which tests their ability to self-improve in physical environments. We evaluate frontier multimodal large language models (MLLMs) using the same Codex harness. Our main findings are threefold: (1) In the low-level motor-only (motors) mode, GPT-6.2 Astra (31.7%) and GPT-6.2 Sol (31.5%) substantially outperform all other models (0.3%-6.6%), and the top five models all achieve positive cross-day gains (+1.9%-6.1%). (2) Cross-day memory yields consistent improvements across model tiers (+13.2%); keeping workplace constraints as hidden context lowers Day 1 scores relative to upfront disclosure, but interactive feedback drives richer workspace accumulation, and hidden context overtakes disclosed context on Days 6-10. (3) Using the user simulator as a verifier closely tracks physical verification in overall model rankings, yet systematically overestimates subtask completion, underscoring the need to decouple dialogue feedback from physical verification."
- },
- {
-  "id": "2612.15479",
-  "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
-  "published": "Thu, 10 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://pcseanlo.github.io/",
-   "https://kashu7100.github.io/",
-   "https://offjangir.github.io/"
-  ],
-  "videos": [
-   "https://kashu7100.github.io/images/projpic/higennto_teaser.mp4",
-   "https://kashu7100.github.io/images/projpic/embodiedswe_teaser_loop.mp4",
-   "https://offjangir.github.io/assets/video/aftermath.mp4",
-   "https://offjangir.github.io/assets/video/doppel.mp4",
-   "https://offjangir.github.io/assets/video/30k_hours.mp4",
-   "https://offjangir.github.io/assets/video/motionforesight.mp4",
-   "https://offjangir.github.io/assets/video/robotarena360.mp4"
-  ],
-  "authors": "Pang-Chi Lo, Kashu Yamazaki, Yash Jangir, Brian Yang, Yidi Zhang, Katerina Fragkiadaki",
-  "summary": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena$\\infty$ 360, a framework for scalable, simulation-native evaluation of robot policies. Given a single image of a real manipulation environment, RobotArena$\\infty$ 360 constructs a fully 3D interactive digital twin by combining generative Gaussian reconstruction with metric alignment and collision-aware geometry, supporting arbitrary camera viewpoints including wrist cameras and exposing privileged physical state for evaluation. RobotArena$\\infty$ 360 further introduces agentic scoring: rather than using foundation models to evaluate rollout videos directly, we harness a coding agent to translate natural-language tasks into deterministic programs over simulator state. These programs decompose tasks into interpretable physical milestones and measure both binary success and continuous progress without model inference at evaluation time. We instantiate 20 environments from DROID and benchmark six state-of-the-art policies spanning diverse architectures. Our experiments uncover substantial performance differences obscured by binary success alone and show that agent-generated evaluators align more closely with human judgment than VLM-based scoring does. We also pinpoint key sources of simulation-evaluation mismatch, including shadows, controller dynamics, and inference latency. Together, RobotArena$\\infty$ 360 turns existing robot datasets into programmable evaluation platforms even under limited camera views or lack of complete environment or object scans, while substantially reducing human effort and cost."
  },
  {
   "id": "2612.14063",
@@ -277,20 +249,6 @@
   ],
   "authors": "Omar Alama, Rajesh Padgilwar, Anthony Tan, Omid Alizadeh, Sebastian Scherer, Luca Carlone",
   "summary": "Grounding natural language in 3D space is a key enabler for embodied intelligence, augmented reality, and other computer vision applications. Yet 3D grounding methods mostly focus on objects, and fail to ground free space and surfaces (e.g., \"the space behind the sofa\"), which are crucial for search, cleaning, and object placement tasks. The few methods for free-space grounding predict points in a single image, thus failing to reason beyond occlusions. We present FreeGround, a multi-modal large language model that unifies grounding of free space, surfaces, and objects in 3D from multi-view images, by predicting a 3D Gaussian mixture density over the scene. To train FreeGround, we build a scalable data generation pipeline over annotated 3D scans and create a dataset of 3.2M question-density pairs. In extensive experiments, we show that FreeGround provides a unified solution for 3D free-space grounding, object grounding, and 2D pointing. On 3D free-space grounding, FreeGround outperforms strong agentic methods by +22%. It also reaches 63.5 Acc@0.25 on ScanRefer without object proposals, a new state of the art among RGB-only methods."
- },
- {
-  "id": "2612.14342",
-  "title": "RayWrist: Geometry-Guided Wrist-Token Completion for Frozen Vision-Language-Action Models",
-  "published": "Thu, 10 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://seunghub.github.io/RayWrist-page"
-  ],
-  "videos": [
-   "https://seunghub.github.io/assets/videos/overview_longer.mp4",
-   "https://seunghub.github.io/assets/attention/videos/mug-tokens.mp4"
-  ],
-  "authors": "Seunghun Baek, Minjae Lee, Won Hwa Kim",
-  "summary": "Pretrained vision-language-action models (VLAs) heavily rely on wrist views that may be unavailable at deployment. We introduce RayWrist, a learned adapter that completes missing wrist features while keeping the pretrained visual encoder and policy frozen. Robot-camera geometry selects a tool-centered crop to expose local interaction cues and organizes its features in a tool-frame grid. A learned readout aggregates spatial evidence along wrist-camera rays to complete the policy's native wrist tokens. Deployment uses retained RGB observations, robot state, and camera calibration, without depth sensing or additional cameras. Since pretrained weights stay unchanged, the same policy can handle both full-view and missing-wrist settings by enabling adapters only as needed. With full-view conditioning alignment during adapter training, RayWrist exceeds native fine-tuning on LIBERO without wrist RGB by 7.7pp and 5.15pp for $\\pi_{0.5}$ and GR00T N1.7, respectively. Experiments on RoboTwin 2.0 and a bimanual real robot further demonstrate effective adaptation to wrist-view loss. Beyond adaptation, jointly training RayWrist with the policy also improves head-camera-only learning on RoboCasa."
  },
  {
   "id": "2612.14840",

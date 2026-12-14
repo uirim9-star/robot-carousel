@@ -1,0 +1,14 @@
+{
+ "id": "2612.17922",
+ "title": "Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification",
+ "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://ori-drs.github.io/SAGE-Map"
+ ],
+ "videos": [
+  "https://www.youtube.com/watch?v=YsneWGLRHEA",
+  "https://ori-drs.github.io/video/fly.mp4"
+ ],
+ "authors": "Siqi Tan, Jan Quenzel, Benjamin Aaron Snowdon, Yuhao Zhang, Dongjiao He, Daniele De Martini, Maurice Fallon",
+ "summary": "Large-scale dense metric 3D semantic mapping requires accurate geometry and generalizable semantics, which are difficult to achieve simultaneously with a single model or objective. Existing approaches either tightly couple semantics and geometry, compromising geometric accuracy and long-sequence scalability, or keep them separate, limiting information exchange. In this work, we propose SAGE-Map, a training-free, decoupled system for open-vocabulary mapping with controlled Semantic And Geometric Exchanges. In our system, SLAM provides metric poses and multi-view depth recovers dense geometry, with vision-language features fused into a semantic voxel map. To exchange information between decoupled stages, we introduce a proposal-verification mechanism: pose and depth priors generate correspondences filtered by semantic similarity for depth-scale correction, while semantic similarity ranking proposes revisits for geometric verification in loop closure. These exchanges recover depth accuracy under pose drift on TartanAir and halve the trajectory error on EuRoC-MH. For evaluation, we factor completion-aware IoU into labeling, coverage, and placement. On indoor and outdoor benchmarks, our system matches or surpasses recent methods in 3D semantic map quality. We further share our parkland dataset with accurate trajectories, semantic labels, and point clouds, and deploy it on an embedded device. Homepage: https://ori-drs.github.io/SAGE-Map"
+}

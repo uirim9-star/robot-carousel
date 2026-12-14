@@ -1,0 +1,24 @@
+{
+ "id": "2612.17795",
+ "title": "Hide, Erase, or Replace? An Empirical Study of Cross-Gripper Policy Transfer",
+ "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://umi2umi.github.io"
+ ],
+ "videos": [
+  "https://umi2umi.github.io/hero.mp4",
+  "https://umi2umi.github.io/rollout_cup_source_cat.mp4",
+  "https://umi2umi.github.io/rollout_cup_umiair_success.mp4",
+  "https://umi2umi.github.io/cup_original_cat_uw.mp4",
+  "https://umi2umi.github.io/cup_hide_cat_uw.mp4",
+  "https://umi2umi.github.io/cup_erase_cat_uw.mp4",
+  "https://umi2umi.github.io/cup_replace_cat_uw.mp4",
+  "https://umi2umi.github.io/rollout_pusht_source_cat.mp4",
+  "https://umi2umi.github.io/rollout_pusht_umiair_success.mp4",
+  "https://umi2umi.github.io/pusht_original_cat_uw.mp4",
+  "https://umi2umi.github.io/pusht_hide_cat_uw.mp4",
+  "https://umi2umi.github.io/pusht_erase_cat_uw.mp4"
+ ],
+ "authors": "Jack Goler, Austin Patel, Chuer Pan, Shuran Song",
+ "summary": "Policies trained on wrist-camera observations are coupled to the gripper that collected them and degrade when deployed on another gripper. Proposed remedies hide the end-effector out of the model's attention, erase it from the image, or replace it with the target gripper. Prior works proposing these remedies find narrow cases where they shine. What is missing is a comprehensive evaluation across manipulation domains, diverse embodiments, and gripper transfer methodologies. We thus conduct an empirical study to compare three representative gripper transfer approaches against the unmodified-data control under matched conditions on six manipulation experiments. These experiments span prehensile and non-prehensile contact modes, manipulation domains beyond pick-and-place, and conflicting embodiment-specific manipulation strategies. We also study differing embodiments: grippers with varying finger geometry in the UMI family, human hand to dexterous hand, and varied gripper cameras. Surprisingly, unmodified source data consistently matched or outperformed other strategies under both zero-shot and finetuning conditions. Gripper transfer methods that edit the source data end up destroying fine-grained contact details or introduce artifacts that outweigh the benefits of narrowing the visual gap. Datasets collected on the wrong end-effector improve performance and are a pretraining resource rather than a liability, but current visual adaptation methods cost more than they return."
+}
