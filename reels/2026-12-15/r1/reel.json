@@ -1,0 +1,15 @@
+{
+ "id": "2612.22832",
+ "title": "Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities",
+ "page": "https://matcha-humanoid.github.io/",
+ "meta": {"topic": "휴머노이드", "where": "실제 로봇"},
+ "hook": ["추적기를 골라 쓰는 휴머노이드", "30번 중 14번에서 28번"],
+ "clips": [
+  {"video": "v0.mp4", "start": 0, "end": 25.2, "speed": 1.5, "label": "실제 로봇"},
+  {"video": "v3.mp4", "start": 0, "end": 10.1, "speed": 1, "label": "실제 로봇"},
+  {"video": "v4.mp4", "start": 0, "end": 21.3, "speed": 1.5, "label": "실제 로봇"}
+ ],
+ "caption_ig": "휴머노이드가 계단을 오르고 상자를 나르는 동안 상황마다 다른 제어기로 바꿔 가며 움직여요. 실제 로봇 30번 시도에서 손으로 짠 전환 규칙은 14번, MATCHA는 28번 성공했어요.\n\n실제 Unitree G1이 계단을 올라가 상자를 옮기고, 계단을 내려와 문을 밀어 열어요. 화면 왼쪽 위 이름이 지금 몸을 움직이는 추적기예요. 계단을 잘 오르는 추적기는 상자를 못 다루고, 상자를 잘 다루는 추적기는 계단을 거의 못 올라요. 한 가지 추적기만으로는 긴 작업을 끝내기 어려워요.\n\n방법: 모션 추적기(사람 동작을 따라 하도록 미리 학습된 제어기) 4개를 그대로 두고, MATCHA가 0.2초마다 어느 추적기를 쓸지와 참조 동작의 어느 지점에서 시작할지를 골라요. 사용자나 LLM 에이전트는 추적기 이름 대신 몸 위치, 자세, 손목, 상자 가운데 무엇이 중요한지 가중치로만 알려 줘요. 로봇이 밀려서 뒤처지면 참조 동작을 최대 3초 되감아(rewind) 따라잡게 해요. 학습은 IsaacSim 시뮬레이션에서만 했어요.\n\n결과(실제 로봇, Unitree G1, 짧은 참조 동작 10개를 3번씩 총 30번): MATCHA는 28번, 활동 구간을 미리 알려 준 수작업 전환 규칙은 14번 성공했어요. 참조 동작 10개 중 7개에서 더 나았고 더 나쁜 것은 없었어요.\n결과(시뮬레이션, 학습에 쓰지 않은 동작으로 만든 긴 작업): 완료율이 IsaacSim 84.1%, MuJoCo 68.5%로 가장 강한 단일 추적기보다 각각 37.6, 27.7포인트 높았어요.\n\n한계: 저자들은 MATCHA가 가진 추적기들의 능력을 넘지 못한다고 적었어요. 추적기를 하나 더하려면 시뮬레이션 데이터를 새로 모아 다시 학습해야 하고, 참조 동작도 미리 주어져야 해요. 실제 로봇 비교는 30번으로 규모가 작아요. 로봇은 상자와 문을 보지 못하고, 상자는 정해진 자리에 놓았어요. 실험 중 로봇은 안전용 가대(gantry)에 연결돼 있었어요.\n\n영상: 프로젝트 페이지의 실제 로봇 시연 영상이에요. 30번 비교 실험과 따로 찍은 시연이고, 첫 번째와 세 번째 영상은 1.5배속으로 줄였어요.\n\n논문: Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities\n저자: Xialin He, Runpei Dong, Wentao Ni, Saurabh Gupta, Ruihan Yang, C. Karen Liu (Amazon FAR, UIUC, UCSD, 스탠퍼드대)\narXiv: https://arxiv.org/abs/2612.22832\n영상 출처: 프로젝트 페이지 https://matcha-humanoid.github.io/ (실제 로봇 영상)\n\n#로봇 #휴머노이드 #모션추적 #논문리뷰 #오늘의로봇",
+ "caption_threads": "휴머노이드가 계단을 오르고 상자를 나르는 동안 상황마다 다른 제어기로 바꿔 가며 움직여요. 실제 로봇 30번 시도에서 손으로 짠 전환 규칙은 14번, MATCHA는 28번 성공했어요.\n\n미리 학습된 추적기 4개 가운데 0.2초마다 하나를 고르고, 뒤처지면 참조 동작을 되감아요. 시뮬레이션 완료율은 IsaacSim 84.1%, MuJoCo 68.5%였어요.\n\n한계: 가진 추적기 능력을 넘지 못하고, 실제 로봇 비교는 30번뿐이에요.\n\n논문(Amazon FAR, UIUC): https://arxiv.org/abs/2612.22832",
+ "facts": []
+}

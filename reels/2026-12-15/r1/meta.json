@@ -1,0 +1,24 @@
+{
+ "id": "2612.22832",
+ "title": "Playing to Their Strengths: Matching Task Objectives to Humanoid Motion-Tracker Capabilities",
+ "published": "Tue, 15 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://matcha-humanoid.github.io/"
+ ],
+ "videos": [
+  "https://matcha-humanoid.github.io/media/g1-stairs-then-box-tag.mp4?v=4ec35a93",
+  "https://matcha-humanoid.github.io/media/g1-stairs-then-heart-tag.mp4?v=6003bf49",
+  "https://matcha-humanoid.github.io/media/g1-box-then-knock-tag.mp4?v=cceff96e",
+  "https://matcha-humanoid.github.io/media/g1-step-down-push-door-tag.mp4?v=677e6246",
+  "https://matcha-humanoid.github.io/media/g1-down-to-box-ours.mp4",
+  "https://matcha-humanoid.github.io/media/g1-down-to-box-scenebot-only.mp4",
+  "https://matcha-humanoid.github.io/media/g1-down-to-box-hero-s-only.mp4",
+  "https://matcha-humanoid.github.io/media/g1-down-to-box-sonic-only.mp4",
+  "https://matcha-humanoid.github.io/media/g1-down-to-box-gac-only.mp4",
+  "https://matcha-humanoid.github.io/media/how-matcha-decides.mp4?v=h10cce44e",
+  "https://matcha-humanoid.github.io/media/fig/ov-ref-hand.mp4?v=h6415c057",
+  "https://matcha-humanoid.github.io/media/fig/ov-ref-pick.mp4?v=h594f3867"
+ ],
+ "authors": "Xialin He, Runpei Dong, Wentao Ni, Saurabh Gupta, Ruihan Yang, C. Karen Liu",
+ "summary": "Long-horizon humanoid tasks need diverse capabilities, such as accurate wrist tracking for manipulation, whole-body interaction to carry large objects, and precise foot placement on stairs. Many pretrained motion trackers exist, but each excels at only some. We introduce MATCHA, a scheduler that takes the best of existing trackers to finish a task as the user wants. A user or an LLM agent states what matters as weights over four objectives (world-frame body position, posture, wrist pose, box position and tilt), without naming a tracker. Because handovers between trackers succeed only from suitable states and disturbances can leave the robot behind its reference, MATCHA learns to pick, from the robot's state, which frozen tracker to run and where in the reference to start, rewinding it when the robot lags. On long tasks from clips unused in MATCHA's training, it completes 84.1% in IsaacSim and 68.5% in MuJoCo, 37.6 and 27.7 points above the strongest single tracker, and exceeds three adapted scheduling methods and a hand-written switch told where each activity begins. An LLM agent completes more tasks by stating weights than by picking trackers. On tabletop hand motion in simulation and on a real Unitree G1, the weights steer tracker selection and trade wrist against world-frame accuracy. Rewinding raises completion under strong backward pushes for all six training seeds. On the real G1, MATCHA completes 28 of 30 online runs, against 14 for the hand-written switch."
+}

@@ -1,0 +1,17 @@
+{
+ "id": "2612.20459",
+ "title": "MemoryDP: Memory-Augmented Causal Diffusion Policy for State-Ambiguous Manipulation",
+ "published": "Tue, 15 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://memorydp.github.io/"
+ ],
+ "videos": [
+  "https://memorydp.github.io/assets/videos/piper_cup_recall.mp4",
+  "https://memorydp.github.io/assets/videos/piper_button_tapping.mp4",
+  "https://memorydp.github.io/assets/videos/nero_shell_game.mp4",
+  "https://memorydp.github.io/assets/videos/nero_observe_and_repeat.mp4",
+  "https://memorydp.github.io/assets/videos/nero_look_and_press.mp4"
+ ],
+ "authors": "Zhiwei Yang, Qingda Hu, Ke Wu, Ziheng Qiu, Shanshuai Yuan, Jieru Zhao, Wenchao Ding",
+ "summary": "Modern visuomotor policies have made rapid progress in robotic manipulation, but typically rely on short-term observations and struggle to capture non-Markovian dependencies. This limitation becomes critical in state-ambiguous manipulation, where visually recurring observations appear at different task phases and require different subsequent actions. We propose MemoryDP, a memory-augmented causal diffusion policy that organizes observation history into anchor, working, and episodic memory stores and conditions causal action denoising jointly on retrieved memory tokens and a historical-action prefix. To evaluate this disambiguation capability, we further introduce SABench, a controlled simulation benchmark that evaluates history-based disambiguation under recurring observations without relying on color, digit, or language recognition. Experiments spanning simulation and real-world robotic tasks show that MemoryDP outperforms representative baselines, while detailed ablations quantify how individual memory stores and key design choices affect performance, providing empirical insights for memory-aware visuomotor policy design. Project page: https://memorydp.github.io/"
+}

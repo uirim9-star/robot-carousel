@@ -1,0 +1,15 @@
+{
+ "id": "2612.20830",
+ "title": "Quad-Explorer: A Voxel-Centric Autonomous 3D Exploration System for Quadrupedal Search and Rescue in Complex Environments",
+ "page": "https://zhechen003.github.io/Quad-Explorer/",
+ "meta": {"topic": "보행", "where": "실제 로봇"},
+ "hook": ["네발 로봇이 혼자 건물 탐사", "실제 건물 6곳 탐사 완료"],
+ "clips": [
+  {"video": "v0.mp4", "start": 1, "end": 16, "speed": 1.5, "label": "실제 로봇, 잔해 건물"},
+  {"video": "v0.mp4", "start": 100, "end": 130, "speed": 2, "label": "실제 로봇, 원본 타임랩스"},
+  {"video": "v0.mp4", "start": 166, "end": 216, "speed": 2, "label": "실제 로봇, 원본 타임랩스 포함"}
+ ],
+ "caption_ig": "바퀴 달린 네발 로봇이 지도 없이 건물 여러 층을 혼자 탐사했어요. 시뮬레이션 다섯 장면에서 스캔 범위를 끝까지 채웠고, 비교한 방법들은 8.01%에서 76.81%에 그쳤어요.\n\n잔해가 널린 건물에서 로봇이 계단을 올라 다음 층으로 가고, 마지막에는 정해 둔 구조 대상 표적을 찾아내요. 처음 보는 곳에서는 어디가 밟고 설 수 있는 땅인지, 어느 계단이 위층과 이어지는지 미리 알 수 없어서 어려워요.\n\n방법: 로봇 주변 공간을 작은 정육면체 칸(복셀)으로 나누고, 칸마다 막혔는지, 밟고 설 수 있는지, 로봇이 거기까지 갈 수 있는지를 함께 적어요. 탐사 계획기는 이 지도에서 아직 모르는 곳과 덜 본 땅을 함께 목표로 삼아요. 지금 있는 높이 구간(working band)을 먼저 다 돌고 나서 다른 층으로 넘어가서 계단을 괜히 오르내리지 않아요.\n\n결과(시뮬레이션, MuJoCo의 Unitree Go2, 장면 5개): 다섯 장면 모두 스캔 범위를 끝까지 채웠어요. 비교한 TARE, FAEL, 3DMR은 8.01%에서 76.81%였어요.\n\n결과(실제 로봇, Unitree Go2-W, 건물 6곳): 여섯 건물 모두 정해진 구역 탐사를 끝냈어요. 가장 큰 건물 1에서는 2424초 동안 1277.8 m를 혼자 다녔어요. 계산은 전부 로봇에 실린 Jetson Orin NX에서 돌았어요. 잔해 건물 수색 시연(한 번)에서는 표적을 찾았어요.\n\n한계: 저자가 한계 절을 따로 두지는 않았고, 앞으로 지형의 의미 이해와 더 정교한 보행 가능성 모델을 넣겠다고 했어요. «끝까지 채웠다»는 논문이 정한 스캔 범위 지표 기준이에요. 실제 건물 실험은 건물마다 결과 한 줄이고, 다른 방법과 비교하지 않았고 반복 횟수도 밝히지 않았어요. 시뮬레이션은 다리만 있는 Go2, 실제 실험은 바퀴 달린 Go2-W라 로봇이 달라요.\n\n영상: 프로젝트 페이지의 실제 로봇 영상이에요. 잔해 건물 장면은 1.5배속, 건물 탐사와 수색 장면은 원본 타임랩스를 다시 2배속으로 줄였어요.\n\n논문: Quad-Explorer: A Voxel-Centric Autonomous 3D Exploration System for Quadrupedal Search and Rescue in Complex Environments\n저자: Zhe Chen, Han Zheng, Yifan Zhang, Yudong Huang, Ming Yang, Tong Qin (상하이교통대)\narXiv: https://arxiv.org/abs/2612.20830\n영상 출처: 프로젝트 페이지 https://zhechen003.github.io/Quad-Explorer/ (실제 로봇 영상)\n\n#로봇 #사족보행 #자율탐사 #논문리뷰 #오늘의로봇",
+ "caption_threads": "바퀴 달린 네발 로봇이 지도 없이 건물 여러 층을 혼자 탐사했어요. 실제 건물 6곳에서 모두 정해진 구역 탐사를 끝냈고, 가장 큰 건물에서는 2424초 동안 1277.8 m를 다녔어요.\n\n시뮬레이션 다섯 장면에서는 스캔 범위를 끝까지 채웠고, 비교한 방법들은 8.01%에서 76.81%였어요.\n\n한계: 실제 실험은 다른 방법과 비교하지 않았고 반복 횟수도 밝히지 않았어요.\n\n논문(상하이교통대): https://arxiv.org/abs/2612.20830",
+ "facts": []
+}

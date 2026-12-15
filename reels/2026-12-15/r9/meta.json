@@ -1,0 +1,22 @@
+{
+ "id": "2612.20904",
+ "title": "RTGR: Request, Teach, Ground, and Reuse for Agentic Robot Skill Learning through Kinesthetic Teaching",
+ "published": "Tue, 15 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://rtgr-robot.github.io/"
+ ],
+ "videos": [
+  "https://rtgr-robot.github.io/media/rtgr.mp4",
+  "https://rtgr-robot.github.io/media/upper-validation.mp4",
+  "https://rtgr-robot.github.io/media/upper-reuse.mp4",
+  "https://rtgr-robot.github.io/media/upper-red-block.mp4",
+  "https://rtgr-robot.github.io/media/lower-validation.mp4",
+  "https://rtgr-robot.github.io/media/lower-reuse.mp4",
+  "https://rtgr-robot.github.io/media/lower-blue-block.mp4",
+  "https://rtgr-robot.github.io/media/flip-validation.mp4",
+  "https://rtgr-robot.github.io/media/flip-reuse.mp4",
+  "https://rtgr-robot.github.io/media/flip-can.mp4"
+ ],
+ "authors": "Wonjun Jo, Yohan Park, Nam Hyeon-Woo, In So Kweon, Tae-Hyun Oh",
+ "summary": "LLM-based coding agents operate robots by automatically generating, executing, and reusing skill code. It discovers the useful motion skill through trial and error. However, there are challenges in real-world scenarios, where obstacles and the robot's own physical constraints require specific motions that agents struggle to discover. In this case, human's direct physical guides to the robot can be a direct supervision as Kinesthetic teaching, but demonstrating an entire task is labor-intensive and yields scene-specific trajectories, i.e., overfit. To effectively leverage Kinesthetic teaching, we present RTGR (Request, Teach, Ground, and Reuse), an agentic framework that requests teaching for failed task segments and converts measured robot motion into reusable skill code. Candidate motions undergo planning and collision checks before execution; repeated planning refusals trigger a demonstration request for the failed action. RTGR encodes demonstrated relative motion in callable skill functions, separating stored motion measurements from scene-dependent inputs. These functions generate motion targets from current observations while preserving the measured motion relations. The resulting skills are validated through autonomous execution and stored for reuse. In real-world experiments, RTGR substantially improves task success under physical constraints and enables the reuse of learned skills across novel placements and objects. Project page: https://rtgr-robot.github.io/"
+}

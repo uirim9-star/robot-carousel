@@ -1,0 +1,24 @@
+{
+ "id": "2612.20830",
+ "title": "Quad-Explorer: A Voxel-Centric Autonomous 3D Exploration System for Quadrupedal Search and Rescue in Complex Environments",
+ "published": "Tue, 15 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://zhechen003.github.io/Quad-Explorer/"
+ ],
+ "videos": [
+  "https://zhechen003.github.io/Quad-Explorer/video/Quad-Explorer_v5_50MB_original_resolution.mp4?v=paper-20261213",
+  "https://zhechen003.github.io/Quad-Explorer/video/building_4_longbinlou.mp4?v=paper-20261213",
+  "https://zhechen003.github.io/Quad-Explorer/video/preview/building_4_longbinlou.mp4?v=paper-20261213",
+  "https://zhechen003.github.io/Quad-Explorer/video/building_6_xiayuan.mp4?v=paper-20261213",
+  "https://zhechen003.github.io/Quad-Explorer/video/preview/building_6_xiayuan.mp4?v=paper-20261213",
+  "https://zhechen003.github.io/Quad-Explorer/video/building_3_dongzhongyuan.mp4?v=paper-20261213",
+  "https://zhechen003.github.io/Quad-Explorer/video/preview/building_3_dongzhongyuan.mp4?v=paper-20261213",
+  "https://zhechen003.github.io/Quad-Explorer/video/building_2_dongxiayuan.mp4?v=paper-20261213",
+  "https://zhechen003.github.io/Quad-Explorer/video/preview/building_2_dongxiayuan.mp4?v=paper-20261213",
+  "https://zhechen003.github.io/Quad-Explorer/video/building_1_chenruiqiu.mp4?v=paper-20261213",
+  "https://zhechen003.github.io/Quad-Explorer/video/preview/building_1_chenruiqiu.mp4?v=paper-20261213",
+  "https://zhechen003.github.io/Quad-Explorer/video/building_5_puyuan.mp4?v=paper-20261213"
+ ],
+ "authors": "Zhe Chen, Han Zheng, Yifan Zhang, Yudong Huang, Ming Yang, Tong Qin",
+ "summary": "Autonomous 3D exploration is a fundamental capability for robots performing search-and-rescue operations in unknown and complex environments. The superior terrain adaptability of quadruped robots makes them particularly promising for such applications. However, exploiting their locomotion capabilities for autonomous exploration requires identifying traversable and reachable terrain from incomplete observations and coordinating exploration across different elevations. In this work, we present Quad-Explorer, a voxel-centric autonomous 3Dexploration system for quadruped robots. We introduce a terrain-aware voxel mapping method that integrates environmental geometry, terrain traversability, and reachability into a shared 3D voxel map. Building upon this representation, we propose a reachability-guided global exploration planning method that employs dual-source frontier generation and working-band-guided task scheduling to coordinate the discovery of unknown terrain, further observation of partially observed terrain, and exploration across different elevations. Extensive simulations and real-world experiments demonstrate the effectiveness and robustness of Quad-Explorer, as well as its potential for autonomous search-and-rescue operations in complex unknown environments. Our project page is https://zhechen003.github.io/Quad-Explorer/, and the code will be made publicly available."
+}

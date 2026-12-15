@@ -1,0 +1,15 @@
+{
+ "id": "2612.20459",
+ "title": "MemoryDP: Memory-Augmented Causal Diffusion Policy for State-Ambiguous Manipulation",
+ "page": "https://memorydp.github.io/",
+ "meta": {"topic": "모델·소프트웨어", "where": "실제 로봇"},
+ "hook": ["컵 섞어도 블록 찾는 로봇", "성공률 35%에서 85%로"],
+ "clips": [
+  {"video": "v2.mp4", "start": 0, "end": 17.9, "speed": 1.5, "label": "실제 로봇, 컵 섞기 게임"},
+  {"video": "v3.mp4", "start": 0, "end": 17.5, "speed": 1.5, "label": "실제 로봇, 본 순서대로 누르기"},
+  {"video": "v0.mp4", "start": 0, "end": 8.1, "speed": 1, "label": "실제 로봇, 컵 위치 기억, 2.5배속"}
+ ],
+ "caption_ig": "사람이 컵 세 개를 섞은 뒤, 로봇 팔이 블록을 숨긴 컵을 찾아 들어 올려요. 실제 로봇 20번 시도에서 비교 방법(CDP)은 35%, MemoryDP는 85% 성공했어요.\n\n블록이 컵 아래로 사라지면 지금 화면만 봐서는 어느 컵인지 알 수 없어요. 똑같아 보이는 장면이 작업 중 여러 번 나오는데, 해야 할 동작은 매번 달라요. 로봇이 앞에서 본 것을 기억해야 풀 수 있는 문제예요.\n\n방법: MemoryDP는 지나간 관찰을 기억 세 칸에 나눠 담아요. 시작 장면을 고정해 두는 기준 기억(anchor), 최근 20장면을 그대로 두는 작업 기억(working), 그보다 오래된 장면을 정해진 칸 수로 압축해 두는 일화 기억(episodic)이에요. 로봇은 매 순간 세 기억에서 필요한 것을 꺼내고, 직전에 낸 동작 기록과 함께 확산 정책(diffusion policy, 노이즈를 걷어 내며 동작을 만드는 방식)에 넣어 다음 동작을 만들어요.\n\n결과(실제 로봇, AgileX NERO와 AgileX Piper 로봇 팔, 과제마다 20번 시도): 컵 섞기 게임에서 CDP 35%, PAM 60%, MemoryDP 85%였어요. 사람이 보여 준 순서대로 버튼 누르기는 40%, 65%, 90%였어요. 컵이 덮었던 버튼 기억하기(Piper, 하위 단계 평균)는 57.5%, 75.0%, 87.5%였어요. 시뮬레이션(SABench, 과제마다 100번)에서는 점구름 버전 MemoryDP3가 평균 96.8%였고, 비교한 방법 중 가장 높은 PAM은 28.3%였어요.\n\n한계: 실제 로봇 시험은 과제마다 20번뿐이에요. 카드에 적힌 숫자만큼 버튼을 누르는 과제는 MemoryDP도 40%에 그쳤고, 저자들은 세기(counting)가 가장 어려운 경우라고 적었어요. 실제 로봇에 쓴 RGB 영상 버전은 시뮬레이션 SABench 평균이 31.8%로 점구름 버전보다 훨씬 낮았어요. 배경을 어지럽힌 시뮬레이션 설정에서는 T자 블록 되돌리기 성공률이 4%로 떨어졌어요.\n\n영상: 프로젝트 페이지의 실제 로봇 영상이에요. 컵 섞기와 순서대로 누르기는 1.5배속으로 줄였고, 컵 위치 기억 영상은 원본이 2.5배속이에요.\n\n논문: MemoryDP: Memory-Augmented Causal Diffusion Policy for State-Ambiguous Manipulation\n저자: Zhiwei Yang 외 6명 (푸단대, 상하이교통대, TARS Robotics)\narXiv: https://arxiv.org/abs/2612.20459\n영상 출처: 프로젝트 페이지 https://memorydp.github.io/ (실제 로봇 영상)\n\n#로봇 #로봇팔 #모방학습 #논문리뷰 #오늘의로봇",
+ "caption_threads": "사람이 컵 세 개를 섞은 뒤, 로봇 팔이 블록을 숨긴 컵을 찾아 들어 올려요. 실제 로봇 20번 시도에서 비교 방법(CDP)은 35%, MemoryDP는 85% 성공했어요.\n\n지나간 장면을 기준, 작업, 일화 기억 세 칸에 나눠 담고 필요한 것을 꺼내 다음 동작을 만들어요. 사람이 보여 준 순서대로 버튼 누르기는 CDP 40%, MemoryDP 90%였어요.\n\n한계: 실제 로봇 시험은 과제마다 20번이고, 숫자 세기 과제는 40%에 그쳤어요.\n\n논문(푸단대): https://arxiv.org/abs/2612.20459",
+ "facts": []
+}

@@ -1,0 +1,15 @@
+{
+ "id": "2612.22349",
+ "title": "SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning",
+ "page": "https://superdexgen-project.pages.dev/",
+ "meta": {"topic": "로봇 손", "where": "시뮬레이션"},
+ "hook": ["사람 영상으로 배운 로봇 손", "33.13%에서 36.88%로"],
+ "clips": [
+  {"video": "v10.mp4", "start": 0, "end": 18.5, "speed": 1.5, "label": "시뮬레이션, 왼쪽은 사람 영상"},
+  {"video": "v8.mp4", "start": 0, "end": 9.0, "speed": 1, "label": "시뮬레이션, 왼쪽은 사람 영상"},
+  {"video": "v11.mp4", "start": 0, "end": 5.0, "speed": 1, "label": "시뮬레이션, 왼쪽은 사람 영상"}
+ ],
+ "caption_ig": "사람이 물건을 다루는 영상만으로 로봇 손 시연 데이터를 만들었어요. 이 데이터로 학습한 정책이 실제 로봇에서 160번 중 59번(36.88%) 성공했어요. 앞선 방법 FlashDexRetarget은 33.13%였어요.\n\n왼쪽은 사람이 그릇과 컵, 감을 옮기는 원본 영상이에요. 오른쪽은 같은 동작을 시뮬레이션 속 휴머노이드 손이 따라 한 장면이고, 사람을 지운 배경 위에 합성했어요. 손이 물체를 자주 가려서 손과 물체 위치를 끊기지 않게 따라가기가 어려워요.\n\n방법: 먼저 RGB-D 영상(색과 깊이를 함께 찍은 영상)에서 손과 물체의 위치를 추적해요. 가려진 구간은 앞뒤로 잘 보이는 장면을 기준으로 메워요. 이 궤적을 휴머노이드의 허리, 팔, 손 관절로 옮긴 뒤(리타게팅), 물리 시뮬레이션에서 강화학습으로 실제로 잡고 옮길 수 있게 다듬어요. 손가락이 물체에 닿는 순간을 기준으로 단계를 나누고, 끝부분부터 앞으로 연습 구간을 늘려 가요. 성공한 궤적으로 π0.5 정책을 미세조정했고, 실제 로봇 시연은 쓰지 않았어요.\n\n결과(실제 로봇, AGIBOT A3 Ultra 휴머노이드, 과제 여덟 가지를 20번씩 총 160번): 성공률 36.88%(59/160)였어요. FlashDexRetarget은 33.13%(53/160), ConTrack은 14.38%(23/160)였어요. 여덟 과제 모두에서 성공한 적이 있고, 스타프루트 옮기기 75%, 감 옮기기 65%가 가장 높았어요.\n결과(시뮬레이션, 사람 시연 538개): 시연 하나를 로봇 동작으로 바꾸는 데 GPU 시간이 2.457분 들었어요. FlashDexRetarget은 4.667분이었고, 47.36% 줄었어요.\n\n한계: 저자들은 결과가 입력하는 사람 시연의 품질과 다양성에 묶여 있다고 밝혔어요. 실제 로봇 성공률이 36.88%라 실패가 더 많고, 시험은 과제마다 20번이에요. 사람 시연은 고정 카메라 한 대로 찍었고, 실제 로봇 시험에서는 골반을 고정했어요.\n\n영상: 프로젝트 페이지의 시뮬레이션 영상이에요. 실제 로봇 영상은 아니에요. 첫 장면은 1.5배속으로 줄였어요.\n\n논문: SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning\n저자: Yixuan Li 외 8명 (중국과학원 자동화연구소, 중국과학원대학, AGIBOT)\narXiv: https://arxiv.org/abs/2612.22349\n영상 출처: 프로젝트 페이지 https://superdexgen-project.pages.dev/ (시뮬레이션 영상)\n\n#로봇 #로봇손 #휴머노이드 #논문리뷰 #오늘의로봇",
+ "caption_threads": "사람이 물건을 다루는 영상만으로 로봇 손 시연 데이터를 만들었어요. 이 데이터로 학습한 정책이 실제 로봇에서 160번 중 59번(36.88%) 성공했어요.\n\n앞선 방법 FlashDexRetarget은 33.13%, ConTrack은 14.38%였어요(과제 여덟 가지, 과제마다 20번).\n\n한계: 성공률이 36.88%라 실패가 더 많고, 결과는 사람 시연의 품질에 묶여 있어요. 영상은 시뮬레이션 장면이에요.\n\n논문(중국과학원 자동화연구소, AGIBOT): https://arxiv.org/abs/2612.22349",
+ "facts": []
+}

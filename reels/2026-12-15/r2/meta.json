@@ -1,0 +1,23 @@
+{
+ "id": "2612.22962",
+ "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+ "published": "Tue, 15 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://supersafe-humanoid.github.io/"
+ ],
+ "videos": [
+  "https://supersafe-humanoid.github.io/static/videos/dodge_crouch.mp4",
+  "https://supersafe-humanoid.github.io/static/videos/dodge_bend.mp4",
+  "https://supersafe-humanoid.github.io/static/videos/dodge_lean.mp4",
+  "https://supersafe-humanoid.github.io/static/videos/dodge_leglift.mp4",
+  "https://supersafe-humanoid.github.io/static/videos/dodge_jump.mp4",
+  "https://supersafe-humanoid.github.io/static/videos/dodge_onelegjump.mp4",
+  "https://supersafe-humanoid.github.io/static/videos/rapid_d1_dualview.mp4",
+  "https://supersafe-humanoid.github.io/static/videos/long_d5_dualview.mp4",
+  "https://supersafe-humanoid.github.io/static/videos/long_j5_dualview.mp4",
+  "https://supersafe-humanoid.github.io/static/videos/zt_stick.mp4",
+  "https://supersafe-humanoid.github.io/static/videos/zt_head.mp4"
+ ],
+ "authors": "Sangli Teng, Huixuan Cheng, Andy Yat Ho Liu, Qiayuan Liao, Koushil Sreenath",
+ "summary": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. SuperSafe formulates humanoid motion tracking as a safety-constrained optimal control problem and solves its epigraph form via bilevel optimization. In the inner problem, we learn a budget-conditioned tracking policy through a differentiable world model. The budget specifies how much tracking performance may be sacrificed to ensure safety. In the outer problem, we search for the optimal budget. Our experiments show that the proposed method enables a single policy to track highly agile human motions on a physical humanoid robot while maintaining safety in dynamic environments. The demos are at https://supersafe-humanoid.github.io/"
+}

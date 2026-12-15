@@ -1,0 +1,14 @@
+{
+ "id": "2612.20633",
+ "title": "SeeBFM: Behavior Foundation Model That Sees",
+ "published": "Tue, 15 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://capfab.github.io/seebfm-media/"
+ ],
+ "videos": [
+  "https://capfab.github.io/seebfm-media/media/overview.mp4",
+  "https://capfab.github.io/seebfm-media/media/idea-scan.mp4"
+ ],
+ "authors": "Thanh Ly, Truong-Duy Dang, Hung Nguyen, Duy M. H. Nguyen, Vien Ngo, An T. Le",
+ "summary": "Can a humanoid climb stairs with the same prompt it uses to walk on flat ground? We introduce SeeBFM, a behavior foundation model for humanoid whole-body control. We fine-tune BFM-Zero on motions paired with terrain. A local height scan lets the policy adjust its gait, while the task encoder uses only body states. We test both controllers on a simulated Unitree G1 with six reward prompts computed before fine-tuning. With training perturbations enabled, SeeBFM completes 48.1% of stair ascents, and BFM-Zero completes none. In a separate test with recomputed prompts, we estimate the scan from depth images. The robot still climbs but falls more often than with exact heights. When asked to walk backward, SeeBFM often stays upright by stopping at an edge. We therefore measure speed in the requested direction, along with crossings and falls."
+}
