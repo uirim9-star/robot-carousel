@@ -1,0 +1,24 @@
+{
+ "id": "2612.23888",
+ "title": "INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real",
+ "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://xinyunsunshine.github.io/INVAR/"
+ ],
+ "videos": [
+  "https://xinyunsunshine.github.io/INVAR/assets/story/title-tiles/grasp-spray.mp4",
+  "https://xinyunsunshine.github.io/INVAR/assets/story/title-tiles/invar-bottles.mp4?v=20261020-2",
+  "https://xinyunsunshine.github.io/INVAR/assets/story/title-tiles/grasp-glass.mp4",
+  "https://xinyunsunshine.github.io/INVAR/assets/story/title-tiles/grasp-watering.mp4",
+  "https://xinyunsunshine.github.io/INVAR/assets/story/wine-pour-sim-real.mp4",
+  "https://xinyunsunshine.github.io/INVAR/assets/story/title-tiles/invar-mug.mp4",
+  "https://xinyunsunshine.github.io/INVAR/assets/story/title-tiles/grasp-tape.mp4",
+  "https://xinyunsunshine.github.io/INVAR/assets/story/title-tiles/robust-bottles.mp4",
+  "https://xinyunsunshine.github.io/INVAR/assets/story/title-tiles/grasp-hammer.mp4",
+  "https://xinyunsunshine.github.io/INVAR/assets/story/attention-robot.mp4?v=20261103-4",
+  "https://xinyunsunshine.github.io/INVAR/assets/story/attn-bottles.mp4?v=20261103-4",
+  "https://xinyunsunshine.github.io/INVAR/assets/story/attention-transport.mp4"
+ ],
+ "authors": "Sunshine Jiang, Shuo Cheng, Francois Robert Hogan, Matthew Chang, Tingfan Wu, Jitendra Malik, Karen Liu, Nur Muhammad Mahi Shafiullah, Akash Sharma",
+ "summary": "Humans know to act consistently across real and simulated environments because they can abstract away visual appearance to what matters for the task. Can robots achieve similar visual invariance? We present INVAR, a visual representation for zero-shot sim-to-real transfer. While classic sim-to-real methods rely on task-specific domain randomization (DR) to train visual encoders and action policies, INVAR distills diverse simulation randomizations into an invariant visual encoder that is self-supervised and scalable. It leverages self-distillation over an unlabeled corpus of simulated play data and robot rollouts without requiring real-world images during representation learning. A policy trained purely on nominal simulation data with a frozen INVAR encoder transfers zero-shot to the real world. INVAR nearly doubles the success rate of identical policies built on state-of-the-art pretrained encoders trained with standard DR, across both dexterous manipulation (0.61 vs. 0.30 mean success) and parallel-gripper manipulation (0.65 vs. 0.32). These results demonstrate that decoupling visual invariance into a task-agnostic encoder unlocks scalable, zero-shot sim-to-real transfer, similar to humans. Our website is available at https://xinyunsunshine.github.io/INVAR/."
+}

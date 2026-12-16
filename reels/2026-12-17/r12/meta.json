@@ -1,0 +1,17 @@
+{
+ "id": "2612.22905",
+ "title": "Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation",
+ "published": "Tue, 15 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://gtk-lab-sw.github.io/SpotlightWAM/"
+ ],
+ "videos": [
+  "https://gtk-lab-sw.github.io/SpotlightWAM/assets/hero/demo.mp4",
+  "https://gtk-lab-sw.github.io/SpotlightWAM/assets/attn/attn.mp4",
+  "https://gtk-lab-sw.github.io/SpotlightWAM/assets/sets/set_a.mp4",
+  "https://gtk-lab-sw.github.io/SpotlightWAM/assets/sets/set_b.mp4",
+  "https://gtk-lab-sw.github.io/SpotlightWAM/assets/sets/set_c.mp4"
+ ],
+ "authors": "Shin-Fang Chng, Hanwen Yang, Zirui Wang, Huangying Zhan, Yi Xu",
+ "summary": "World-action models (WAMs), which jointly predict robot actions and future visual observations, have emerged as a promising approach to robot manipulation. Adapting them to a new robot embodiment or task, however, often requires costly demonstrations. With one demonstration per task on LIBERO, we find that nearly 30% of failures in a video-pretrained WAM arise from acting on the wrong object or at the wrong stage. We present Spotlight-WAM, which employs interaction grounding as a prior to specify what to act on at each stage of the task. The policy takes a signed distance map of the active target as input and predicts future maps jointly with actions. A training-free estimator identifies and tracks the target from the instruction and camera observations, supplying maps for training and deployment. Across standard benchmarks and a real bimanual robot, interaction grounding improves manipulation with as little as one demonstration per task. In the one-shot setting, the prior yields gains comparable to those of large-scale robot pretraining. Grounding and pretraining are complementary, achieving the highest success rate when combined. Moreover, the prior benefits different WAM backbones, remains effective with action-only inference, and improves out-of-distribution generalization."
+}

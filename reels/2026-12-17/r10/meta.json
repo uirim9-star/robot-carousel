@@ -1,0 +1,24 @@
+{
+ "id": "2612.23116",
+ "title": "AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing",
+ "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "http://agentic-design.github.io/"
+ ],
+ "videos": [
+  "http://agentic-design.github.io/assets/videos/hero.mp4",
+  "http://agentic-design.github.io/assets/videos/assembly.mp4",
+  "http://agentic-design.github.io/assets/verification/fem/fem.mp4",
+  "http://agentic-design.github.io/assets/verification/highlights/motion.mp4",
+  "http://agentic-design.github.io/assets/verification/highlights/access.mp4",
+  "http://agentic-design.github.io/assets/verification/highlights/guides.mp4",
+  "http://agentic-design.github.io/assets/comparisons/plug_stock.mp4?v=ethernet-2",
+  "http://agentic-design.github.io/assets/comparisons/plug_coopt.mp4?v=ethernet-2",
+  "http://agentic-design.github.io/assets/comparisons/card_stock.mp4",
+  "http://agentic-design.github.io/assets/comparisons/card_coopt.mp4",
+  "http://agentic-design.github.io/assets/comparisons/tank_stock.mp4",
+  "http://agentic-design.github.io/assets/comparisons/tank_coopt.mp4"
+ ],
+ "authors": "Uksang Yoo, Anton Kourakin, Alvin Zhu, Kaiyuan Chen, Shuangyu Xie, Cael Magner, Ken Goldberg",
+ "summary": "The manipulation capabilities of a robot depend jointly on its gripper design and controller. Task-level performance provides limited information about how to revise either. We propose AGCCD, an agentic AI framework that designs both a gripper and its controller, synthesizing a multi-part underactuated mechanism for a single-actuator parallel-jaw gripper together with the closed-loop control code that operates it. Given a natural language task description, models of the objects and environment, and success criteria, AGCCD uses a design harness comprising a library of 28 parametric mechanisms, reusable CAD components, physics simulation, and mechanical verification tools. Agents specify the desired mechanism motions, forces, and contact events with respect to gripper actuation as a motion program, synthesize mechanisms and executable control code, trace failures in simulated execution to their causes, and iteratively revise the mechanical design and controller. We evaluate AGCCD on six manipulation tasks that require mechanical sequencing, alignment, force amplification, and reach extension. In preliminary simulation experiments, AGCCD completes all six tasks, whereas stock gripper fingers succeed only on Ethernet cable unplugging, for which AGCCD improves throughput by 446%. Revisions guided by finite-element feedback reduce peak stress by a median of 91%. We also demonstrate a synthesized mechanism on a physical robot. Project website: http://agentic-design.github.io/"
+}

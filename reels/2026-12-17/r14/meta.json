@@ -1,0 +1,24 @@
+{
+ "id": "2612.20857",
+ "title": "AVATAR: Accelerating Flow-Based Action Policies via Adaptive Velocity Allocation across Trajectory and Refinement",
+ "published": "Tue, 15 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://xxkkxxx.github.io/AVATAR-Project/"
+ ],
+ "videos": [
+  "https://xxkkxxx.github.io/AVATAR-Project/assets/videos/real/green-right/after.mp4",
+  "https://xxkkxxx.github.io/AVATAR-Project/assets/videos/real/blue-middle/after.mp4",
+  "https://xxkkxxx.github.io/AVATAR-Project/assets/videos/real/green-left/after.mp4",
+  "https://xxkkxxx.github.io/AVATAR-Project/assets/videos/real/blue-right/after.mp4",
+  "https://xxkkxxx.github.io/AVATAR-Project/assets/videos/real/red-middle/after.mp4",
+  "https://xxkkxxx.github.io/AVATAR-Project/assets/videos/real/red-left/after.mp4",
+  "https://xxkkxxx.github.io/AVATAR-Project/assets/videos/real/green-middle-02/after.mp4",
+  "https://xxkkxxx.github.io/AVATAR-Project/assets/videos/real/green-middle-02/before.mp4",
+  "https://xxkkxxx.github.io/AVATAR-Project/assets/videos/real/red-right/after.mp4",
+  "https://xxkkxxx.github.io/AVATAR-Project/assets/videos/real/red-right/before.mp4",
+  "https://xxkkxxx.github.io/AVATAR-Project/assets/videos/real/green-right-02/after.mp4",
+  "https://xxkkxxx.github.io/AVATAR-Project/assets/videos/real/green-right-02/before.mp4"
+ ],
+ "authors": "Xikang Guan, Yanqi Bao, Peiyang Wang, Zhengqing Chen, Jing Huo",
+ "summary": "Dense iterative inference in flow-based action policies introduces substantial latency at each replanning cycle, posing a major challenge for responsive robotic manipulation. Prior acceleration methods mainly focus on denoising redundancy along integration time and remain limited in three aspects: dependence on task- or model-specific training data, limited explicit adaptation, and largely overlooked action-time redundancy. To address these limitations, we explicitly analyze structured redundancy along integration time and action time, and propose AVATAR, a training-free adaptive caching framework that jointly exploits such two time dimensions to accelerate flow-based action inference. Along integration time, AVATAR performs action-aware adaptive allocation of denoising computation based on online action dynamics. Along action time, AVATAR uses fine-grained caching and latent alignment to enable token-level vector-field reuse across neighboring and temporally overlapping action tokens. Experiments on two robotic manipulation benchmarks and three representative flow-based VLA/WAM policies show that AVATAR achieves 4.93-5.67x action-generation speedup while maintaining competitive task success, outperforming prior acceleration methods in both efficiency and success. Further evaluations demonstrate 2.05-2.18x end-to-end inference speedup and validate the effectiveness of AVATAR in real-world robotic manipulation. Our project page is available at https://xxkkxxx.github.io/AVATAR-Project/"
+}

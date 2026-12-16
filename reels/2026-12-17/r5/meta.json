@@ -1,0 +1,24 @@
+{
+ "id": "2612.24777",
+ "title": "Predicting Semantic Latents for Robust and Efficient World-Action Models",
+ "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://nickgong1.github.io/slap-project/"
+ ],
+ "videos": [
+  "https://nickgong1.github.io/slap-project/static/videos/real/spoon-id.mp4?v=4",
+  "https://nickgong1.github.io/slap-project/static/videos/real/spoon-layout-appearance.mp4",
+  "https://nickgong1.github.io/slap-project/static/videos/real/cable-id.mp4?v=4",
+  "https://nickgong1.github.io/slap-project/static/videos/real/cable-layout.mp4",
+  "https://nickgong1.github.io/slap-project/static/videos/real/fork-layout.mp4",
+  "https://nickgong1.github.io/slap-project/static/videos/real/cable-pose.mp4",
+  "https://nickgong1.github.io/slap-project/static/videos/real/cable-pose-2.mp4",
+  "https://nickgong1.github.io/slap-project/static/videos/real/cup-pose-layout.mp4",
+  "https://nickgong1.github.io/slap-project/static/videos/real/cup-pose-layout-2.mp4",
+  "https://nickgong1.github.io/slap-project/static/videos/real/cup-layout-appearance.mp4",
+  "https://nickgong1.github.io/slap-project/static/videos/compare/slap-spoon.mp4",
+  "https://nickgong1.github.io/slap-project/static/videos/compare/pi05-spoon.mp4"
+ ],
+ "authors": "Yiming Gong, Peter Schaldenbrand, Sandeep Zachariah, Kaihua Chen, Tarasha Khurana, Deva Ramanan",
+ "summary": "World-Action Models (WAMs) adapt pretrained video generative models for robot control by jointly predicting future pixels and actions. But pixel generation can be sensitive to nuisance factors such as lighting and appearance that are irrelevant to robot control. We argue that pixel generation is the right pre-training objective because it scales well and teaches models general priors about dynamics, but the wrong post-training objective because sensitivity to nuisance factors can reduce policy robustness. We introduce Semantic Latent Action Post-Training (SLAP), a pipeline for post-training video generation models to predict future semantic latents (e.g., encodings of future frames from a frozen DINO model) and actions. We explore design choices that enable post-training with limited robot data and real-time deployment on a robot. We design SLAP as an inverse dynamics model (IDM) that first regresses future semantic latents in a single forward pass, eliminating the need for expensive iterative video denoising during deployment. SLAP then conditions action denoising on the intermediate keys and values cached during semantic latent prediction. We further show that reading out features from intermediate layers of the video transformer and discarding the remaining layers improves both the accuracy and efficiency of action generation. On real-world manipulation tasks with 30 demonstrations per task, SLAP outperforms the vision-language-action model $\\pi_{0.5}$, particularly under out-of-distribution perturbations. On LIBERO-Plus, a challenging out-of-distribution simulation benchmark, SLAP achieves near-state-of-the-art results, matching the performance of Flex-$\\pi$ (joint) while running over twice as fast and using only 1/50 as much robot training data."
+}

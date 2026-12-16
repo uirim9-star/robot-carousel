@@ -1,0 +1,18 @@
+{
+ "id": "2612.24127",
+ "title": "Realtime-VLA TURBO: Unlocking Faster-than-Demonstration Execution Without Retraining",
+ "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://dexmal.github.io/realtime-vla-turbo/"
+ ],
+ "videos": [
+  "https://dexmal.github.io/realtime-vla-turbo/assets/baseline-third.mp4",
+  "https://dexmal.github.io/realtime-vla-turbo/assets/turbo-third.mp4",
+  "https://dexmal.github.io/realtime-vla-turbo/assets/conveyor.mp4",
+  "https://dexmal.github.io/realtime-vla-turbo/assets/sorting.mp4",
+  "https://dexmal.github.io/realtime-vla-turbo/assets/arm.mp4",
+  "https://dexmal.github.io/realtime-vla-turbo/assets/wrist.mp4"
+ ],
+ "authors": "Silong Zhang, Wenyi Tan, Tiancai Wang, Yucheng Zhao",
+ "summary": "Faster inference alone does not guarantee faster task completion on real robots. We present Realtime-VLA TURBO, a systems framework that accelerates the physical execution of vision-language-action (VLA) policies without speed-specific training. Specifically, TURBO stabilizes visual observations across speeds via fixed exposure and dense sampling, adapts chunk pacing from demonstration motion statistics without altering waypoint positions or order, and tracks timed references with feedforward control. On a real-world three-pen pick-and-place task, TURBO completed all 30 trials (100% success) in 10.88 s on average, achieving a $2.67\\times$ speedup over human demonstrations and a $2.43\\times$ speedup over nominal-rate policy execution. Videos and additional demonstrations are available at https://dexmal.github.io/realtime-vla-turbo/."
+}

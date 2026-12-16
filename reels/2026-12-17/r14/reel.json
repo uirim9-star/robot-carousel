@@ -1,0 +1,14 @@
+{
+ "id": "2612.20857",
+ "title": "AVATAR: Accelerating Flow-Based Action Policies via Adaptive Velocity Allocation across Trajectory and Refinement",
+ "page": "https://xxkkxxx.github.io/AVATAR-Project/",
+ "meta": {"topic": "로봇팔", "where": "실제 로봇"},
+ "hook": ["계산을 아껴 빨라진 로봇 팔", "동작 계산 5.38배 빨라져"],
+ "clips": [
+  {"video": "v10.mp4", "start": 0, "end": 16.4, "speed": 1, "label": "실제 로봇, AVATAR 적용"},
+  {"video": "v11.mp4", "start": 0, "end": 21.5, "speed": 1, "label": "실제 로봇, 같은 장면 기존 방식"}
+ ],
+ "caption_ig": "로봇 팔이 다음 동작을 계산하는 시간을 줄이자 같은 블록 옮기기를 더 일찍 끝냈어요. 실제 로봇에서 동작 계산이 5.38배 빨라졌고, 성공률은 68.3%에서 66.7%로 거의 그대로였어요.\n\n먼저 나오는 영상은 AVATAR를 붙인 로봇, 뒤에 나오는 영상은 같은 장면의 기존 방식이에요. 둘 다 초록 블록을 집어 노란 접시에 올려요. 요즘 로봇 정책(π0.5 같은 모델)은 잡음에서 시작해 여러 단계를 거쳐 동작을 다듬어요. 이 계산을 매번 똑같이 다 돌리면 그동안 로봇이 기다려요.\n\n방법: AVATAR는 재학습 없이 계산을 아끼는 방법이에요. 첫 계산 단계에서 집게 움직임이 얼마나 흔들리는지 보고, 이번 동작이 얼마나 다듬어야 하는 구간인지 판단해요. 쉬운 구간은 앞서 계산한 값을 다시 쓰고, 어려운 후반 단계에만 새 계산을 몰아줘요. 이웃한 동작끼리, 그리고 앞뒤 동작 묶음끼리 비슷한 계산 결과도 다시 써요.\n\n결과(실제 로봇, AgileX Piper 팔, 블록을 접시에 놓기, 방법과 모델마다 60번 시험): π0.5에서 동작 계산이 5.38배 빨라졌고 성공률은 68.3%에서 66.7%였어요. 세 모델 모두 5.02에서 5.38배 빨라졌고, ImageWAM은 성공률이 78.3%에서 80.0%로 올랐어요. 시뮬레이션 LIBERO에서는 π0.5의 동작 계산 시간이 188.9ms에서 33.3ms로 줄었고 성공률은 97.1%에서 96.2%였어요.\n\n한계: 실제 로봇 실험은 과제 1개(블록을 접시에 놓기)뿐이에요. 성공률은 기존 방식과 거의 같지만 π0.5와 FastWAM에서는 60번 중 1번 덜 성공했어요. 5배 넘는 속도는 동작 생성 부분만 잰 값이고, 시뮬레이션에서 추론 전체로 재면 2.05에서 2.17배예요.\n\n영상: 프로젝트 페이지의 실제 로봇 비교 영상(AVATAR 적용과 기존 방식, π0.5), 원래 속도예요.\n\n논문: AVATAR: Accelerating Flow-Based Action Policies via Adaptive Velocity Allocation across Trajectory and Refinement\n저자: Xikang Guan, Yanqi Bao, Peiyang Wang, Zhengqing Chen, Jing Huo (난징대, Horizon Robotics)\narXiv: https://arxiv.org/abs/2612.20857\n영상 출처: 프로젝트 페이지 https://xxkkxxx.github.io/AVATAR-Project/ (실제 로봇 영상)\n\n#로봇 #로봇팔 #VLA #논문리뷰 #오늘의로봇",
+ "caption_threads": "로봇 팔이 다음 동작을 계산하는 시간을 줄이자 같은 블록 옮기기를 더 일찍 끝냈어요. 실제 로봇에서 동작 계산이 5.38배 빨라졌고, 성공률은 68.3%에서 66.7%로 거의 그대로였어요.\n\n재학습 없이, 쉬운 구간은 앞선 계산을 다시 쓰고 어려운 단계에만 새 계산을 몰아주는 방식이에요.\n\n한계: 실제 로봇 과제는 1개이고, 5배 넘는 속도는 동작 생성 부분만 잰 값이에요.\n\n논문(난징대, Horizon Robotics): https://arxiv.org/abs/2612.20857",
+ "facts": []
+}

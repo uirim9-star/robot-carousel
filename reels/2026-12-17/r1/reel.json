@@ -1,0 +1,14 @@
+{
+ "id": "2612.24127",
+ "title": "Realtime-VLA TURBO: Unlocking Faster-than-Demonstration Execution Without Retraining",
+ "page": "https://dexmal.github.io/realtime-vla-turbo/",
+ "meta": {"topic": "VLA", "where": "실제 로봇"},
+ "hook": ["재학습 없이 빨라진 로봇 팔", "26.44초에서 10.88초로"],
+ "clips": [
+  {"video": "v1.mp4", "start": 1.5, "end": 12.4, "speed": 1, "label": "실제 로봇, TURBO 적용"},
+  {"video": "v0.mp4", "start": 0, "end": 29.1, "speed": 1, "label": "실제 로봇, 기존 방식"}
+ ],
+ "caption_ig": "같은 로봇 팔이 펜 3자루를 상자에 옮기는 시간이 26.44초에서 10.88초로 줄었어요. 정책은 다시 학습하지 않았어요.\n\n영상 앞부분이 TURBO, 뒷부분이 기존 방식이에요. 둘 다 원래 속도예요. 펜은 책상에 누우면 높이가 10mm라 집을 때 조금만 어긋나도 밀려나요. 그래서 동작 전체를 똑같이 빠르게 돌리면 집기에서 실패가 늘어요.\n\n방법: 연구진은 VLA(시각 언어 행동 모델) 정책 π0.5를 그대로 두고 실행 방식만 바꿨어요. 동작 묶음마다 속도를 따로 정해서, 빈 공간을 지날 땐 동작 지점을 초당 125개씩 빠르게 꺼내 쓰고 집고 놓을 땐 초당 60개로 늦춰요. 경로와 순서는 그대로 두고 시간 간격만 바꾸는 방식이에요. 카메라 노출 시간을 짧게 고정해 속도에 따라 화면이 달라 보이는 일을 줄였고, 관절 토크를 직접 계산하는 제어기로 예측한 궤적을 따라가요.\n\n결과(실제 로봇, DOS-W1 팔 하나, 설정마다 30회): TURBO는 30번 모두 성공했고 평균 10.88초 걸렸어요. 같은 정책을 기본 속도로 돌리면 26.44초, 사람 시연은 평균 29.0초였어요. 사람 시연보다 2.67배, 기본 실행보다 2.43배 빨라요. 모든 구간을 3배로 올리면 평균 10.51초였지만 30번 중 26번만 성공했어요.\n\n한계: 실험한 작업은 펜 옮기기 하나이고 토크 제어 팔 한 대에서만 시험했어요. 일정하게 2배로 돌릴 때는 다시 집는 일이 없었는데, TURBO는 30번 중 7번(23.3%) 다시 집었어요. 저자들은 접촉이 많은 작업과 위치 제어 팔로 넓히는 일을 다음 과제로 남겼어요.\n\n영상: 프로젝트 페이지의 실제 로봇 영상이에요. 두 영상 모두 원래 속도(1배)예요.\n\n논문: Realtime-VLA TURBO: Unlocking Faster-than-Demonstration Execution Without Retraining\n저자: Silong Zhang, Wenyi Tan, Tiancai Wang, Yucheng Zhao (Dexmal)\narXiv: https://arxiv.org/abs/2612.24127\n영상 출처: 프로젝트 페이지 https://dexmal.github.io/realtime-vla-turbo/ (실제 로봇 영상)\n\n#로봇 #로봇팔 #VLA #논문리뷰 #오늘의로봇",
+ "caption_threads": "같은 로봇 팔이 펜 3자루를 옮기는 시간이 26.44초에서 10.88초로 줄었어요. 정책은 다시 학습하지 않았어요.\n\n빈 공간에선 빠르게, 집고 놓을 땐 느리게 구간마다 속도를 바꿔요. 실제 로봇 30번 시험에서 모두 성공했고 사람 시연(평균 29.0초)보다 2.67배 빨랐어요.\n\n한계: 펜 옮기기 한 작업, 팔 한 대에서만 시험했어요.\n\n논문(Dexmal): https://arxiv.org/abs/2612.24127",
+ "facts": []
+}
