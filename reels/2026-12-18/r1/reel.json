@@ -1,0 +1,46 @@
+{
+ "id": "2612.26945",
+ "title": "MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand",
+ "page": "https://richadoxy.github.io/monocatch/",
+ "meta": {
+  "topic": "로봇 손",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "날아오는 물건을 잡는 로봇 손",
+  "120번 던져 88번 성공"
+ ],
+ "clips": [
+  {
+   "video": "v5.mp4",
+   "start": 0,
+   "end": 3.4,
+   "speed": 1,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v2.mp4",
+   "start": 0,
+   "end": 3.7,
+   "speed": 1,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 79.2,
+   "end": 87.8,
+   "speed": 1,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v4.mp4",
+   "start": 0,
+   "end": 3.2,
+   "speed": 1,
+   "label": "실제 로봇, 잡은 뒤 바구니는 빗나감"
+  }
+ ],
+ "caption_ig": "사람이 던진 물건을 로봇 손이 공중에서 잡았어요. 카메라는 한 대만 썼고, 120번 던져 88번을 잡았어요.\n\n영상에서 로봇 팔은 날아오는 물건 쪽으로 먼저 움직이고, 닿는 순간 손가락을 오므려요. 잡은 뒤에는 옆에 있는 바구니로 옮겨 넣어요. 마지막 장면처럼 잡고도 바구니를 놓칠 때가 있어요.\n\n방법: 카메라 한 대로는 물건까지의 거리를 정확히 알기 어려워요. 연구진은 이미지로 추정한 거리와 중력에 따른 낙하 궤적을 함께 맞춰, 물건이 언제 어디로 올지 예측했어요. 손바닥은 물건과 같은 방향으로 움직이며 부딪히는 힘을 줄여요. 손은 팔의 다음 동작을 미리 받아서 손가락을 닫을 때를 맞춰요. 학습은 시뮬레이션에서 끝냈고, 실제 로봇에서 추가로 학습하지 않았어요.\n\n결과(실제 로봇, Flexiv Rizon 4 팔과 BrainCo Revo 3 손, 물건 12개 x 10번): 120번 중 88번을 잡았고, 78번은 바구니에 넣는 것까지 끝냈어요. 단단한 물건은 90번 중 62번, 모래주머니는 30번 중 26번 잡았어요. 시뮬레이션에서는 처음 보는 물건 10개를 79.55% 잡았고, 도착 예측을 빼면 62.52%로 떨어졌어요.\n\n한계: 로봇 앞쪽의 정해진 구역에서 던진 물건만 시험했어요. 다른 방향에서 오는 물건은 확인하지 않았어요. 물건마다 10번씩이라 물건별 성공률은 오차가 커요.\n\n영상: 실제 로봇 영상이고 재생 속도는 바꾸지 않았어요. 네 칸으로 나뉜 장면은 연구진이 고른 시도예요.\n\n논문: MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand\n저자: Xiyue Dong, Ke Zhang, Jie Tan, Lixin Xu, Jiaju Yin, Menghao Yin 외 2명 (홍콩과기대 광저우, BrainCo)\narXiv: https://arxiv.org/abs/2612.26945\n영상 출처: 프로젝트 페이지 https://richadoxy.github.io/monocatch/ (실제 로봇 영상)\n\n#로봇 #로봇손 #강화학습 #논문리뷰 #오늘의로봇",
+ "caption_threads": "사람이 던진 물건을 로봇 손이 공중에서 잡았어요. 카메라 한 대로 물건이 언제 어디로 올지 예측하고, 손바닥을 물건과 같은 방향으로 움직여 부딪히는 힘을 줄여요.\n\n결과(실제 로봇): 물건 12개를 10번씩, 120번 던져 88번 잡았어요. 78번은 바구니에 넣는 것까지 끝냈어요.\n\n한계: 로봇 앞쪽의 정해진 구역에서 던진 경우만 시험했어요.\n\n논문(홍콩과기대 광저우): https://arxiv.org/abs/2612.26945",
+ "facts": []
+}

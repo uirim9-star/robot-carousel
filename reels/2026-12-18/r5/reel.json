@@ -1,0 +1,39 @@
+{
+ "id": "2612.26675",
+ "title": "Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation",
+ "page": "https://zzzyzh.github.io/reopd.github.io/",
+ "meta": {
+  "topic": "로봇 파운데이션 모델",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "선생을 앞지른 작은 로봇 AI",
+  "선생 56.7% 대 75.8%"
+ ],
+ "clips": [
+  {
+   "video": "v12.mp4",
+   "start": 0,
+   "end": 42,
+   "speed": 4,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v9.mp4",
+   "start": 52,
+   "end": 97,
+   "speed": 4,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v1.mp4",
+   "start": 54,
+   "end": 126,
+   "speed": 4,
+   "label": "실제 로봇"
+  }
+ ],
+ "caption_ig": "큰 모델에게 배운 작은 모델이 실제 로봇 시험에서 선생을 앞질렀어요. 성공률이 선생은 56.7%, 학생은 75.8%였어요. 크기는 선생이 4B, 학생이 1B예요.\n\n영상에서 로봇은 두 팔로 티셔츠를 접고, 장난감 전동 드릴을 들어 나사를 조이고, 신발 한 켤레를 상자에 넣어요. 모두 학생 모델이 움직인 장면이에요.\n\n방법: 보통 작은 모델은 큰 모델의 답을 따라 하며 배워요. 그러면 선생의 실수까지 배우고 선생보다 잘하기 어려워요. 연구진은 학생이 직접 로봇을 움직여 보게 했어요. 초반에는 선생의 조언을 주로 따르고, 갈수록 직접 해 본 결과를 주로 따라요. 둘의 방향이 어긋나면 그때 주로 따르는 쪽만 남겨요. 학습 중에 사람이 동작을 고쳐 준 기록도 함께 썼어요.\n\n결과(실제 로봇, 양팔 Franka와 Tianji Marvin, 과제 4개 x 30번): 평균 성공률 75.8%였어요. 같은 시험에서 선생은 56.7%, π0.5는 61.7%, RL-Token은 65.8%였어요. 물건, 조명, 배경을 바꾼 시험에서는 71.7%, 선생은 50.8%였어요.\n\n한계: 선생은 시연만으로 배웠고, 학생은 로봇을 직접 움직이며 사람의 교정도 받았어요. 어려운 과제는 아직 많이 실패해요. 나사 조이기는 60.0%, 티셔츠 접기는 63.3%였어요. 로봇 2종과 모델 조합 하나에서만 확인했어요.\n\n영상: 프로젝트 페이지의 실제 로봇 영상을 4배속으로 줄였어요.\n\n논문: Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation\n저자: Zhonghao Yan, Hao Chen, Nuowei Han, Di Wu, Xuheng Zhang, Odin Zhang 외 2명 (홍콩중문대, 베이징대 등)\narXiv: https://arxiv.org/abs/2612.26675\n영상 출처: 프로젝트 페이지 https://zzzyzh.github.io/reopd.github.io/ (실제 로봇 영상)\n\n#로봇 #로봇학습 #강화학습 #논문리뷰 #오늘의로봇",
+ "caption_threads": "큰 모델에게 배운 작은 모델이 실제 로봇 시험에서 선생을 앞질렀어요. 초반에는 선생의 조언을 주로 따르고, 갈수록 직접 해 본 결과를 주로 따르게 했어요.\n\n결과(실제 로봇, 과제 4개 x 30번): 선생 56.7%, 학생 75.8%였어요.\n\n한계: 학생은 학습 중 사람의 교정도 받았어요. 나사 조이기는 60.0%, 티셔츠 접기는 63.3%에 그쳤어요.\n\n논문(홍콩중문대): https://arxiv.org/abs/2612.26675",
+ "facts": []
+}

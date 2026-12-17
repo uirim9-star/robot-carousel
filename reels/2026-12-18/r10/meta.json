@@ -1,0 +1,11 @@
+{
+ "id": "2612.20315",
+ "title": "Collaborative Pushing with Car-Like Robots via Contact Multimodality",
+ "published": "Tue, 15 Dec 2026 00:00:00 -0500",
+ "pages": [],
+ "videos": [
+  "https://www.youtube.com/watch?v=7-8me2HPnNA"
+ ],
+ "authors": "Shambhavi Singh, Christoforos Mavrogiannis",
+ "summary": "We study how teams of constrained robots can collaboratively push large objects in constrained environments, a challenging problem requiring multirobot coordination under kinematic, geometric, and physical constraints. Prior work on large object rearrangement assumes robots can grasp or enclose the object, move holonomically at the contacts, or push with sticking contact. Our key insight is that incorporating contact multimodality in pushing, such as sticking, sliding, and corner point contacts, allows constrained robots to push objects through tight curves and confined spaces. To this end, we describe a system that characterizes the boundary of feasible object motions under multiple contact modes to plan a collision-free, physically realizable object path as a sequence of arcs. For each arc, our system distributes the pushing load between robots, repositions robots if necessary, and executes the push. We consider an experimental setup involving pushing large objects with teams of car-like robots. In simulation, our system outperforms two learning-based baselines and a multirobot extension of stable pushing in tracking a given pushing path. In four challenging scenarios specified only by a goal pose, our system succeeds in pushing the object to the goal in 93% of 400 simulated trials. Hardware demonstrations on a pair of 1/10 scale robot cars illustrate the efficacy of our system, and our integrated system succeeds in 90% of the 30 trials. Videos from our experiments can be found at https://youtu.be/7-8me2HPnNA."
+}

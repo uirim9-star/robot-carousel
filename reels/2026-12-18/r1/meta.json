@@ -1,0 +1,19 @@
+{
+ "id": "2612.26945",
+ "title": "MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand",
+ "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://richadoxy.github.io/monocatch/"
+ ],
+ "videos": [
+  "https://richadoxy.github.io/monocatch/media/monocatch-720.mp4?v=9",
+  "https://richadoxy.github.io/monocatch/media/method.mp4?v=7",
+  "https://richadoxy.github.io/monocatch/media/trials/duck.mp4?v=3",
+  "https://richadoxy.github.io/monocatch/media/drop.mp4",
+  "https://richadoxy.github.io/monocatch/media/miss.mp4",
+  "https://richadoxy.github.io/monocatch/media/trials/green.mp4?v=3",
+  "https://richadoxy.github.io/monocatch/media/monocatch.mp4?v=9"
+ ],
+ "authors": "Xiyue Dong, Ke Zhang, Jie Tan, Lixin Xu, Jiaju Yin, Menghao Yin, Senming Tan, Renjing Xu",
+ "summary": "At close range, a robot has little time to intercept a thrown object. Even if the palm arrives in time, a rigid object can rebound before the fingers close. Using the first few frames from one fixed RGB camera, MonoCatch predicts where and when to intercept the object. Its intercept prediction module combines a learned depth prior with a gravity-based trajectory fit. We train the arm and hand with multi-agent reinforcement learning. The palm moves with the object to cushion impact. The hand uses the current arm action to time finger closure. A toss into a basket tests whether the grasp holds through the swing. Sparse ray tracing models occlusion in 25,000 parallel environments on one GPU. Trained on 40 objects, MonoCatch achieves a mean catch rate of 79.55% on ten unseen objects. The catch rate falls to 62.52% without intercept prediction, 73.40% without the pre-contact cushioning reward, and 70.38\\% without arm-action conditioning. We calibrate joint dynamics, object-palm contact, and visual delay through real-to-sim system identification. Without further training, the real robot catches 88 of 120 throws across 12 objects and completes the catch and toss in 78 trials."
+}

@@ -1,0 +1,20 @@
+{
+ "id": "2612.25745",
+ "title": "Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos",
+ "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://fffstrong.github.io/Web-VLA/"
+ ],
+ "videos": [
+  "https://fffstrong.github.io/Web-VLA/assets/realworld/piper_ood_1.mp4",
+  "https://fffstrong.github.io/Web-VLA/assets/realworld/piper_ood_2.mp4",
+  "https://fffstrong.github.io/Web-VLA/assets/realworld/piper_ood_3.mp4",
+  "https://fffstrong.github.io/Web-VLA/assets/realworld/piper_ood_4.mp4",
+  "https://fffstrong.github.io/Web-VLA/assets/realworld/piper_ood_5.mp4",
+  "https://fffstrong.github.io/Web-VLA/assets/realworld/sharpa_ood_1.mp4",
+  "https://fffstrong.github.io/Web-VLA/assets/realworld/sharpa_ood_2.mp4",
+  "https://fffstrong.github.io/Web-VLA/assets/realworld/sharpa_ood_3.mp4"
+ ],
+ "authors": "Feng Jiang, YuAn Wang, Yuntian Wang, Yue Zhang, Shawn Xie, Yu Sun, Yifan Xie, Qian Li, Ruijun Zhang, Siyuan Ma, Xueyu Song, Yunpeng Mei, Yuanqi Yao, Jasper Lu, Zhenhao Shen, Haocheng Wang, Jinzhong Gu, Jiaqi Liang, Ruihai Wu",
+ "summary": "Generalist Vision-Language-Action (VLA) models remain bottlenecked by manipulation data scale and diversity: robot-aligned sources such as teleoperation, handheld interfaces, and curated egocentric recordings ease domain alignment but face high collection cost and limited scene coverage, whereas open Internet videos offer rich objects, scenes, and skills yet consist largely of uncontrolled third-person footage, challenging action supervision extraction and cross-viewpoint, cross-embodiment transfer. We present Web-VLA to systematically investigate whether third-person-rich in-the-wild Internet videos provide effective, complementary supervision for VLA action pretraining. We build an automated curation pipeline integrating coarse-to-fine manipulation clip extraction, 3D hand motion estimation, quality filtering, and distribution resampling to distill 85K hours of pretraining data with explicit action supervision from 1.5M hours of raw videos. Within a unified state-action space, Web-VLA follows a three-stage training paradigm: action pretraining on the 85K-hour Internet corpus, heterogeneous mid-training on open-source egocentric human, real-robot, and simulation trajectories to bridge toward physical robot control, and downstream adaptation via agent-guided recursive self-improvement (RSI) that optimizes multi-source fine-tuning mixtures from task feedback. Ablations show that even atop large-scale egocentric human and robot data, third-person-dominated Internet pretraining yields substantial complementary gains across domain gaps. Web-VLA achieves a 76.22% mean success rate on RoboTwin 2.0 C2R---ranking first among evaluated VLA methods---and consistently outperforms $\\pi_{0.5}$ in real-world out-of-distribution evaluations across tabletop arm and dexterous hand platforms. Project page: https://fffstrong.github.io/Web-VLA/."
+}

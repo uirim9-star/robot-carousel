@@ -1,0 +1,17 @@
+{
+ "id": "2612.25949",
+ "title": "Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing",
+ "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://donghyun1228.github.io/projects/probe/"
+ ],
+ "videos": [
+  "https://donghyun1228.github.io/projects/probe/static/videos/real_robot_demo.mp4?v=2",
+  "https://donghyun1228.github.io/projects/probe/static/videos/real_stack_compare.mp4?v=3way",
+  "https://donghyun1228.github.io/projects/probe/static/videos/real_stapler_compare.mp4?v=3way",
+  "https://donghyun1228.github.io/projects/probe/static/videos/real_hang_compare.mp4?v=3way-bot",
+  "https://donghyun1228.github.io/projects/probe/static/videos/real_lemon_compare.mp4?v=3way"
+ ],
+ "authors": "Donghyun Shin, Jimin Ryu, Byeonghwi Kim, Yejun Kim, Seongwon Cho, Jonghyun Choi",
+ "summary": "Vision-language-action (VLA) policies degrade under different deployment configurations such as repositioned cameras or reoriented robot bases even when tasks remain unchanged. Adapting to new configurations often requires new demonstrations. Some demonstration-free methods instead train auxiliary predictors that adapt the policy's representations while leaving the task action expert unchanged. To address these, we propose Probing-Based Environment Adaptation for VLAs (ProBE), which combines policy-based inverse dynamics learning from task-agnostic probing with task-preserving layer regularization. A robot records its actions and resulting observations during simple motions in the new configuration. The policy then learns inverse dynamics by inferring executed actions from observation pairs with the same action expert used for manipulation. To retain manipulation skills, we allow layers likely to encode knowledge common to manipulation and inverse dynamics to adapt more freely, while tempering the others. Without demonstrations, ProBE improves average success rates of 54.0% -> 87.7% across six configuration changes in LIBERO and 54.2% -> 92.4% on a real UR10e robot. Project page: https://donghyun1228.github.io/projects/probe/"
+}

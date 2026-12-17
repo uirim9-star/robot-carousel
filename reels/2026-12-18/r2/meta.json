@@ -1,0 +1,18 @@
+{
+ "id": "2612.26057",
+ "title": "Extending Behavior Foundation Models for Interaction-Aware Humanoid Control",
+ "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://extendbfm.github.io"
+ ],
+ "videos": [
+  "https://extendbfm.github.io/assets/video/highlight_720.mp4",
+  "https://extendbfm.github.io/assets/video/highlight.mp4?v=2",
+  "https://extendbfm.github.io/assets/video/ExtendBFM_full_web.mp4",
+  "https://extendbfm.github.io/assets/video/2_everything_is_a_point_set.mp4",
+  "https://extendbfm.github.io/assets/video/contact_sim.mp4",
+  "https://extendbfm.github.io/assets/video/contact_real.mp4"
+ ],
+ "authors": "Kangning Yin, Weishuai Zeng, Xiang Zhuo, Qiang Zhang, Yang Li, Kailin Li, Dahua Lin, Ming Zhou, Weinan Zhang",
+ "summary": "Humanoid control requires accurate responses to diverse commands, coordinated whole-body motion, and robust generalization across environments. Behavior Foundation Models (BFMs) have recently emerged as a promising paradigm for achieving these capabilities. By decoupling behavior learning from task specifications, BFMs enable large-scale pretraining of general humanoid controllers that respond reliably to diverse behavioral specifications. Despite their strong performance in locomotion, however, existing BFMs struggle to achieve comparable proficiency in interaction tasks. In this work, we present \\textbf{ExtendBFM}, a novel pretraining framework that extends BFMs to interaction-aware humanoid control. First, we identify limitations in the existing pretraining paradigm and introduce a unified objective that jointly learns how the humanoid should satisfy kinematic constraints through coordinated whole-body motions and how the surrounding environment should evolve in response to the humanoid's behavior. Second, we extend the current control interface with reference contact labels that convey when and where contact is expected without exposing the contacted entity, preserving a humanoid-centric formulation while providing sufficient expressiveness to capture diverse interaction patterns. Third, we conduct extensive experiments in simulation and the real world to validate the proposed unified paradigm and control interface design, and develop a deployment scheme that delineates the role of BFMs in sim-to-real transfer. Our method achieves superior performance across both locomotion and interaction tasks, establishing ExtendBFM as a promising step toward general-purpose humanoid whole-body control."
+}

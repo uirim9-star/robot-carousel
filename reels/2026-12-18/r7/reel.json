@@ -1,0 +1,46 @@
+{
+ "id": "2612.27170",
+ "title": "You Only Denoise Once: L1 Fine-Tuning for One-Step Action Prediction in World Action Models",
+ "page": "https://haodong2000.github.io/L1FT",
+ "meta": {
+  "topic": "월드모델",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "계산 한 번으로 컵 집는 로봇",
+  "20번 중 7번→16번"
+ ],
+ "clips": [
+  {
+   "video": "v0.mp4",
+   "start": 80.1,
+   "end": 86.9,
+   "speed": 1,
+   "label": "실제 로봇, 위는 기존, 아래는 새 방법"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 66.9,
+   "end": 70.9,
+   "speed": 1,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 22.6,
+   "end": 27.9,
+   "speed": 1,
+   "label": "시뮬레이션"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 28.6,
+   "end": 31.9,
+   "speed": 1,
+   "label": "시뮬레이션"
+  }
+ ],
+ "caption_ig": "컨베이어 위로 컵이 지나가면 휴머노이드가 손을 뻗어 집어요. 계산을 한 번으로 줄이면 원래 모델은 20번 중 7번만 성공했는데, 다시 학습한 모델은 16번 성공했어요.\n\n첫 장면에서 위쪽은 원래 모델이 계산을 한 번만 했을 때, 아래쪽은 새 방법이에요. 위쪽 로봇은 컵을 놓치고 아래쪽 로봇은 집어요.\n\n방법: 요즘 로봇 모델은 흐릿한 동작에서 시작해 여러 번 다듬어 동작을 만들어요. 정확하지만 느려서 움직이는 물건을 쫓기 어려워요. 연구진은 이미 학습된 모델을 정답 동작과의 차이(L1)만 줄이도록 다시 학습했어요. 새 구조를 붙이지 않았고, 다듬는 과정을 한 번으로 끝내요.\n\n결과(실제 로봇, Unitree G1, 컵 색마다 20번, 컨베이어 초속 3.0cm): 노란 컵 성공은 10번 다듬는 원래 방식이 15번, 한 번만 계산한 원래 모델이 7번, 새 방법이 16번이에요. 학습 때 없던 주황 컵과 파란 컵에서는 새 방법이 14번씩 성공했어요. 동작 하나를 계산하는 시간은 565.04ms에서 131.74ms로 줄었어요.\n\n한계: 실제 로봇 시험은 컵 집기 하나이고 색마다 20번이라 규모가 작아요. 노란 컵에서 원래 방식과의 차이는 한 번뿐이에요. 긴 작업과 낯선 작업은 아직 확인하지 않았어요.\n\n영상: 앞의 두 장면은 실제 로봇, 뒤의 두 장면은 시뮬레이션이에요.\n\n논문: You Only Denoise Once: L1 Fine-Tuning for One-Step Action Prediction in World Action Models\n저자: Haodong Li, Shaoteng Liu, Wei Huang, Tianyu Wang, Chongjian Ge, Shuai Yang 외 7명 (UC 샌디에이고, Adobe 등)\narXiv: https://arxiv.org/abs/2612.27170\n영상 출처: 프로젝트 페이지 https://haodong2000.github.io/L1FT (실제 로봇과 시뮬레이션 영상)\n\n#로봇 #휴머노이드 #월드모델 #논문리뷰 #오늘의로봇",
+ "caption_threads": "컨베이어 위로 지나가는 컵을 휴머노이드가 집어요. 동작을 10번 다듬던 계산을 한 번으로 줄이고도 성공 횟수를 지켰어요.\n\n결과(실제 로봇, 노란 컵 20번): 원래 방식 15번, 계산만 한 번으로 줄이면 7번, 다시 학습하면 16번 성공했어요. 계산 시간은 565.04ms에서 131.74ms로 줄었어요.\n\n한계: 실제 로봇 시험은 컵 집기 하나이고, 긴 작업은 확인하지 않았어요.\n\n논문(UC 샌디에이고, Adobe): https://arxiv.org/abs/2612.27170",
+ "facts": []
+}

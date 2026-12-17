@@ -1,0 +1,39 @@
+{
+ "id": "2612.26920",
+ "title": "TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning",
+ "page": "https://liuzeyi25.github.io/TrustIntervene-website/",
+ "meta": {
+  "topic": "강화학습",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "사람을 덜 부르는 로봇 학습",
+  "개입률 39.5%→13.6%"
+ ],
+ "clips": [
+  {
+   "video": "v1.mp4",
+   "start": 0,
+   "end": 6.6,
+   "speed": 1,
+   "label": "실제 로봇, 원본 약 14배속"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 0,
+   "end": 4.6,
+   "speed": 1,
+   "label": "실제 로봇, 원본 약 14배속"
+  },
+  {
+   "video": "v2.mp4",
+   "start": 59.5,
+   "end": 67.5,
+   "speed": 1,
+   "label": "실제 로봇, 원본 3배속"
+  }
+ ],
+ "caption_ig": "로봇이 실제로 움직이며 배우는 동안 사람이 옆에서 자꾸 고쳐 줘야 해요. 사람이 대신 조종한 비율이 39.5%에서 13.6%로 줄었고, 성공률은 82.3%에서 93.8%로 올랐어요.\n\n영상에서 로봇 팔은 오이를 집어 접시에 놓고, 부품을 끼우고, 서랍을 밀고, 화이트보드를 닦아요. 마지막 장면은 학습 중에 사람 도움 없이 끝낸 시도예요.\n\n방법: 로봇이 막히면 사람 대신 보조 프로그램이 동작을 고쳐 줘요. 그런데 이 보조가 틀리면 상황이 더 나빠져요. 연구진은 고친 동작을 바로 실행하지 않고, 실행하면 어떻게 될지 월드모델로 먼저 그려 봤어요. 작업이 더 나빠질 것으로 예측되면 그 동작을 버리고, 시연에서 본 안전한 동작으로 돌아가요. 사람은 마지막에만 불러요.\n\n결과(실제 로봇, Franka Research 3 팔, 과제 6개, 과제마다 시연 30개): 평균 성공률은 93.8%였어요. 기존 방법 HIL-SERL은 82.3%, UniIntervene은 89.6%였어요. 사람이 조종한 비율은 차례로 13.6%, 39.5%, 22.6%예요. 상황을 나쁘게 만든 개입 구간은 12.2%에서 5.3%로 줄었어요.\n\n한계: 사람이 완전히 빠진 건 아니에요. 보조가 개입한 뒤에도 28.2%의 시도에서는 사람이 이어받았어요. 부품 조립은 81.3%로 UniIntervene과 같았어요. 평가를 몇 번씩 했는지는 본문에서 찾지 못했어요.\n\n영상: 실제 로봇 영상이에요. 원본 속도가 앞의 두 장면은 약 14배속, 마지막 장면은 3배속이에요. 물건을 다시 놓는 사람 손이 잠깐 나와요.\n\n논문: TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning\n저자: Zeyi Liu, Kexian Li, Yicong Ye, Yudong Lin, Haoyuan Deng, Hongye Cao 외 4명 (중난대, 난양공대, 난징대)\narXiv: https://arxiv.org/abs/2612.26920\n영상 출처: 프로젝트 페이지 https://liuzeyi25.github.io/TrustIntervene-website/ (실제 로봇 영상)\n\n#로봇 #강화학습 #월드모델 #논문리뷰 #오늘의로봇",
+ "caption_threads": "로봇이 실제로 움직이며 배울 때 사람이 옆에서 고쳐 줘야 해요. 고친 동작을 실행하기 전에 월드모델로 결과를 먼저 그려 보고, 나빠질 것 같으면 버리게 했어요.\n\n결과(실제 로봇, 과제 6개): 사람이 조종한 비율이 39.5%에서 13.6%로 줄고, 성공률은 82.3%에서 93.8%로 올랐어요.\n\n한계: 보조가 개입한 시도 중 28.2%는 여전히 사람이 이어받았어요.\n\n논문(중난대, 난양공대): https://arxiv.org/abs/2612.26920",
+ "facts": []
+}

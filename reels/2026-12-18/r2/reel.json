@@ -1,0 +1,46 @@
+{
+ "id": "2612.26057",
+ "title": "Extending Behavior Foundation Models for Interaction-Aware Humanoid Control",
+ "page": "https://extendbfm.github.io",
+ "meta": {
+  "topic": "휴머노이드",
+  "where": "실제 로봇 시연, 수치는 시뮬레이션"
+ },
+ "hook": [
+  "짐을 드는 휴머노이드 제어기",
+  "시뮬 63.6% 대 39.2%"
+ ],
+ "clips": [
+  {
+   "video": "v2.mp4",
+   "start": 190.2,
+   "end": 195.8,
+   "speed": 1,
+   "label": "실제 로봇, 원본 1.5배속"
+  },
+  {
+   "video": "v2.mp4",
+   "start": 209.2,
+   "end": 213.8,
+   "speed": 1,
+   "label": "실제 로봇, 원본 1.5배속"
+  },
+  {
+   "video": "v2.mp4",
+   "start": 149.2,
+   "end": 151.8,
+   "speed": 1,
+   "label": "실제 로봇, 원본 2배속"
+  },
+  {
+   "video": "v2.mp4",
+   "start": 228.7,
+   "end": 237.8,
+   "speed": 1,
+   "label": "실제 로봇, 접촉 정보 있음과 없음 비교"
+  }
+ ],
+ "caption_ig": "휴머노이드가 상자를 들어 옮기고, 의자를 나르고, 계단을 올라요. 동작마다 제어기를 따로 만들지 않고 하나로 처리했어요. 상자 나르기 성공률은 시뮬레이션에서 63.6%, 비교 방법은 39.2%였어요.\n\n마지막 장면이 핵심이에요. 같은 로봇에 같은 제어기를 썼는데, 한쪽은 상자를 들고 다른 쪽은 드는 시늉만 해요. 차이는 언제 어디가 닿아야 하는지 알려 줬느냐예요.\n\n방법: 사람 동작을 따라 하는 기존 제어기는 몸의 자세만 목표로 받아요. 그래서 팔 모양은 맞아도 상자에 힘을 싣지 못해요. 연구진은 몸과 물체를 같은 형식의 점으로 나타내 목표로 줬어요. 여기에 골반, 손목, 발이 언제 물체나 바닥에 닿아야 하는지를 표시해 함께 넣었어요.\n\n결과(시뮬레이션, Unitree G1 모델): 상자 나르기 동작 365개에서 63.6% 성공했어요. 비교 방법인 OmniContact는 39.2%, ScaleBFM은 38.6%였어요. 계단 같은 지형 동작 1,371개에서는 98.5%였고, 비교 방법 중 가장 높은 값은 54.3%였어요.\n\n한계: 성공률은 모두 시뮬레이션 수치예요. 실제 로봇은 시연 영상만 있고 성공률은 나오지 않아요. 상자 나르기는 시뮬레이션에서도 셋 중 하나 넘게 실패했어요. 손가락을 쓰는 작업은 앞으로 할 일로 남겼어요.\n\n영상: 실제 Unitree G1 영상이에요. 앞의 두 장면은 원본이 1.5배속, 계단 장면은 2배속이에요.\n\n논문: Extending Behavior Foundation Models for Interaction-Aware Humanoid Control\n저자: Kangning Yin, Weishuai Zeng, Xiang Zhuo, Qiang Zhang, Yang Li, Kailin Li 외 3명 (상하이교통대, 상하이 AI 연구소 등)\narXiv: https://arxiv.org/abs/2612.26057\n영상 출처: 프로젝트 페이지 https://extendbfm.github.io (실제 로봇 영상)\n\n#로봇 #휴머노이드 #전신제어 #논문리뷰 #오늘의로봇",
+ "caption_threads": "휴머노이드가 상자를 옮기고, 의자를 나르고, 계단을 올라요. 제어기 하나에 «언제 어디가 닿아야 하는지»를 함께 알려 준 결과예요.\n\n결과(시뮬레이션): 상자 나르기 성공률 63.6%, 비교 방법 OmniContact는 39.2%였어요.\n\n한계: 실제 로봇은 시연 영상만 있고 성공률은 나오지 않아요.\n\n논문(상하이교통대): https://arxiv.org/abs/2612.26057",
+ "facts": []
+}
