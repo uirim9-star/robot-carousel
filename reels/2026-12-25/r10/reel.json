@@ -1,0 +1,59 @@
+{
+ "id": "2612.40788",
+ "title": "DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos",
+ "page": "https://haoxuanxu1024.github.io/DexTrust/",
+ "meta": {
+  "topic": "로봇 손",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "영상 하나로 배운 로봇 손",
+  "실제 100번 중 76번"
+ ],
+ "clips": [
+  {
+   "video": "v0.mp4",
+   "start": 17.3,
+   "end": 25.2,
+   "speed": 1,
+   "label": "실제 로봇(오른쪽), 원본 1.9배속"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 27.2,
+   "end": 33.6,
+   "speed": 1,
+   "label": "실제 로봇(오른쪽), 원본 1.9배속"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 35.2,
+   "end": 39,
+   "speed": 1,
+   "label": "실제 로봇(오른쪽), 원본 1.9배속"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 9.8,
+   "end": 16.6,
+   "speed": 1,
+   "label": "실제 로봇(오른쪽), 원본 1.9배속"
+  }
+ ],
+ "caption_ig": "왼쪽은 사람, 오른쪽은 로봇이에요. 사람이 물을 따르는 영상 하나를 보고 로봇 손이 같은 일을 해요. 열 가지 집안일을 10번씩, 100번 해서 76번 성공했어요.\n\n물 따르기, 화분에 물 주기, 다림질, 두부 썰기가 차례로 나와요. 카메라 한 대로 찍은 영상에서는 손과 물건의 위치를 정확히 알기 어려워요. 그대로 따라 하면 잡기 전에 빗나가거나 잡은 뒤 놓쳐요.\n\n방법: 연구진은 물건에 닿기 전과 후에 믿을 정보를 바꿨어요. 닿기 전에는 손과 물건 사이의 거리를 보고, 손끝 센서가 닿았다고 알리면 물건이 움직여야 할 길을 봐요. 손 위치가 한쪽으로 치우친 오차는 움직이면서 고쳐요. 연습은 시뮬레이션에서 하고, 동작 하나를 배우는 데 GPU 한 대로 30분쯤 걸려요.\n\n결과(실제 로봇, Tianji 팔과 Wuji 손, 작업마다 10번): 100번 중 76번 성공했어요. 신발 닦기와 과일 담기는 9번, 물 따르기는 7번, 다림질은 8번이었어요.\n결과(시뮬레이션, DexYCB 작업 45개): 82.2%를 해냈어요.\n\n한계: 두부 썰기와 블록 쌓기는 10번 중 5번만 성공했어요. 작업마다 정책을 따로 배워야 하고, 실제 시험은 한 손 작업만 했어요. 실제 로봇에서는 다른 방법과 비교하지 않았어요.\n\n영상: 오른쪽이 실제 로봇이고 원본이 1.9배속이에요.\n\n논문: DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos\n저자: Haoxuan Xu, Yinghao Liu, Chengfeng Zhao, Haoran Xu, Yao Sun, Liang Pan 외 1명 (홍콩과기대, 하얼빈공대 선전 등)\narXiv: https://arxiv.org/abs/2612.40788\n영상 출처: 프로젝트 페이지 https://haoxuanxu1024.github.io/DexTrust/ (사람 시연과 실제 로봇 영상)\n\n#로봇 #로봇손 #강화학습 #논문리뷰 #오늘의로봇",
+ "caption_threads": "왼쪽은 사람, 오른쪽은 영상 하나를 보고 배운 로봇 손이에요. 물건에 닿기 전과 후에 믿을 정보를 바꿔서, 부정확한 영상에서도 잡는 법을 배웠어요.\n\n결과(실제 로봇): 열 가지 집안일을 10번씩, 100번 중 76번 성공했어요.\n\n한계: 두부 썰기와 블록 쌓기는 절반만 성공했고, 작업마다 정책을 따로 배워야 해요.\n\n논문(홍콩과기대): https://arxiv.org/abs/2612.40788",
+ "facts": [
+  {
+   "ko": "30분",
+   "quote": "31.5"
+  },
+  {
+   "ko": "76번",
+   "quote": "achieves 76% success over 100 trials"
+  },
+  {
+   "ko": "82.2%",
+   "quote": "82.2 (37/45)"
+  }
+ ]
+}

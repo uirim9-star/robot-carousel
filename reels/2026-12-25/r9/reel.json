@@ -1,0 +1,39 @@
+{
+ "id": "2612.40520",
+ "title": "Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions",
+ "page": "https://semi-supervised-idm.github.io/",
+ "meta": {
+  "topic": "로봇 파운데이션 모델",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "사람 영상으로 배우는 로봇",
+  "로봇 시연 없이 57%"
+ ],
+ "clips": [
+  {
+   "video": "v4.mp4",
+   "start": 0,
+   "end": 15,
+   "speed": 1,
+   "label": "실제 로봇(아래), 원본 2.1배속"
+  },
+  {
+   "video": "v5.mp4",
+   "start": 2,
+   "end": 19.5,
+   "speed": 1,
+   "label": "실제 로봇(아래), 원본 1.5배속"
+  },
+  {
+   "video": "v3.mp4",
+   "start": 0,
+   "end": 13,
+   "speed": 1,
+   "label": "실제 로봇(아래), 원본 1.2배속"
+  }
+ ],
+ "caption_ig": "위는 사람이 한 시연, 아래는 사람 영상으로 배운 로봇이에요. 로봇을 조종해서 모은 시연 없이도 작업 단계를 평균 57% 해냈어요. 로봇 시연으로 마무리 학습을 한 경우는 70%였어요.\n\n수건을 접고, 펜 뚜껑을 뽑고, 캔을 바구니에 옮겨요. 사람 영상은 구하기 쉽지만 «손이 정확히 얼마나 움직였는지»가 적혀 있지 않아 그대로는 로봇을 가르칠 수 없어요.\n\n방법: 연구진은 영상의 앞뒤 장면을 보고 그 사이의 움직임을 맞히는 모델을 썼어요. 먼저 로봇 데이터로 배운 모델이 사람 영상에 임시 답을 달아요. 그다음 새 모델이 로봇 데이터와 임시 답을 함께 보고 배워요. 이렇게 사람 영상 약 8,000시간에 움직임을 적어 로봇을 가르쳤어요.\n\n결과(실제 로봇, 작업 4개를 30번씩): 단계 달성률이 57.3%, 로봇 시연으로 마무리한 모델은 70.0%였어요. 예측한 움직임을 로봇이 그대로 재생하는 시험은 23%에서 66%로 올랐어요.\n\n한계: 57%는 끝까지 성공한 비율이 아니라 작업 단계를 해낸 비율이에요. 컵 걸기는 30번 중 한 번도 끝까지 해내지 못했어요. 사람도 로봇과 같은 모양의 집게를 손에 들고 찍어야 하고, 맨손 영상은 아직 다루지 못해요.\n\n영상: 아래쪽이 실제 로봇이에요. 사람 시연은 실제 속도, 로봇은 원본부터 수건 2.1배속, 펜 1.5배속, 캔 1.2배속이에요.\n\n논문: Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions\n저자: Junsung Park, Jaehwi Song, Byeongguk Jeon, Suchae Jeong, Sungdong Kim, Minjoon Seo 외 2명 (Config, KAIST, 서울대)\narXiv: https://arxiv.org/abs/2612.40520\n영상 출처: 프로젝트 페이지 https://semi-supervised-idm.github.io/ (사람 시연과 실제 로봇 영상)\n\n#로봇 #모방학습 #로봇데이터 #논문리뷰 #오늘의로봇",
+ "caption_threads": "위는 사람, 아래는 사람 영상으로 배운 로봇이에요. 영상만 보고 손의 움직임을 맞히는 모델이 사람 영상에 정답을 달아 로봇을 가르쳤어요.\n\n결과(실제 로봇, 작업 4개를 30번씩): 작업 단계를 평균 57.3% 해냈어요. 로봇 시연으로 마무리한 모델은 70.0%였어요.\n\n한계: 사람도 로봇과 같은 집게를 들고 찍어야 하고, 컵 걸기는 끝까지 성공한 적이 없어요.\n\n논문(Config, KAIST, 서울대): https://arxiv.org/abs/2612.40520",
+ "facts": []
+}

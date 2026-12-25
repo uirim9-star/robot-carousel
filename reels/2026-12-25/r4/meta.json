@@ -1,0 +1,24 @@
+{
+ "id": "2612.41132",
+ "title": "COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback",
+ "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://prevalenter.github.io/COLD/"
+ ],
+ "videos": [
+  "https://prevalenter.github.io/COLD/media/teaser.mp4",
+  "https://prevalenter.github.io/COLD/media/process.mp4",
+  "https://prevalenter.github.io/COLD/media/sim_1.mp4",
+  "https://prevalenter.github.io/COLD/media/sim_2.mp4",
+  "https://prevalenter.github.io/COLD/media/sim_3.mp4",
+  "https://prevalenter.github.io/COLD/media/v0.mp4",
+  "https://prevalenter.github.io/COLD/media/v2.mp4",
+  "https://prevalenter.github.io/COLD/media/v3.mp4",
+  "https://prevalenter.github.io/COLD/media/v4.mp4",
+  "https://prevalenter.github.io/COLD/media/v5.mp4",
+  "https://prevalenter.github.io/COLD/media/v6.mp4",
+  "https://prevalenter.github.io/COLD/media/v7.mp4"
+ ],
+ "authors": "Xing Liu, Jun Wan, Haochen Liu, Zhenyu Zou, Yunlong Dong",
+ "summary": "Dexterous trajectories learned by reinforcement learning in simulation often fail on the real robot because of small contact and alignment errors. They are easy to see but hard to turn into corrections of a high-dimensional joint trajectory. We present COLD, which corrects such trajectories with a large language model and human feedback, without retraining the policy. In each iteration, the robot replays the current trajectory open loop, and the operator says in one or two sentences what went wrong. The model analyzes the recorded video, point clouds, and joint data, finds the cause, and outputs a checked change of the trajectory. We demonstrate COLD on a long-horizon, contact-rich assembly task with a 7-DoF arm and a 16-DoF hand: the robot grasps a table leg, aligns and inserts it, releases and repositions the hand, and screws the leg in. Success is difficult because a small error in one stage can make all later stages fail. Seven edits, with a total of 40 real runs, extended the trajectory from grasping and carrying to the full 52 s task. Within two of these edits, insertion improved from 0/5 to 3/3 runs. The robot first completed the whole task 2 h 24 min after the first trial, turning the leg by about 460 degrees and leaving it 3.6 degrees from vertical. These results demonstrate the broad potential of large language models for solving the sim-to-real problem of reinforcement learning in long-horizon dexterous manipulation."
+}

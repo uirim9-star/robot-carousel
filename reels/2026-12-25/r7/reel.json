@@ -1,0 +1,39 @@
+{
+ "id": "2612.41437",
+ "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+ "page": "https://rua-r1.github.io",
+ "meta": {
+  "topic": "로봇 파운데이션 모델",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "시뮬에서만 배운 로봇 팔",
+  "컵 끼우기 2번→10번"
+ ],
+ "clips": [
+  {
+   "video": "v4.mp4",
+   "start": 36,
+   "end": 58,
+   "speed": 2,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v3.mp4",
+   "start": 60,
+   "end": 112,
+   "speed": 4,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v2.mp4",
+   "start": 236,
+   "end": 278,
+   "speed": 4,
+   "label": "실제 로봇"
+  }
+ ],
+ "caption_ig": "로봇 두 팔이 펜 뚜껑을 뽑고 큐브를 돌려요. 실제 로봇으로 연습한 적은 없고 시뮬레이션에서만 배웠어요. 컵을 다른 컵에 끼우는 시험에서는 10번 중 2번이던 성공이 10번으로 늘었어요.\n\n마지막 장면은 블록 6층 쌓기예요. 로봇 종류가 바뀌어도 같은 모델 하나가 움직여요.\n\n방법: 시뮬레이터 하나로만 연습하면 카메라 위치 같은 겉모습을 외워 버리기 쉬워요. 연구진은 서로 다른 시뮬레이터 7개, 로봇 몸 10종에서 13,890개 장면을 연습시켰어요. 사람 시연 없이 성공과 실패만 보고 스스로 배웠어요(강화학습). 바탕은 공개된 언어모델 Qwen3.8-27B예요.\n\n결과(실제 로봇, 작업마다 10번): 컵 끼우기는 학습 전 2번에서 10번으로, 서랍 열기는 3번에서 8번으로 늘었어요. GPT-6 Astra는 각각 10번과 9번이었어요.\n결과(시뮬레이션, 시험 4종 평균): 학습 전 19.9%에서 80.0%로 올랐어요.\n\n한계: 실제 로봇에서 성공률을 잰 작업은 컵과 서랍 두 가지뿐이에요. 영상 속 펜, 큐브, 블록은 시연 장면이고 성공률이 나오지 않아요. 집게 손만 다루고, 계산이 가벼운 로봇 전용 모델보다 반응이 느려요.\n\n영상: 실제 로봇 영상이에요. 펜은 2배속, 큐브와 블록은 4배속으로 줄였어요.\n\n논문: RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents\n저자: Zhexuan Xu, Yuchen Yan, Zuojun Li, Ke Cheng, Changwei Peng, Hao Lin 외 25명 (칭화대, Infinigence-AI 등)\narXiv: https://arxiv.org/abs/2612.41437\n영상 출처: 프로젝트 페이지 https://rua-r1.github.io (실제 로봇 영상)\n\n#로봇 #로봇팔 #강화학습 #논문리뷰 #오늘의로봇",
+ "caption_threads": "펜 뚜껑을 뽑고 큐브를 돌리는 이 로봇은 시뮬레이션에서만 배웠어요. 시뮬레이터 7개를 섞어 연습해서 겉모습을 외우지 않게 했어요.\n\n결과(실제 로봇, 작업마다 10번): 컵 끼우기가 2번에서 10번, 서랍 열기가 3번에서 8번으로 늘었어요.\n\n한계: 실제 성공률을 잰 작업은 두 가지뿐이고, 영상 속 작업은 성공률이 나오지 않아요.\n\n논문(칭화대, Infinigence-AI): https://arxiv.org/abs/2612.41437",
+ "facts": []
+}

@@ -1,0 +1,17 @@
+{
+ "id": "2612.40330",
+ "title": "STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model",
+ "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://stars-disassembly.github.io"
+ ],
+ "videos": [
+  "https://stars-disassembly.github.io/assets/video/fan.mp4",
+  "https://stars-disassembly.github.io/assets/video/ram.mp4",
+  "https://stars-disassembly.github.io/assets/video/connector.mp4",
+  "https://stars-disassembly.github.io/assets/video/gpu.mp4",
+  "https://stars-disassembly.github.io/assets/video/cpu.mp4"
+ ],
+ "authors": "Chang Liu, Sibo Tian, Jiuzhou Lei, Xiao Liang, Minghui Zheng",
+ "summary": "Robotic manipulation in industrial practice, such as disassembly of end-of-life (EoL) products, must handle product variation and perform precise, contact-rich operations. Vision-language-action (VLA) policies perform well in familiar scenes, but they generalize poorly to unseen products and configurations. While frontier models such as GPT-6.2 Astra can generalize and control robots directly, they are slow, costly, and inaccurate for high-precision tasks. Recent work uses frontier models to harness other post-trained policies or applies recursive self-improvement (RSI) to advance direct control, but mainly on daily-life tasks in simulation and with multimodal information, such as depth and force sensing. We introduce STARS*, a staged agentic system that brings this self-improvement directly to precise manipulation in an industrial task, motherboard disassembly on a real robot, without simulation. Practicing on one source board, STARS* uses GPT-6.2 Astra to progressively write and recursively revise a library of notes in words and routines in code. The library builds spatial understanding from only RGB views and the robot state, guided by measured pose errors, while the contact-rich code-based skill for each component kind is generated from one human demonstration. Claude Fable 5.2 audits the whole RSI process for information leakage before the library is frozen. A new Astra with the frozen library then brings the gripper to the start pose of the code-based skill within millimeter tolerances. STARS* reaches the start pose in 100% of approaches on the source board and in 64.6% on five unseen boards, while spending 50% fewer tokens per successful task than direct control by the same model."
+}

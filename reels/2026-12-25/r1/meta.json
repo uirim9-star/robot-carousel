@@ -1,0 +1,24 @@
+{
+ "id": "2612.40660",
+ "title": "SteerWBC: Precise and Steerable Whole-Body Control for Humanoids",
+ "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://steerwbc.github.io/"
+ ],
+ "videos": [
+  "https://steerwbc.github.io/media/videos/demo-full.mp4",
+  "https://steerwbc.github.io/media/videos/control-sash.mp4?v=a149bdcc9f",
+  "https://steerwbc.github.io/media/videos/control-axes.mp4?v=d3edf3ed21",
+  "https://steerwbc.github.io/media/videos/control-slalom.mp4?v=165a8ecd0e",
+  "https://steerwbc.github.io/media/videos/control-pivot.mp4?v=462b5c1681",
+  "https://steerwbc.github.io/media/videos/control-lift-turn.mp4?v=fc443b9c0a",
+  "https://steerwbc.github.io/media/videos/control-approach.mp4?v=bd1c38bf79",
+  "https://steerwbc.github.io/media/videos/control-cascade.mp4?v=a42f3a4145",
+  "https://steerwbc.github.io/media/videos/control-swap-arcs.mp4?v=81572b08dd",
+  "https://steerwbc.github.io/media/videos/control-step-up.mp4?v=6f63cffd53",
+  "https://steerwbc.github.io/media/videos/control-wave.mp4?v=f42a96c06e",
+  "https://steerwbc.github.io/media/videos/root-track-loop.mp4?v=00d89e1d3e"
+ ],
+ "authors": "Jingze Zhang, Ziyu Meng, Dianyi Yang, Min Yang, Haoyu Shao, Xianhao Wang, Zimeng Yuan, Song-Chun Zhu, Baoxiong Jia, Siyuan Huang",
+ "summary": "Humanoid manipulation data remains scarce, while demonstrations from human hands, hand-held grippers, and other robots are far more abundant. Reusing these sources for humanoids requires a whole-body controller that executes sparse 6D keypoint trajectories with millimeter-level precision and coordinated body support. Existing imitation-based whole-body trackers, often lacking global position feedback, drift by several centimeters, whereas decoupled controllers recover end-effector precision at the cost of whole-body coordination. We present SteerWBC, a whole-body controller built to execute sparse keypoint trajectories steerably and precisely. We train a single masked Transformer directly with RL on a curated, physics-verified loco-manipulation corpus to track any of eight subsets of six keypoints spanning the pelvis, head, wrists, and ankles. Rather than imitating full-body reference motions, SteerWBC uses command-dependent supervision to focus precision on commanded keypoints while letting the supporting body coordinate and uncommanded arms balance, and feeds explicit heading-frame pose errors to suppress global drift. Across 1,383 unseen loco-manipulation test motions (9.8 h), SteerWBC achieves 7.0-7.2 mm wrist error (nearly $3\\times$ lower than Anchor 1 and $7\\times$ lower than ScaleBFM) and holds millimeter-level error on gripper and humanoid trajectories. Experiments in simulation and on a real Unitree G1 show that SteerWBC can directly replay demonstrations from other embodiments and serve as the execution layer for closed-loop visuomotor policies."
+}

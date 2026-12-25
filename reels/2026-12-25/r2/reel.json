@@ -1,0 +1,39 @@
+{
+ "id": "2612.39819",
+ "title": "SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller",
+ "page": "https://rcl-robotics.github.io/ssparc-project/",
+ "meta": {
+  "topic": "휴머노이드",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "걷어차여도 일어나는 휴머노이드",
+  "시뮬 300번 중 230번"
+ ],
+ "clips": [
+  {
+   "video": "v4.mp4",
+   "start": 1.8,
+   "end": 21,
+   "speed": 2,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v2.mp4",
+   "start": 2,
+   "end": 19,
+   "speed": 1,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v3.mp4",
+   "start": 0.3,
+   "end": 6.8,
+   "speed": 1,
+   "label": "실제 로봇"
+  }
+ ],
+ "caption_ig": "동작을 따라 하던 휴머노이드를 사람이 발로 차서 넘어뜨려요. 로봇은 혼자 일어나서 하던 동작을 이어 가요. 시뮬레이션에서는 300번 넘어뜨려 230번을 4초 안에 일어섰어요.\n\n두 번째 장면은 글로 내린 명령이에요. «앞으로 런지, 오른팔 돌리기, 왼손은 허리에»처럼 몸 부위마다 다른 명령을 겹쳐서 받아요. 팔을 돌리면 무게중심이 흔들려서 다리와 허리가 함께 버텨야 해요.\n\n방법: 글을 동작으로 바꾸는 모델이 처음부터 로봇 몸에 맞는 동작을 만들어요. 사람 동작을 만든 뒤 로봇에 맞게 고치는 과정이 없어요. 제어기는 이 모델이 만든 동작까지 넣어 학습했고, 넘어졌을 때 일어나는 법도 같은 정책 하나에 넣었어요.\n\n결과(시뮬레이션, Unitree G1 모델): 글에서 만든 동작을 97.1% 끝까지 해냈어요. 비교 방법들은 이보다 1.7~14.4%p 낮았어요. 넘어뜨리기 시험은 300번 중 230번(77%)을 4초 안에 일어섰어요.\n\n한계: 성공률은 모두 시뮬레이션 수치예요. 실제 로봇은 시연 영상만 있고 성공률은 나오지 않아요. 평평한 바닥만 가정하고, 지형을 보거나 물건을 다루지는 못해요. 춤이나 점프 중에 넘어지면 일어서다 다시 넘어지는 경우가 많았어요.\n\n영상: 실제 Unitree G1 영상이에요. 넘어지는 장면만 2배속으로 줄였어요. 넘어짐 시험에서는 로봇을 보호하는 느슨한 안전줄을 달았고, 줄이 무게를 받치지는 않는다고 해요.\n\n논문: SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller\n저자: Jinyi Sun, Zuxing Lu, Yangsong Zhang, Han Zhou, Kangjie Ye, Ivan Laptev 외 1명 (MBZUAI 등)\narXiv: https://arxiv.org/abs/2612.39819\n영상 출처: 프로젝트 페이지 https://rcl-robotics.github.io/ssparc-project/ (실제 로봇 영상)\n\n#로봇 #휴머노이드 #강화학습 #논문리뷰 #오늘의로봇",
+ "caption_threads": "동작을 따라 하던 휴머노이드를 발로 차서 넘어뜨려도 혼자 일어나 하던 동작을 이어 가요. 글로 내린 명령도 몸 부위마다 겹쳐서 받아요.\n\n결과(시뮬레이션): 300번 넘어뜨려 230번을 4초 안에 일어섰어요. 글에서 만든 동작은 97.1% 끝까지 해냈어요.\n\n한계: 실제 로봇은 시연 영상만 있고 성공률은 나오지 않아요. 평평한 바닥만 가정해요.\n\n논문(MBZUAI): https://arxiv.org/abs/2612.39819",
+ "facts": []
+}

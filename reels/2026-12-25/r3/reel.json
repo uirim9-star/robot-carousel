@@ -1,0 +1,39 @@
+{
+ "id": "2612.41243",
+ "title": "YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations",
+ "page": "https://forgeai-robotics.github.io/YanLing/",
+ "meta": {
+  "topic": "휴머노이드",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "냉장고에서 캔 꺼내는 로봇",
+  "실제 10번 중 4번 성공"
+ ],
+ "clips": [
+  {
+   "video": "v4.mp4",
+   "start": 20.5,
+   "end": 28,
+   "speed": 1,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v4.mp4",
+   "start": 34,
+   "end": 45.5,
+   "speed": 1,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v2.mp4",
+   "start": 1,
+   "end": 12,
+   "speed": 1,
+   "label": "실제 로봇, 이전 제어기"
+  }
+ ],
+ "caption_ig": "휴머노이드가 냉장고 문 선반에서 캔을 꺼내요. 실제 로봇으로 10번 해서 4번 성공했어요. 사람에게 쉬운 일이 로봇에게 얼마나 어려운지 보여 주는 숫자예요.\n\n캔을 쥔 채로 팔을 빼는 동안 손가락이 계속 버텨야 하고, 몸도 넘어지지 않아야 해요. 마지막 장면에서는 한 발로 페달을 밟아 쓰레기통 뚜껑을 열어요.\n\n방법: 연구진은 사람 시연에서 «손과 발이 어느 면에, 언제 닿는지»를 뽑았어요. 관절 각도를 베끼는 대신 이 접촉을 로봇 손과 몸에 맞춰 옮겨요. 시연 하나로 가구 위치와 접근 방향을 바꾼 연습 동작도 만들어요. 제어기는 물체가 실제로 움직인 정도를 보면서 동작을 고쳐요.\n\n결과(실제 로봇, Unitree G1, 작업마다 10번): 냉장고 문 열기 6번, 캔 꺼내기 4번, 종이 버리기 7번 성공했어요.\n결과(시뮬레이션, 204쌍): 쓰레기통을 4cm 옮겨 놓았을 때 뚜껑을 충분히 연 비율은 물체 상태를 보면 98.0%, 보지 않으면 21.6%였어요.\n\n한계: 실제 시험은 작업마다 10번뿐이고 캔 꺼내기는 절반 넘게 실패했어요. 종이 버리기는 외부 카메라로 표식을 추적해 물체 위치를 알려 줬어요. 공개된 영상은 점수를 매긴 시험과 별도로 찍은 거예요.\n\n영상: 실제 로봇 영상이고 재생 속도는 바꾸지 않았어요. 쓰레기통 장면은 연구진이 이전 제어기로 찍었다고 표시한 시험이에요. 로봇에는 안전줄이 달려 있어요.\n\n논문: YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations\n저자: Minghua Liu, Bingqing Zhao, Han Yu, Yuchen Huang, Yifan Wang, LingTak Chung 외 2명 (ForgeAI, 중국과학원대 등)\narXiv: https://arxiv.org/abs/2612.41243\n영상 출처: 프로젝트 페이지 https://forgeai-robotics.github.io/YanLing/ (실제 로봇 영상)\n\n#로봇 #휴머노이드 #로봇손 #논문리뷰 #오늘의로봇",
+ "caption_threads": "휴머노이드가 냉장고에서 캔을 꺼내요. 사람 시연에서 «손과 발이 언제 어디에 닿는지»를 뽑아 로봇 몸에 맞게 옮겼어요.\n\n결과(실제 로봇, 작업마다 10번): 문 열기 6번, 캔 꺼내기 4번, 종이 버리기 7번 성공했어요.\n\n한계: 시험 횟수가 적고, 종이 버리기는 외부 카메라가 물체 위치를 알려 줬어요.\n\n논문(ForgeAI): https://arxiv.org/abs/2612.41243",
+ "facts": []
+}

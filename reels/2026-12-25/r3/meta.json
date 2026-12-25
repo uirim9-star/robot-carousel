@@ -1,0 +1,24 @@
+{
+ "id": "2612.41243",
+ "title": "YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations",
+ "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://forgeai-robotics.github.io/YanLing/"
+ ],
+ "videos": [
+  "https://forgeai-robotics.github.io/YanLing/media/hero.mp4?v=1575bbb39634",
+  "https://forgeai-robotics.github.io/YanLing/media/yanling.mp4",
+  "https://forgeai-robotics.github.io/YanLing/media/pedal-real-third-person.mp4",
+  "https://forgeai-robotics.github.io/YanLing/media/open-bridge.mp4",
+  "https://forgeai-robotics.github.io/YanLing/media/fridgeReal.mp4",
+  "https://forgeai-robotics.github.io/YanLing/media/human.mp4",
+  "https://forgeai-robotics.github.io/YanLing/media/demo-mini.mp4",
+  "https://forgeai-robotics.github.io/YanLing/media/small-handle.mp4",
+  "https://forgeai-robotics.github.io/YanLing/media/panel.mp4",
+  "https://forgeai-robotics.github.io/YanLing/media/sizes.mp4",
+  "https://forgeai-robotics.github.io/YanLing/media/floor_B1.mp4",
+  "https://forgeai-robotics.github.io/YanLing/media/pedal-real-state-pair.mp4"
+ ],
+ "authors": "Minghua Liu, Bingqing Zhao, Han Yu, Yuchen Huang, Yifan Wang, LingTak Chung, Jintao Xu, Xinzhou Wang",
+ "summary": "YanLing turns language requests and human demonstrations into whole-body humanoid skills. It represents each interaction through contacts between the robot and moving surfaces. These contacts guide dexterous retargeting, let a single demonstration support multiple approaches and layouts, and provide targets for object-conditioned control. Across 47 object types in GRAB, YanLing completes 84.5% of guided tabletop replays (153 of 181). On 400 layout requests, contact-aware search and trajectory refinement produce 325 motor demonstrations that pass independent free-base replay, 6.5 times the yield of direct command transfer. In 204 paired trials with a pedal bin displaced by 4 cm, the controller opens the lid beyond one radian in 98.0% of trials with object feedback and 21.6% without it. On a physical Unitree G1, we demonstrate coordinated reaching, grasping and stepping in refrigerator opening, can retrieval and paper disposal."
+}

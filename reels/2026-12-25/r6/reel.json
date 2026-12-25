@@ -1,0 +1,39 @@
+{
+ "id": "2612.40558",
+ "title": "SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models",
+ "page": "https://fccyin.github.io/sutar-project/",
+ "meta": {
+  "topic": "로봇 파운데이션 모델",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "손끝 감각으로 끼우는 로봇",
+  "26.7%에서 62.7%로"
+ ],
+ "clips": [
+  {
+   "video": "v2.mp4",
+   "start": 45,
+   "end": 63,
+   "speed": 2,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v1.mp4",
+   "start": 3,
+   "end": 47,
+   "speed": 4,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 16,
+   "end": 42,
+   "speed": 2,
+   "label": "실제 로봇"
+  }
+ ],
+ "caption_ig": "로봇 두 팔이 케이블을 맞대어 연결하고, 가는 막대를 구멍에 끼우고, 쓰러진 병을 세워요. 손끝 감각을 더하자 세 작업의 평균 성공률이 26.7%에서 62.7%로 올랐어요.\n\n화면 옆의 점무늬가 집게 안쪽에서 느낀 눌림이에요. 막대와 구멍이 맞닿는 순간은 집게에 가려 카메라로 잘 보이지 않아요. 이때 손끝 감각이 도움이 돼요.\n\n방법: 카메라와 말로 움직이는 로봇 모델(VLA)에 촉각을 붙이면, 촉각을 보고 동작을 어떻게 바꿔야 하는지 가르치기가 어려워요. 연구진은 작은 보조 모델에게 «이렇게 바꾸면 오차가 줄까»를 예측하게 했어요. 실제로 오차를 줄인 수정만 골라 정답으로 가르쳐요. 보조 모델은 학습 때만 쓰고 로봇이 움직일 때는 빼요.\n\n결과(실제 로봇, 작업마다 25번): 원래 모델(GR00T)은 평균 26.7%, 촉각만 붙인 모델은 49.3%, 새 방법은 62.7%였어요. 막대 끼우기는 40%에서 84%로 올랐어요.\n\n한계: 케이블 연결은 새 방법도 36%에 그쳤어요. 막대와 케이블은 매번 같은 위치에서 시작했어요. 촉각이 있어도 고치는 때를 놓치거나 맞추지 못하는 실패가 남아 있어요.\n\n영상: 실제 로봇 영상이고 원본은 실제 속도예요. 케이블과 병은 2배속, 막대는 4배속으로 줄였어요. 연구진이 고른 대표 장면이에요.\n\n논문: SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models\n저자: Bo Yin, Jingyun Chang, Yifan Chen, Kaiyou Song (Shiyue Technology, 베이징이공대)\narXiv: https://arxiv.org/abs/2612.40558\n영상 출처: 프로젝트 페이지 https://fccyin.github.io/sutar-project/ (실제 로봇 영상)\n\n#로봇 #촉각센서 #VLA #논문리뷰 #오늘의로봇",
+ "caption_threads": "로봇이 손끝 감각으로 케이블을 연결하고 막대를 구멍에 끼워요. 오차를 실제로 줄인 수정만 골라 가르쳐서 촉각을 쓰는 법을 배웠어요.\n\n결과(실제 로봇, 작업마다 25번): 평균 성공률이 원래 모델 26.7%, 촉각만 붙이면 49.3%, 새 방법은 62.7%였어요.\n\n한계: 케이블 연결은 새 방법도 36%에 그쳤어요.\n\n논문(Shiyue Technology, 베이징이공대): https://arxiv.org/abs/2612.40558",
+ "facts": []
+}

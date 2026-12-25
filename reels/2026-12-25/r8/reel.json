@@ -1,0 +1,48 @@
+{
+ "id": "2612.40603",
+ "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
+ "page": "https://xpeng-robotics.github.io/gram/",
+ "meta": {
+  "topic": "휴머노이드",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "높이가 달라도 집는 로봇",
+  "40%에서 78%로"
+ ],
+ "clips": [
+  {
+   "video": "v9.mp4",
+   "start": 9,
+   "end": 19.5,
+   "speed": 1,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v6.mp4",
+   "start": 17,
+   "end": 29.5,
+   "speed": 1,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v11.mp4",
+   "start": 7.5,
+   "end": 17.5,
+   "speed": 1,
+   "label": "실제 로봇"
+  }
+ ],
+ "caption_ig": "책을 쌓아 높이를 바꿔도 휴머노이드가 바나나를 집어 바구니에 넣어요. 물건과 바구니의 높이를 바꾼 시험에서 성공률이 40%에서 78%로 올랐어요.\n\n첫 장면은 바구니를 책 세 권 위에, 다음 장면은 바나나를 책 두 권 위에 올렸어요. 마지막은 «아래 칸에 넣어 줘»라는 말을 듣고 선반 아래 칸에 빵을 넣는 장면이에요.\n\n방법: 요즘 로봇 모델은 다음에 보일 화면을 먼저 그려 보고 거기에 맞춰 움직여요. 연구진은 이런 모델이 화면만 믿고 실제 거리와 높이 정보를 무시한다는 점을 찾았어요. 그래서 물건과 목표 지점의 입체 위치를 따로 계산하고, 둘의 관계에서 동작 후보를 먼저 뽑아 알려 줬어요.\n\n결과(실제 로봇, XPENG IRON, 조건 5개를 10번씩): 상대 높이를 바꾼 시험에서 새 모델은 78%, 바탕이 된 DIAL은 40%, π0.5는 28%였어요. 탁자 높이를 88~96cm로 바꾼 시험에서는 66% 대 38%였어요.\n\n한계: 바구니를 책 세 권 높이로 올리면 10번 중 5번만 성공했어요. 정해진 칸에 넣는 시험은 50%였고 π0.5(45%)와 차이가 작아요. 시뮬레이션에서도 위치가 크게 벗어나면 50% 아래로 떨어졌어요.\n\n영상: 실제 로봇 영상이고 재생 속도는 바꾸지 않았어요.\n\n논문: GRAM: Geometric Relational Action Model for Robotic Manipulation\n저자: Yingji Zhong, Xiaoji Zheng, Xiaoyang Guo, Xiaoyu Yue, Jiawang Bai, Jiacheng Wei 외 2명 (홍콩과기대, XPENG Robotics)\narXiv: https://arxiv.org/abs/2612.40603\n영상 출처: 프로젝트 페이지 https://xpeng-robotics.github.io/gram/ (실제 로봇 영상)\n\n#로봇 #휴머노이드 #VLA #논문리뷰 #오늘의로봇",
+ "caption_threads": "책을 쌓아 높이를 바꿔도 휴머노이드가 바나나를 집어 바구니에 넣어요. 물건과 목표 지점의 입체 위치 관계를 따로 계산해 동작에 반영했어요.\n\n결과(실제 로봇, 조건 5개를 10번씩): 성공률이 비교 모델 DIAL 40%, 새 모델 78%였어요.\n\n한계: 바구니를 책 세 권 높이로 올리면 10번 중 5번만 성공했어요.\n\n논문(홍콩과기대, XPENG Robotics): https://arxiv.org/abs/2612.40603",
+ "facts": [
+  {
+   "ko": "78%",
+   "quote": "78.0"
+  },
+  {
+   "ko": "66%",
+   "quote": "66.0"
+  }
+ ]
+}
