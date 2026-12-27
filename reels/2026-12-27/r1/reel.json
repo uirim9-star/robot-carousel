@@ -1,0 +1,44 @@
+{
+ "id": "2612.24933",
+ "title": "HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling",
+ "page": "https://horizonrobotics.github.io/HWM",
+ "meta": {
+  "topic": "파운데이션 모델",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "셔츠를 옷걸이에 거는 로봇",
+  "실제 20번 중 17번 성공"
+ ],
+ "clips": [
+  {
+   "video": "v0.mp4",
+   "start": 54.1,
+   "end": 67.5,
+   "speed": 1,
+   "label": "실제 로봇, 원본 3~4배속"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 68.1,
+   "end": 75.2,
+   "speed": 1,
+   "label": "실제 로봇, 원본 4배속"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 75.9,
+   "end": 86,
+   "speed": 1,
+   "label": "실제 로봇, 원본 2배속"
+  }
+ ],
+ "caption_ig": "두 팔 로봇이 셔츠에 옷걸이를 끼워 행거에 걸어요. 실제 로봇으로 20번 시험해서 17번 끝까지 해냈어요.\n\n이어지는 장면에서는 옷을 다리고 접어요. 마지막은 다른 로봇이 물건을 종류별로 통에 나눠 담는 장면이에요. 천은 잡을 때마다 모양이 바뀌어서 로봇이 다루기 어려워요.\n\n방법: 연구진은 사람, 로봇, 시뮬레이션 데이터를 합쳐 10만 시간 넘게 학습한 모델 HWM-0을 만들었어요. 약 91%는 사람이 자기 눈높이에서 찍은 영상이에요. 모델은 다음에 벌어질 장면과 로봇의 동작을 함께 예측해요. 그다음 작업마다 사람이 원격 조종한 시연 3~6시간으로 추가 학습했어요.\n\n결과(실제 로봇, 팔 2개와 20자유도 손 2개, 작업마다 20번): 옷걸이 걸기 17번, 다림질하고 접기 16번, 전구 끼우기 6번 성공했어요. 합치면 60번 중 39번이에요.\n\n한계: 정밀하게 끼우고 돌리는 전구 작업은 20번 중 6번에 그쳤어요. 집게 로봇으로 한 별도 시험에서는 80번 중 28번 성공해 비교 모델 GR00T 1.7(30번)보다 조금 낮았어요. 여러 단계를 잇는 작업은 30번 중 4번만 성공했어요.\n\n영상: 프로젝트 페이지의 실제 로봇 영상이에요. 원본이 옷걸이 3~4배속, 다림질 4배속, 물건 나누기 2배속이에요.\n\n논문: HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling\n저자: Xinjiang Wang, Xia Chen, Zhihao Sun, Taojun Ding, Wenhao Hu, Tingyang Xiao 외 24명 (Horizon Robotics)\narXiv: https://arxiv.org/abs/2612.24933\n영상 출처: 프로젝트 페이지 https://horizonrobotics.github.io/HWM (실제 로봇 영상)\n\n#로봇 #로봇손 #파운데이션모델 #논문리뷰 #오늘의로봇",
+ "caption_threads": "두 팔 로봇이 셔츠에 옷걸이를 끼워 행거에 걸어요. 사람 영상이 대부분인 10만 시간 넘는 데이터로 배운 뒤, 작업별 시연 3~6시간을 더 배웠어요.\n\n결과: 실제 로봇에서 옷걸이 걸기는 20번 중 17번, 다림질하고 접기는 16번 성공했어요.\n\n한계: 전구 끼우기는 20번 중 6번에 그쳤고, 별도 시험에서 여러 단계를 잇는 작업은 30번 중 4번만 성공했어요.\n\n논문(Horizon Robotics): https://arxiv.org/abs/2612.24933",
+ "facts": [
+  {
+   "ko": "10만 시간",
+   "quote": "over 100,000 hours"
+  }
+ ]
+}

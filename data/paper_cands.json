@@ -1,39 +1,5 @@
 [
  {
-  "id": "2612.39819",
-  "title": "SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller",
-  "published": "Fri, 25 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://rcl-robotics.github.io/ssparc-project/"
-  ],
-  "videos": [
-   "https://rcl-robotics.github.io/ssparc-project/media/real_stage_demo.mp4",
-   "https://rcl-robotics.github.io/ssparc-project/media/sim_typed_commands.mp4",
-   "https://rcl-robotics.github.io/ssparc-project/media/real_streaming_commands.mp4",
-   "https://rcl-robotics.github.io/ssparc-project/media/real_getup_from_prone.mp4",
-   "https://rcl-robotics.github.io/ssparc-project/media/real_push_recovery.mp4"
-  ],
-  "authors": "Jinyi Sun, Zuxing Lu, Yangsong Zhang, Han Zhou, Kangjie Ye, Ivan Laptev, Xingxing Zuo",
-  "summary": "Natural language offers an intuitive interface for controlling humanoid robots, yet real-world interaction demands more than executing isolated prompts: a robot must incorporate newly arriving instructions on the fly while concurrently coordinating independent actions across body parts. However, existing generator-tracker approaches still face two key limitations: kinematic motion generators struggle to jointly support streaming and multi-track composition directly in robot space without retargeting artifacts, while whole-body controllers often degrade on unfamiliar generated compositions and lack autonomous recovery from falls. We present Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller (SSPARC), a unified framework that translates online multi-track language timelines directly into physically executable whole-body humanoid motion. Our generator operates natively in humanoid motion space via a part-aware causal autoencoder and an interval-aware rectified-flow denoiser, refined with root-smoothness fine-tuning to suppress token-boundary discontinuities. To close the distribution gap between generated references and physical control, we augment the controller's motion library with streams from the frozen generator and train a single unified whole-body policy through a differentiable world model, integrating hidden-reference fall recovery with a fall-state curriculum. On HumanML3D-G1, our generator approaches ground-truth text alignment (R@3 of 0.866 vs. 0.876) and reduces FID by over $40\\times$ relative to the strongest robot-native baseline (0.015 vs. 0.621). In physics simulation, SSPARC achieves 97.1% and 95.2% execution success on HumanML3D-G1 and BABEL-G1 with the lowest root-relative MPJPE (16.8 and 18.0 mm), and transfers zero-shot to a physical Unitree G1 for live streaming multi-track control, autonomous fall recovery, and motion resumption."
- },
- {
-  "id": "2612.40330",
-  "title": "STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model",
-  "published": "Fri, 25 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://stars-disassembly.github.io"
-  ],
-  "videos": [
-   "https://stars-disassembly.github.io/assets/video/fan.mp4",
-   "https://stars-disassembly.github.io/assets/video/ram.mp4",
-   "https://stars-disassembly.github.io/assets/video/connector.mp4",
-   "https://stars-disassembly.github.io/assets/video/gpu.mp4",
-   "https://stars-disassembly.github.io/assets/video/cpu.mp4"
-  ],
-  "authors": "Chang Liu, Sibo Tian, Jiuzhou Lei, Xiao Liang, Minghui Zheng",
-  "summary": "Robotic manipulation in industrial practice, such as disassembly of end-of-life (EoL) products, must handle product variation and perform precise, contact-rich operations. Vision-language-action (VLA) policies perform well in familiar scenes, but they generalize poorly to unseen products and configurations. While frontier models such as GPT-6.2 Astra can generalize and control robots directly, they are slow, costly, and inaccurate for high-precision tasks. Recent work uses frontier models to harness other post-trained policies or applies recursive self-improvement (RSI) to advance direct control, but mainly on daily-life tasks in simulation and with multimodal information, such as depth and force sensing. We introduce STARS*, a staged agentic system that brings this self-improvement directly to precise manipulation in an industrial task, motherboard disassembly on a real robot, without simulation. Practicing on one source board, STARS* uses GPT-6.2 Astra to progressively write and recursively revise a library of notes in words and routines in code. The library builds spatial understanding from only RGB views and the robot state, guided by measured pose errors, while the contact-rich code-based skill for each component kind is generated from one human demonstration. Claude Fable 5.2 audits the whole RSI process for information leakage before the library is frozen. A new Astra with the frozen library then brings the gripper to the start pose of the code-based skill within millimeter tolerances. STARS* reaches the start pose in 100% of approaches on the source board and in 64.6% on five unseen boards, while spending 50% fewer tokens per successful task than direct control by the same model."
- },
- {
   "id": "2612.40455",
   "title": "Duo-Branch Fuzzy System via DDPG with Shared Rewards for Batch and Neighbor Decisions in Motion Planning",
   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
@@ -60,71 +26,6 @@
   ],
   "authors": "Haocheng Wang, Sha Zhang, Youquan Liu, Ben Fei, Runnan Chen",
   "summary": "A laboratory robot can leave a tube in its rack because a screen agent missed a button or because the agent tried to grasp the tube too soon. A task score alone cannot distinguish these failures. We present SkydivetoLab, an open platform that links each screen action to the operation it triggered and the resulting motion or measurement. The main comparison covers 200 trials with ten screen agents on four robot tasks and four scientific software tasks in simulation. Nine agents reported both a button label and a click location. Across 18 paired trials, activating the named button instead of clicking the reported location increased successful tube transfers from 10 to 17. In cap removal, neither method succeeded when the agents received only the goal. With written steps, the agents removed 10 of 18 caps by click and 16 of 18 by label. In a separate test, the microscope software awarded full credit to all 16 scripted scans, although only four used the requested voltage. Tracing actions to their outcomes helps distinguish errors in pointing from errors in procedure and reveals measurement errors that a passing score can hide."
- },
- {
-  "id": "2612.40520",
-  "title": "Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions",
-  "published": "Fri, 25 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://semi-supervised-idm.github.io/"
-  ],
-  "videos": [
-   "https://semi-supervised-idm.github.io/assets/video/human_mosaic.mp4",
-   "https://semi-supervised-idm.github.io/assets/video/cup_replay.mp4",
-   "https://semi-supervised-idm.github.io/assets/video/cup_replay_tall.mp4",
-   "https://semi-supervised-idm.github.io/assets/video/pair_pick_place.mp4",
-   "https://semi-supervised-idm.github.io/assets/video/pair_towel.mp4",
-   "https://semi-supervised-idm.github.io/assets/video/pair_cap.mp4",
-   "https://semi-supervised-idm.github.io/assets/video/pair_cup.mp4",
-   "https://semi-supervised-idm.github.io/assets/video/front-few.mp4"
-  ],
-  "authors": "Junsung Park, Jaehwi Song, Byeongguk Jeon, Suchae Jeong, Sungdong Kim, Minjoon Seo, Hyungmok Son, Kimin Lee",
-  "summary": "Human videos are a promising source of diverse and scalable data for vision-based robot learning, but they lack the action labels required to train robot policies. An inverse dynamics model (IDM), which infers the action between consecutive observations, can recover these labels. However, IDMs are typically trained on limited robot datasets, and the embodiment gap between humans and robots limits their accuracy on human videos. In this work, we present Semi-Supervised IDM, which leverages unlabeled human videos during IDM training. We first train a teacher IDM only on robot data to generate pseudo-actions for human videos, and then co-train a student IDM on robot actions and these human pseudo-actions. Across human videos from diverse tasks, the resulting IDM predicts actions closer to tracker-measured ground truth than an IDM trained only on robot data, and it also outperforms latent-action and visual SLAM baselines. This improved accuracy translates directly to real-world execution: replaying the predicted actions on a real robot reproduces the demonstrated tasks. Finally, we demonstrate that a flow-based policy trained only on IDM-labeled human videos achieves real-world bimanual manipulation performance approaching that of a policy fine-tuned on robot demonstrations. By recovering metric actions from unlabeled human videos, our method makes human video a more practical, scalable data source for robot learning. We also release 10,000 hours of human demonstrations with action labels generated by our IDM. Videos, code, and the dataset are available on our project page: https://semi-supervised-idm.github.io/"
- },
- {
-  "id": "2612.40558",
-  "title": "SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models",
-  "published": "Fri, 25 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://fccyin.github.io/sutar-project/"
-  ],
-  "videos": [
-   "https://fccyin.github.io/sutar-project/assets/real_robot/01_bottle_uprighting.mp4",
-   "https://fccyin.github.io/sutar-project/assets/real_robot/02_peg_insertion.mp4",
-   "https://fccyin.github.io/sutar-project/assets/real_robot/03_cable_connection.mp4",
-   "https://fccyin.github.io/sutar-project/assets/simulation/01_lift_bottle.mp4",
-   "https://fccyin.github.io/sutar-project/assets/simulation/02_pull_out_key.mp4",
-   "https://fccyin.github.io/sutar-project/assets/simulation/03_lift_can.mp4",
-   "https://fccyin.github.io/sutar-project/assets/simulation/04_put_bottle_in_shelf.mp4",
-   "https://fccyin.github.io/sutar-project/assets/simulation/05_insert_hole.mp4",
-   "https://fccyin.github.io/sutar-project/assets/simulation/06_insert_tube.mp4"
-  ],
-  "authors": "Bo Yin, Jingyun Chang, Yifan Chen, Kaiyou Song",
-  "summary": "Adapting pretrained vision-language-action (VLA) models to contact-rich manipulation with limited tactile demonstrations remains challenging. Action-level supervision provides only indirect guidance on how tactile features should modify the policy's predictions. We introduce Surrogate-Guided Tactile Residual Learning (SuTaR), a post-training method that constructs explicit supervision for tactile residuals. SuTaR reuses a frozen pretrained tactile encoder and integrates its features through lightweight adapters that add contact-conditioned residuals to intermediate action-expert features. During training, a response surrogate predicts how candidate residual modifications change the policy's flow-velocity prediction and guides a search for modifications that reduce prediction error. The current policy verifies the selected candidates, and only residuals from candidates that reduce the error become supervision targets for the adapters. The surrogate is used only during training; deployment runs the adapted policy directly. Across six UniVTAC simulation tasks, SuTaR achieves mean success rates of 72.0% with GR00T and 69.0% with SmolVLA, improving over the corresponding baselines by 24.7 and 41.8 percentage points, respectively. Across three real-robot tasks, SuTaR achieves 62.7% mean success, compared with 49.3% for tactile residual adaptation trained without surrogate guidance and 26.7% for GR00T."
- },
- {
-  "id": "2612.40603",
-  "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
-  "published": "Fri, 25 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://xpeng-robotics.github.io/gram/"
-  ],
-  "videos": [
-   "https://xpeng-robotics.github.io/gram/assets/videos/88cm.mp4",
-   "https://xpeng-robotics.github.io/gram/assets/videos/90cm.mp4",
-   "https://xpeng-robotics.github.io/gram/assets/videos/92cm.mp4",
-   "https://xpeng-robotics.github.io/gram/assets/videos/94cm.mp4",
-   "https://xpeng-robotics.github.io/gram/assets/videos/96cm.mp4",
-   "https://xpeng-robotics.github.io/gram/assets/videos/one_book_under_banana.mp4",
-   "https://xpeng-robotics.github.io/gram/assets/videos/two_book_under_banana.mp4",
-   "https://xpeng-robotics.github.io/gram/assets/videos/one_book_under_basket.mp4",
-   "https://xpeng-robotics.github.io/gram/assets/videos/two_book_under_basket.mp4",
-   "https://xpeng-robotics.github.io/gram/assets/videos/three_book_under_basket.mp4",
-   "https://xpeng-robotics.github.io/gram/assets/videos/bread_top.mp4",
-   "https://xpeng-robotics.github.io/gram/assets/videos/bread_bottom.mp4"
-  ],
-  "authors": "Yingji Zhong, Xiaoji Zheng, Xiaoyang Guo, Xiaoyu Yue, Jiawang Bai, Jiacheng Wei, Yixiao Ge, Dan Xu",
-  "summary": "Recent Vision-Language-Action models have achieved strong robotic manipulation performance by predicting future visual goals to guide action generation through inverse dynamics. However, we find that policies learn shortcuts from visual-goal conditioning that limit spatial generalization, and these shortcuts continue to dominate even when additional geometric information is provided. To address this limitation, we propose a Geometric Relational Action Model (GRAM), a unified model that integrates geometric perception, relational modeling, and action proposal generation. Building on geometric features, GRAM explicitly decouples the modeling of task-relevant geometry for interacting entities and constructs relations between them. These relational representations are then decoded into action proposals to guide action generation. This design effectively mitigates shortcut learning, enabling the policy to adaptively exploit both visual world modeling and geometric reasoning. We further introduce RoboCasa-Geom to systematically evaluate spatial generalization, including interpolation and extrapolation as well as combinatorial and relational generalization, with controlled variations in lateral position, depth, and height. GRAM achieves leading performance on the RoboCasa GR1 Tabletop benchmark, its out-of-distribution variants, and RoboCasa-Geom. Experiments on a real-world IRON humanoid robot further demonstrate its effectiveness in spatial reasoning."
  },
  {
   "id": "2612.40608",
@@ -155,54 +56,6 @@
   "summary": "Autonomous exploration requires a robot to decide where to move next based on what it has observed so far. Classical frontier methods only use the geometry of the occupancy grid and commit to targets that yield little new coverage at the cost of longer traversal. Recent learned methods instead complete the unseen map with a generative model, which synthesizes geometry the planner never consumes and risks hallucinating structure. In this paper, we show that exploration needs only an estimate of how much new area a candidate goal would reveal. We propose IntelX, a framework that learns this estimate with a single lightweight U-Net, regressing coverage gain densely over a robot-frame occupancy image under supervision from a simulation oracle that measures the coverage actually obtained from every reachable nearby goal. The network returns the field over a 20 m window in 8.1 ms, and because its input is an occupancy image it can potentially adapt to other sensor configurations. We show that the same field also exposes topological structure, with junctions appearing as multi-peaked angular mass. The IntelX planner commits to their branches weakest-first, clearing terminating branches before corridors that stay reachable later. Our experiments on three held-out floor-plans and three out-of-distribution corpora show that IntelX reaches the 99% coverage target over paths up to 20% shorter than the closest baselines on the held-out and out-of-distribution maps, achieving the highest area covered per meter and per second on the two larger floor-plans and all three corpora. The code, video and live demo are available at https://irvlutd.github.io/IntelX/."
  },
  {
-  "id": "2612.40660",
-  "title": "SteerWBC: Precise and Steerable Whole-Body Control for Humanoids",
-  "published": "Fri, 25 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://steerwbc.github.io/"
-  ],
-  "videos": [
-   "https://steerwbc.github.io/media/videos/demo-full.mp4",
-   "https://steerwbc.github.io/media/videos/control-sash.mp4?v=a149bdcc9f",
-   "https://steerwbc.github.io/media/videos/control-axes.mp4?v=d3edf3ed21",
-   "https://steerwbc.github.io/media/videos/control-slalom.mp4?v=165a8ecd0e",
-   "https://steerwbc.github.io/media/videos/control-pivot.mp4?v=462b5c1681",
-   "https://steerwbc.github.io/media/videos/control-lift-turn.mp4?v=fc443b9c0a",
-   "https://steerwbc.github.io/media/videos/control-approach.mp4?v=bd1c38bf79",
-   "https://steerwbc.github.io/media/videos/control-cascade.mp4?v=a42f3a4145",
-   "https://steerwbc.github.io/media/videos/control-swap-arcs.mp4?v=81572b08dd",
-   "https://steerwbc.github.io/media/videos/control-step-up.mp4?v=6f63cffd53",
-   "https://steerwbc.github.io/media/videos/control-wave.mp4?v=f42a96c06e",
-   "https://steerwbc.github.io/media/videos/root-track-loop.mp4?v=00d89e1d3e"
-  ],
-  "authors": "Jingze Zhang, Ziyu Meng, Dianyi Yang, Min Yang, Haoyu Shao, Xianhao Wang, Zimeng Yuan, Song-Chun Zhu, Baoxiong Jia, Siyuan Huang",
-  "summary": "Humanoid manipulation data remains scarce, while demonstrations from human hands, hand-held grippers, and other robots are far more abundant. Reusing these sources for humanoids requires a whole-body controller that executes sparse 6D keypoint trajectories with millimeter-level precision and coordinated body support. Existing imitation-based whole-body trackers, often lacking global position feedback, drift by several centimeters, whereas decoupled controllers recover end-effector precision at the cost of whole-body coordination. We present SteerWBC, a whole-body controller built to execute sparse keypoint trajectories steerably and precisely. We train a single masked Transformer directly with RL on a curated, physics-verified loco-manipulation corpus to track any of eight subsets of six keypoints spanning the pelvis, head, wrists, and ankles. Rather than imitating full-body reference motions, SteerWBC uses command-dependent supervision to focus precision on commanded keypoints while letting the supporting body coordinate and uncommanded arms balance, and feeds explicit heading-frame pose errors to suppress global drift. Across 1,383 unseen loco-manipulation test motions (9.8 h), SteerWBC achieves 7.0-7.2 mm wrist error (nearly $3\\times$ lower than Anchor 1 and $7\\times$ lower than ScaleBFM) and holds millimeter-level error on gripper and humanoid trajectories. Experiments in simulation and on a real Unitree G1 show that SteerWBC can directly replay demonstrations from other embodiments and serve as the execution layer for closed-loop visuomotor policies."
- },
- {
-  "id": "2612.40788",
-  "title": "DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos",
-  "published": "Fri, 25 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://haoxuanxu1024.github.io/DexTrust/"
-  ],
-  "videos": [
-   "https://haoxuanxu1024.github.io/DexTrust/static/videos/promo.mp4",
-   "https://haoxuanxu1024.github.io/DexTrust/static/videos/r3_pitcher.mp4",
-   "https://haoxuanxu1024.github.io/DexTrust/static/videos/r3_drill.mp4",
-   "https://haoxuanxu1024.github.io/DexTrust/static/videos/r3_mustard.mp4",
-   "https://haoxuanxu1024.github.io/DexTrust/static/videos/r3_cracker.mp4",
-   "https://haoxuanxu1024.github.io/DexTrust/static/videos/g3_0.mp4",
-   "https://haoxuanxu1024.github.io/DexTrust/static/videos/g3_1.mp4",
-   "https://haoxuanxu1024.github.io/DexTrust/static/videos/g3_2.mp4",
-   "https://haoxuanxu1024.github.io/DexTrust/static/videos/g3_3.mp4",
-   "https://haoxuanxu1024.github.io/DexTrust/static/videos/g3_4.mp4",
-   "https://haoxuanxu1024.github.io/DexTrust/static/videos/g3_5.mp4",
-   "https://haoxuanxu1024.github.io/DexTrust/static/videos/g3_6.mp4"
-  ],
-  "authors": "Haoxuan Xu, Yinghao Liu, Chengfeng Zhao, Haoran Xu, Yao Sun, Liang Pan, Yuan Liu",
-  "summary": "Learning dexterous manipulation from human videos is important for scaling robot skills. A common approach estimates the hand and object poses from a monocular video and learns the task with reinforcement learning (RL) in simulation. However, the estimated poses are inevitably noisy, and residual errors can remain even after reference refinement. We observe that the reference errors that affect task success change at contact: an error of the whole hand slows down learning before contact, and an error of the fingers can break the grasp after contact. Based on this observation, we present DexTrust, a residual RL framework that decides which part of the reference to trust, and when. A tactile contact gate detects contact from fingertip forces. Before contact, the reward follows the hand-object distance in simulation, and after contact, it follows the motion of the reference object. DexTrust further corrects the bias of the reference online and restarts episodes from pre-contact states that the policy has reached. On DexYCB and TACO, DexTrust outperforms existing methods on three dexterous hands, and on ACE-Data-0 it remains robust as the reference quality decreases. It trains each policy in about half an hour on a single GPU. Project page: https://haoxuanxu1024.github.io/DexTrust/"
- },
- {
   "id": "2612.40954",
   "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
@@ -228,71 +81,6 @@
   ],
   "authors": "Junxiang Pang, Lipu Zhou",
   "summary": "Gaussian Splatting (GS) enables SLAM systems to construct dense maps with high-quality rendering, but balancing localization accuracy, rendering quality, and computational efficiency remains challenging. Classical sparse SLAM provides efficient localization but limited geometric priors for Gaussian mapping, while learning-based dense visual estimation introduces substantial computational costs. Geometric foundation models (GFMs) offer an alternative by providing dense geometric priors through feed-forward inference. Therefore, we propose HyViGS-SLAM, an efficient hybrid GS-SLAM system that combines classical visual-inertial estimation with GFM in an asynchronous architecture. A classical visual-inertial estimator provides real-time pose estimates, while a GFM predicts dense geometric priors. The Gaussian mapper incrementally constructs and optimizes the map using these geometric priors. To further improve mapping efficiency, we organize Gaussian map expansion and optimization at the batch level and decouple density control from the number of optimization iterations. Experiments on multiple real-world datasets demonstrate that HyViGS-SLAM achieves competitive localization accuracy and high-quality rendering while reducing computational and memory requirements. Across ORI sequences R03-R05, HyViGS-SLAM achieves 2.36 to 3.02 times the reported frame rates of VINGS-Mono and VIGS-SLAM, with 57.9% to 71.8% lower reported peak GPU memory usage. We will release our source code at https://geneta2580.github.io/HyViGS-SLAM.io/."
- },
- {
-  "id": "2612.41132",
-  "title": "COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback",
-  "published": "Fri, 25 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://prevalenter.github.io/COLD/"
-  ],
-  "videos": [
-   "https://prevalenter.github.io/COLD/media/teaser.mp4",
-   "https://prevalenter.github.io/COLD/media/process.mp4",
-   "https://prevalenter.github.io/COLD/media/sim_1.mp4",
-   "https://prevalenter.github.io/COLD/media/sim_2.mp4",
-   "https://prevalenter.github.io/COLD/media/sim_3.mp4",
-   "https://prevalenter.github.io/COLD/media/v0.mp4",
-   "https://prevalenter.github.io/COLD/media/v2.mp4",
-   "https://prevalenter.github.io/COLD/media/v3.mp4",
-   "https://prevalenter.github.io/COLD/media/v4.mp4",
-   "https://prevalenter.github.io/COLD/media/v5.mp4",
-   "https://prevalenter.github.io/COLD/media/v6.mp4",
-   "https://prevalenter.github.io/COLD/media/v7.mp4"
-  ],
-  "authors": "Xing Liu, Jun Wan, Haochen Liu, Zhenyu Zou, Yunlong Dong",
-  "summary": "Dexterous trajectories learned by reinforcement learning in simulation often fail on the real robot because of small contact and alignment errors. They are easy to see but hard to turn into corrections of a high-dimensional joint trajectory. We present COLD, which corrects such trajectories with a large language model and human feedback, without retraining the policy. In each iteration, the robot replays the current trajectory open loop, and the operator says in one or two sentences what went wrong. The model analyzes the recorded video, point clouds, and joint data, finds the cause, and outputs a checked change of the trajectory. We demonstrate COLD on a long-horizon, contact-rich assembly task with a 7-DoF arm and a 16-DoF hand: the robot grasps a table leg, aligns and inserts it, releases and repositions the hand, and screws the leg in. Success is difficult because a small error in one stage can make all later stages fail. Seven edits, with a total of 40 real runs, extended the trajectory from grasping and carrying to the full 52 s task. Within two of these edits, insertion improved from 0/5 to 3/3 runs. The robot first completed the whole task 2 h 24 min after the first trial, turning the leg by about 460 degrees and leaving it 3.6 degrees from vertical. These results demonstrate the broad potential of large language models for solving the sim-to-real problem of reinforcement learning in long-horizon dexterous manipulation."
- },
- {
-  "id": "2612.41243",
-  "title": "YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations",
-  "published": "Fri, 25 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://forgeai-robotics.github.io/YanLing/"
-  ],
-  "videos": [
-   "https://forgeai-robotics.github.io/YanLing/media/hero.mp4?v=1575bbb39634",
-   "https://forgeai-robotics.github.io/YanLing/media/yanling.mp4",
-   "https://forgeai-robotics.github.io/YanLing/media/pedal-real-third-person.mp4",
-   "https://forgeai-robotics.github.io/YanLing/media/open-bridge.mp4",
-   "https://forgeai-robotics.github.io/YanLing/media/fridgeReal.mp4",
-   "https://forgeai-robotics.github.io/YanLing/media/human.mp4",
-   "https://forgeai-robotics.github.io/YanLing/media/demo-mini.mp4",
-   "https://forgeai-robotics.github.io/YanLing/media/small-handle.mp4",
-   "https://forgeai-robotics.github.io/YanLing/media/panel.mp4",
-   "https://forgeai-robotics.github.io/YanLing/media/sizes.mp4",
-   "https://forgeai-robotics.github.io/YanLing/media/floor_B1.mp4",
-   "https://forgeai-robotics.github.io/YanLing/media/pedal-real-state-pair.mp4"
-  ],
-  "authors": "Minghua Liu, Bingqing Zhao, Han Yu, Yuchen Huang, Yifan Wang, LingTak Chung, Jintao Xu, Xinzhou Wang",
-  "summary": "YanLing turns language requests and human demonstrations into whole-body humanoid skills. It represents each interaction through contacts between the robot and moving surfaces. These contacts guide dexterous retargeting, let a single demonstration support multiple approaches and layouts, and provide targets for object-conditioned control. Across 47 object types in GRAB, YanLing completes 84.5% of guided tabletop replays (153 of 181). On 400 layout requests, contact-aware search and trajectory refinement produce 325 motor demonstrations that pass independent free-base replay, 6.5 times the yield of direct command transfer. In 204 paired trials with a pedal bin displaced by 4 cm, the controller opens the lid beyond one radian in 98.0% of trials with object feedback and 21.6% without it. On a physical Unitree G1, we demonstrate coordinated reaching, grasping and stepping in refrigerator opening, can retrieval and paper disposal."
- },
- {
-  "id": "2612.41437",
-  "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-  "published": "Fri, 25 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://rua-r1.github.io"
-  ],
-  "videos": [
-   "https://rua-r1.github.io/media/project.mp4",
-   "https://rua-r1.github.io/media/hardware/clips/tic-tac-toe.mp4",
-   "https://rua-r1.github.io/media/hardware/clips/tower.mp4",
-   "https://rua-r1.github.io/media/hardware/clips/rubiks-cube.mp4",
-   "https://rua-r1.github.io/media/hardware/clips/uncap-pen.mp4"
-  ],
-  "authors": "Zhexuan Xu, Yuchen Yan, Zuojun Li, Ke Cheng, Changwei Peng, Hao Lin, Chunyang Zhu, Zhen Guo, Zhanpeng Huang, Ranwen Jia, Caizimu Shen, Jialin Zhang, Xu Fu, Lei Ke, Zhijun Chen, Yanghao Li, Wenhao Tang, Wenbo Li, Yinuo Chen, Qi Yao, Ke Yang, Weiyang Wang, Shengbang Liu, Yufan Chen, Haoyang Yu, Tianlin Li, Quanlu Zhang, Boxun Li, Feng Gao, Chao Yu, Yu Wang",
-  "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. To support learning at this scale, RUA-Harness enables cross-embodiment exploration through 3D geometric perception, action chunking, and a shared coordinate frame; RUA-Infra balances asynchronous rollouts despite a 20x episode-duration skew; and DAGPO (Decoupled Asynchronous Group Policy Optimization) pairs asynchronous optimization with a progressive frontier curriculum. Our central finding is that simulator diversity changes how physical generalization scales with experience. At a fixed update budget, training on more simulators improves sample efficiency and transfer. As interaction scales, uniform training in fixed domains plateaus, whereas pairing broader simulator and task coverage with frontier sampling sustains gains across unseen perturbations, simulators, and embodiments. Across LIBERO, LIBERO-PRO, RoboLab-120, and RoboTwin 2.0, RUA-R1 reaches 80.0% average success (+60.1 percentage points over Qwen3.8-27B), achieving 89.0% on LIBERO and 88.3% on zero-shot LIBERO-PRO while preserving general multimodal, math, and coding capabilities. RUA-R1 transfers zero-shot to four single- and dual-arm physical robot platforms, matching GPT-6 Astra in paired trials with up to a 3.1x end-to-end speedup."
  },
  {
   "id": "2612.41448",
@@ -406,9 +194,9 @@
    "https://aigeeksgroup.github.io/SurgKit"
   ],
   "videos": [
-   "https://aigeeksgroup.github.io/assets/hero.mp4",
-   "https://aigeeksgroup.github.io/assets/toolkit.mp4",
-   "https://aigeeksgroup.github.io/SCOUT/assets/film.mp4"
+   "https://aigeeksgroup.github.io/SurgKit/assets/hero.mp4",
+   "https://aigeeksgroup.github.io/SurgKit/assets/toolkit.mp4",
+   "https://aigeeksgroup.github.io/SurgKit/SCOUT/assets/film.mp4"
   ],
   "authors": "Guohao Huo, Zeyu Zhang, Jia Li, Hao Tang",
   "summary": "A robot localizing a lumbar vertebra under a limited acquisition budget must choose each probe motion before it can see the candidate images. A clear view may repeat a boundary already observed and do little to reduce localization error. We introduce Sequential Cross-modal Observation for Ultrasound Targeting (SCOUT), which uses a fixed localizer to estimate an L4 reference point from tracked ultrasound images. Offline, we replay alternative next views from dense scans and label each by the signed reduction in error from the same starting estimate. A geometric scorer learns to rank motions before acquisition from pose history, candidate pose and slice overlap. In internal cross-fitting over 12 simulated lumbar anatomies, replacing contrast supervision with gain supervision reduced mean error at a six-observation budget from 43.39 to 40.20 mm, while atlas guidance achieved 37.38 mm. In online simulation at 12 shared starting poses across three of these anatomies, mean errors were 37.07 mm for SCOUT, 46.30 mm for random scanning and 41.77 mm for atlas guidance. These results support gain supervision for coarse localization and show that its advantage over a spatial prior depends on the evaluation protocol."
@@ -435,10 +223,10 @@
    "https://bear-ty.github.io/MooM_web"
   ],
   "videos": [
-   "https://bear-ty.github.io/video/ribbon-clean.mp4",
-   "https://bear-ty.github.io/video/seven.mp4",
-   "https://bear-ty.github.io/video/g1-tracking.mp4",
-   "https://bear-ty.github.io/video/input.mp4"
+   "https://bear-ty.github.io/MooM_web/video/ribbon-clean.mp4",
+   "https://bear-ty.github.io/MooM_web/video/seven.mp4",
+   "https://bear-ty.github.io/MooM_web/video/g1-tracking.mp4",
+   "https://bear-ty.github.io/MooM_web/video/input.mp4"
   ],
   "authors": "Tianyu Xiong, Yi Lu, Qiu Shen, Xun Cao",
   "summary": "Scaling humanoid control requires executable motion across diverse inputs and robot morphologies. Yet conventional pipelines first reconstruct or generate human motion and then retarget it to each robot, creating an information bottleneck that can compound errors across two inference stages. We present MooM, a unified motion engine whose Many-to-one, one-to-Many architecture maps monocular video, SMPL motion capture, text, and sparse keyframes into a shared space from which lightweight decoders directly predict robot joint trajectories. We jointly train observation encoders and robot decoders under cross-embodiment kinematic supervision, using one-way stop-gradient alignment to anchor visual features to motion capture. With this interface frozen, a heading-local diffusion prior with grouped channel masks unifies text-driven synthesis, keyframe control, and cross-modal continuation without generating intermediate SMPL sequences. Across four benchmarks, MooM improves pose accuracy, kinetic fidelity, and keyframe adherence over retargeting pipelines, with pose gains persisting in closed-loop G1 tracking in MuJoCo. Training just one decoder on motion capture extends all four modalities to a new humanoid. Project page: MooM."
@@ -578,15 +366,16 @@
    "https://pairlab.github.io/know-where-to-go"
   ],
   "videos": [
-   "https://pairlab.github.io/assets/videos/probe-seen-overhead-4x-outcome.mp4",
-   "https://pairlab.github.io/assets/videos/probe-xr1-overhead-4x-outcome.mp4",
-   "https://pairlab.github.io/assets/videos/probe-oracle-overhead-4x-outcome.mp4",
-   "https://pairlab.github.io/assets/videos/architecture-tour.mp4",
-   "https://pairlab.github.io/assets/videos/polar-tour.mp4",
-   "https://pairlab.github.io/assets/videos/spatial-molmo-tour.mp4",
-   "https://pairlab.github.io/assets/videos/spatial-robo-l90-t29-tour.mp4",
-   "https://pairlab.github.io/assets/videos/navhint-astra-4x.mp4",
-   "https://pairlab.github.io/assets/videos/navhint-qwen3d-4x.mp4"
+   "https://www.youtube.com/watch?v=BFUM-7FB62Q",
+   "https://www.pair.toronto.edu/know-where-to-go/assets/videos/probe-seen-overhead-4x-outcome.mp4",
+   "https://www.pair.toronto.edu/know-where-to-go/assets/videos/probe-xr1-overhead-4x-outcome.mp4",
+   "https://www.pair.toronto.edu/know-where-to-go/assets/videos/probe-oracle-overhead-4x-outcome.mp4",
+   "https://www.pair.toronto.edu/know-where-to-go/assets/videos/architecture-tour.mp4",
+   "https://www.pair.toronto.edu/know-where-to-go/assets/videos/polar-tour.mp4",
+   "https://www.pair.toronto.edu/know-where-to-go/assets/videos/spatial-molmo-tour.mp4",
+   "https://www.pair.toronto.edu/know-where-to-go/assets/videos/spatial-robo-l90-t29-tour.mp4",
+   "https://www.pair.toronto.edu/know-where-to-go/assets/videos/navhint-astra-4x.mp4",
+   "https://www.pair.toronto.edu/know-where-to-go/assets/videos/navhint-qwen3d-4x.mp4"
   ],
   "authors": "Albert Wilcox, Carl Brander, Isar Meijer, Animesh Garg, Marc Pollefeys, Oier Mees",
   "summary": "A key limitation of current vision-language-action models (VLAs) for mobile manipulation is that even policies that reliably perform a task in familiar environments often fail to generalize to unseen multi-room layouts. We find that providing these policies with oracle spatial guidance largely prevents this degradation. Motivated by this observation, we propose a hierarchical approach in which a high-level policy infers spatial guidance from a single video tour of an unfamiliar environment, enabling a frozen VLA to reuse its navigation and manipulation skills in new layouts. Specifically, we systematically study how to represent the video tour to enable a vision-language model to predict subtasks and the relative locations of navigation targets. We find that the spatial representations that yield the most accurate in-distribution predictions transfer poorly to new environments, whereas explicitly predicting the 3D structure of the environment yields the strongest generalization. Across ten simulated mobile manipulation tasks, our approach more than doubles the performance of two state-of-the-art VLAs, $\\pi_{0.5}$ and XR-1, in our most challenging unseen layouts. With XR-1 as the low-level policy, our approach increases the task success rate from 4.0% to 18.5% and the fraction of completed object placements from 19.5% to 49.6%, matching oracle spatial guidance and more than doubling that of a zero-shot GPT-6 Astra planner. Videos are available at https://pairlab.github.io/know-where-to-go."
@@ -651,7 +440,7 @@
    "https://horizonrobotics.github.io/HWM"
   ],
   "videos": [
-   "https://horizonrobotics.github.io/assets/media/release/hwm0-overview-bgm-720p.mp4?v=3d58024a2b"
+   "https://horizonrobotics.github.io/HWM/assets/media/release/hwm0-overview-bgm-720p.mp4?v=3d58024a2b"
   ],
   "authors": "Xinjiang Wang, Xia Chen, Zhihao Sun, Taojun Ding, Wenhao Hu, Tingyang Xiao, Wei Feng, Yuhan Guo, Haoyi Jiang, Yu Zhong, Wenkang Hu, Jiawei Li, Yiwei Jin, Sicheng Yu, Mengao Zhao, Ziang Li, Chaodong Huang, Hongyu Xie, Xinjie Wang, Sen Wang, Mengchen Ma, Zihao Chen, Zhengmao Sun, Kun Wu, Haoran Wang, Jinchuan Zhang, Wei Xu, Ruigang Yang, Liu Liu, Zhizhong Su",
   "summary": "Building generalist robots requires learning from diverse world experience beyond robot demonstrations. We introduce HWM-0 (Horizon World Model), a unified world model that integrates embodied understanding, world prediction, and action prediction. By jointly modeling task semantics, visual dynamics, and shared task-space actions, HWM-0 learns from over 100,000 hours of human, robot, and simulated experience. A single checkpoint achieves competitive performance across five robot benchmarks without benchmark-specific post-training. Scaling egocentric experience improves action prediction and closed-loop robot execution. HWM-0 achieves leading performance across multiple robot benchmarks and demonstrates strong instruction following in understanding, prediction, and execution. Real-world experiments further demonstrate generalist manipulation, dexterous adaptation, and agent-guided execution. These results support unified world modeling as a scalable foundation for robot learning."
@@ -731,7 +520,7 @@
    "https://happyeureka.github.io/shape"
   ],
   "videos": [
-   "https://happyeureka.github.io/SHAPE.mp4"
+   "https://happyeureka.github.io/shape/SHAPE.mp4"
   ],
   "authors": "Hanqing Yang, Zixuan Weng, Junjia Guo, Jingdi Chen, Carlee Joe-Wong",
   "summary": "Planning in heterogeneous robot teams requires agents to coordinate work allocation based on task requirements and their capability compositions. Adding robots to heterogeneous teams can enable concurrent work and combine complementary capabilities, but coordination overhead may limit performance gains. Understanding this trade-off requires distinguishing opportunities within a task from how effectively a planning method uses them. We systematically study how collaboration scales across task configurations, collaboration patterns, and team compositions. We characterize tasks with two measures: parallel participation, which captures opportunities for additional robots to work concurrently; and heterogeneous participation, which captures the need for contributions from different robot types. These measures guide the construction of eight embodied tasks across four configurations and two scenarios. We propose SHAPE (SHared Asynchronous Planning with Evolving tasks), which supports adaptive, asynchronous multi-robot planning through a shared, evolving, agent-built task graph and selective notifications. The graph provides a shared task-level representation that agents update as they plan and execute. We evaluate teams of 3, 9, and 15 robots, comparing SHAPE with Individual, Centralized, and Chain in task performance and coordination overhead. Results highlight a trade-off: shared task understanding and timely agreement support effective collaboration, but synchronization costs can limit scaling. SHAPE achieves higher average completion with lower overhead across scales. A shared-channel ablation examines the role of structured task state, and a case study assesses the effect of grouping robots by type. The project web page is available at: https://happyeureka.github.io/shape."

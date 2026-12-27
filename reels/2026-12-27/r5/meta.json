@@ -1,0 +1,13 @@
+{
+ "id": "2612.23210",
+ "title": "RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation",
+ "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://cnlintum.github.io/RoboWorld4D/"
+ ],
+ "videos": [
+  "https://cnlintum.github.io/RoboWorld4D/assets/video/roboworld4d.mp4?v=26"
+ ],
+ "authors": "Penglin Li, Weihang Li, Wanli Ma, Qizhen Ying, Yuan Feng, Brian Sheil, Guangming Wang, Benjamin Busam",
+ "summary": "Predictive world models for robotic manipulation face a trade-off between computational cost and physical fidelity. While generative video and latent models require heavy computation and lack metric 3D precision, point-based approaches either compute dense flow across static backgrounds or track isolated query points without capturing the coherent motion of interacting scenes. We introduce RoboWorld4D, a 4D world model that predicts metric 3D scene motion at arbitrary query locations in a single feed-forward pass. By separating scene encoding from trajectory decoding, RoboWorld4D focuses computation selectively on interacting bodies. To capture the intrinsic co-motion of the physical world without object masks, we introduce Rigid Motion Coupling (RMC), which estimates pairwise motion affinities and pulls point predictions towards shared rigid motions via differentiable registration. RoboWorld4D integrates physically coherent trajectories as an explicit 3D goal flow to guide a closed-loop action policy. Across simulation benchmarks, RoboWorld4D achieves success rates of 96.1% on LIBERO and 87.2% on ManiSkill3 while running nearly 20$\\times$ faster than Diffusion Transformer-based baselines. On a Franka arm, RoboWorld4D turns coherent 3D scene forecasts into real-time guidance at 10 Hz, outperforming the evaluated real-world baselines in success rate and efficiency, with a success rate exceeding that of the Diffusion-Transformer baseline by over 2$\\times$. Project page: https://cnlintum.github.io/RoboWorld4D/"
+}

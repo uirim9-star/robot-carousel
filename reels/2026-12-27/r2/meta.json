@@ -1,0 +1,13 @@
+{
+ "id": "2612.40455",
+ "title": "Duo-Branch Fuzzy System via DDPG with Shared Rewards for Batch and Neighbor Decisions in Motion Planning",
+ "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://robotzld-lab.github.io/FLIT-DuoFuzzy/"
+ ],
+ "videos": [
+  "https://robotzld-lab.github.io/FLIT-DuoFuzzy/assets/flit-motion-planning.mp4?v=final1"
+ ],
+ "authors": "Liding Zhang, Jiawen Hu, Teng Sun, Fan Wu, Zhenshan Bing, Jian Huang, Zhonghua Miao, Alois Knoll",
+ "summary": "Robot motion planning often involves searching high-dimensional, continuous configuration spaces. Popular informed planners such as Batch Informed Trees (BIT*) build graphs from batches of sampled states to prioritize candidate connections. However, valid states are hard to sample in narrow passages, and standard rules for batch size and neighbor count ignore where samples lie in obstacles, even though those samples provide problem-specific information about obstacles. This article introduces Fuzzy Learning Informed Trees (FLIT*), which uses a duo-branch Takagi--Sugeno--Kang fuzzy system to adapt the batch size and neighbor count from global and local invalid-sample ratios and a clipped proxy for the informed set's Lebesgue measure. Moreover, FLIT* trains both actors with deep deterministic policy gradient (DDPG), using separate critics and shared path-cost rewards discounted from each actor's decision time. This design helps the search find feasible paths sooner and refine them within the planning budget while maintaining high success rates in confined environments. Through simulations and real-world experiments, we show that FLIT* achieves the lowest median time to the initial path and the lowest median final path cost among the tested planners on 12 tasks in dimensions ranging from $\\mathbb{R}^4$ to $\\mathbb{R}^{16}$. We also validate FLIT* on two real-world robot manipulation tasks. A website showcasing our method and experimental results is available at: https://robotzld-lab.github.io/FLIT-DuoFuzzy/"
+}

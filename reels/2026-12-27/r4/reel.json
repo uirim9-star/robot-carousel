@@ -1,0 +1,39 @@
+{
+ "id": "2612.19197",
+ "title": "Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models",
+ "page": "https://therarelab.com/",
+ "meta": {
+  "topic": "사람과 로봇 협업",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "사람과 약을 챙기는 로봇 팔",
+  "사람끼리 99%, 로봇 81%"
+ ],
+ "clips": [
+  {
+   "video": "v0.mp4",
+   "start": 232.8,
+   "end": 236.2,
+   "speed": 1,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 176,
+   "end": 187.2,
+   "speed": 1,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 188.3,
+   "end": 197.2,
+   "speed": 1,
+   "label": "실제 로봇"
+  }
+ ],
+ "caption_ig": "로봇 팔과 사람이 한 상자에 약병을 같이 담다가 손이 부딪혀요. 사람끼리 하면 99% 성공하던 일이 스스로 움직이는 로봇과 하면 81%로 떨어졌어요.\n\n두 번째 장면에서는 사람이 로봇을 기다리느라 손을 놓고 있어요. 세 번째 장면에서는 빨간 병이 하나만 필요한데 둘이 하나씩 담아서 두 개가 돼요.\n\n방법: 참가자 32명이 세 가지 짝과 처방대로 약병을 담았어요. 짝은 다른 사람이 원격 조종하는 로봇 팔, ACT로 움직이는 로봇 팔, Diffusion Policy로 움직이는 로봇 팔이에요. ACT와 Diffusion Policy는 사람의 시연을 보고 동작을 배우는 대표적인 로봇 학습 방법이에요. 연구진은 영상을 한 프레임씩 보면서 실패를 분류했어요.\n\n결과(실제 로봇, SO-101 팔, 로봇과 한 시험 192번): 성공률은 사람끼리 99%, ACT 81%, Diffusion Policy 75%였어요. 협업 실패는 95건이었고, 사람이 로봇을 기다린 경우가 33건으로 가장 많았어요. 같은 물건을 둘 다 집은 경우는 19건이었어요. 두 로봇 모두 다음에 무엇을 할지 알려 주지 않았어요.\n\n한계: 책상 위 약병 담기 한 가지 작업과 로봇 한 종류로만 시험했어요. 안전 문제는 건수가 적어서(ACT 4건, Diffusion Policy 3건) 차이가 있다고 결론 내리지 못했어요. 완료 시간은 오히려 로봇과 할 때 더 짧았어요.\n\n영상: 프로젝트 페이지의 실제 로봇 영상이에요. 속도는 바꾸지 않았어요.\n\n논문: Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models\n저자: Amanuel Ergogo, Grant Henderson, Miguel Mateo Osorio Vela, Vidhi Mudaliar, Zhao Han (사우스플로리다대)\narXiv: https://arxiv.org/abs/2612.19197\n영상 출처: 프로젝트 페이지 https://robot-learning-failure-analysis.therarelab.com/ (실제 로봇 영상)\n\n#로봇 #협업로봇 #로봇학습 #논문리뷰 #오늘의로봇",
+ "caption_threads": "로봇 팔과 사람이 한 상자에 약병을 같이 담다가 손이 부딪혀요. 로봇이 다음에 무엇을 할지 알려 주지 않아서 사람이 기다리거나 같은 병을 또 집었어요.\n\n결과: 참가자 32명 시험에서 성공률은 사람끼리 99%, ACT 로봇과 81%, Diffusion Policy 로봇과 75%였어요.\n\n한계: 약병 담기 한 가지 작업과 로봇 한 종류로만 시험했어요.\n\n논문(사우스플로리다대): https://arxiv.org/abs/2612.19197",
+ "facts": []
+}

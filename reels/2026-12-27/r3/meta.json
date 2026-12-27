@@ -1,0 +1,13 @@
+{
+ "id": "2612.23382",
+ "title": "SceneFields: Fast Scene Representation for Robotic Manipulation",
+ "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://research.nvidia.com/labs/lpr/scenefields/"
+ ],
+ "videos": [
+  "https://research.nvidia.com/labs/lpr/scenefields/assets/video/scenefields.mp4?v=web-20261213"
+ ],
+ "authors": "Balakumar Sundaralingam, Adithyavairavan Murali, Stan Birchfield",
+ "summary": "Robotic manipulation needs low-latency perception that provides detailed object geometry for contact-rich tasks and collision fields for motion planning. We present SceneFields, which combines a unified perception network with a shared geometric map. A compact network with 12 million parameters, trained from scratch using commercially usable data, jointly estimates stereo depth, detects objects, and segments objects and the robot. These predictions are fused across views and time into a sparse, instance-labeled truncated signed distance field (TSDF). The shared map provides object point clouds for grasp generation and task-conditioned Euclidean signed distance fields (ESDFs) for motion planning. Choosing TSDF and ESDF resolutions independently preserves fine object geometry while controlling collision-field update cost. At 848x480, joint network inference takes a median of 4.12ms on an RTX 5090, comparable to LAS2-H's stereo estimation alone. At matched 5mm TSDF and ESDF resolutions, mapping is 3.6x faster than nvblox. Fine TSDF samples achieve grasp scores close to depth-cloud inputs. We demonstrate the integrated pipeline in real-robot pick-and-drop tasks, with an average latency of 9.73ms from available stereo images to a collision distance field on an RTX 6000 Ada. Project website: https://research.nvidia.com/labs/lpr/scenefields/."
+}

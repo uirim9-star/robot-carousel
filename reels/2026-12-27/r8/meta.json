@@ -1,0 +1,22 @@
+{
+ "id": "2612.24470",
+ "title": "Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video",
+ "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://pairlab.github.io/know-where-to-go"
+ ],
+ "videos": [
+  "https://www.youtube.com/watch?v=BFUM-7FB62Q",
+  "https://www.pair.toronto.edu/know-where-to-go/assets/videos/probe-seen-overhead-4x-outcome.mp4",
+  "https://www.pair.toronto.edu/know-where-to-go/assets/videos/probe-xr1-overhead-4x-outcome.mp4",
+  "https://www.pair.toronto.edu/know-where-to-go/assets/videos/probe-oracle-overhead-4x-outcome.mp4",
+  "https://www.pair.toronto.edu/know-where-to-go/assets/videos/architecture-tour.mp4",
+  "https://www.pair.toronto.edu/know-where-to-go/assets/videos/polar-tour.mp4",
+  "https://www.pair.toronto.edu/know-where-to-go/assets/videos/spatial-molmo-tour.mp4",
+  "https://www.pair.toronto.edu/know-where-to-go/assets/videos/spatial-robo-l90-t29-tour.mp4",
+  "https://www.pair.toronto.edu/know-where-to-go/assets/videos/navhint-astra-4x.mp4",
+  "https://www.pair.toronto.edu/know-where-to-go/assets/videos/navhint-qwen3d-4x.mp4"
+ ],
+ "authors": "Albert Wilcox, Carl Brander, Isar Meijer, Animesh Garg, Marc Pollefeys, Oier Mees",
+ "summary": "A key limitation of current vision-language-action models (VLAs) for mobile manipulation is that even policies that reliably perform a task in familiar environments often fail to generalize to unseen multi-room layouts. We find that providing these policies with oracle spatial guidance largely prevents this degradation. Motivated by this observation, we propose a hierarchical approach in which a high-level policy infers spatial guidance from a single video tour of an unfamiliar environment, enabling a frozen VLA to reuse its navigation and manipulation skills in new layouts. Specifically, we systematically study how to represent the video tour to enable a vision-language model to predict subtasks and the relative locations of navigation targets. We find that the spatial representations that yield the most accurate in-distribution predictions transfer poorly to new environments, whereas explicitly predicting the 3D structure of the environment yields the strongest generalization. Across ten simulated mobile manipulation tasks, our approach more than doubles the performance of two state-of-the-art VLAs, $\\pi_{0.5}$ and XR-1, in our most challenging unseen layouts. With XR-1 as the low-level policy, our approach increases the task success rate from 4.0% to 18.5% and the fraction of completed object placements from 19.5% to 49.6%, matching oracle spatial guidance and more than doubling that of a zero-shot GPT-6 Astra planner. Videos are available at https://pairlab.github.io/know-where-to-go."
+}

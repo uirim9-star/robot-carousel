@@ -1,0 +1,39 @@
+{
+ "id": "2612.23210",
+ "title": "RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation",
+ "page": "https://cnlintum.github.io/RoboWorld4D/",
+ "meta": {
+  "topic": "월드 모델",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "움직임을 미리 그리는 로봇",
+  "40번 중 9번에서 20번"
+ ],
+ "clips": [
+  {
+   "video": "v0.mp4",
+   "start": 0.2,
+   "end": 7.4,
+   "speed": 1,
+   "label": "실제 로봇 시연 + 예측 그림"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 16.4,
+   "end": 24.8,
+   "speed": 1,
+   "label": "실제 로봇 시연 + 예측 그림"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 77.4,
+   "end": 81.8,
+   "speed": 1,
+   "label": "실제 로봇 시연 + 예측 그림"
+  }
+ ],
+ "caption_ig": "로봇이 컵을 서랍에 넣기 전에 팔과 컵이 움직일 길을 먼저 그려요. 이 예측을 길잡이로 쓰자 실제 로봇의 성공이 40번 중 9번에서 20번으로 늘었어요.\n\n화면의 색 선이 모델이 예측한 움직임이에요. 팔, 컵, 서랍, 책상 위의 점마다 앞으로 갈 위치를 3차원으로 계산해요. 책상 위의 점은 거의 움직이지 않아요.\n\n방법: 영상 전체를 새로 만들어 미래를 예측하면 계산이 오래 걸려요. RoboWorld4D는 궁금한 점만 골라 앞으로의 위치를 계산해요. 함께 움직이는 점끼리 묶는 단계도 있어서, 집은 컵이 예측 속에서 찌그러지지 않아요. 로봇은 이 움직임을 보고 다음 동작을 정해요.\n\n결과(실제 로봇, Franka FR3, 작업 4가지를 10번씩): 기본 정책 Diffusion Policy는 40번 중 9번 성공했고, 예측을 더하자 20번 성공했어요. 다른 정책(DiT)에서는 5번이 18번으로 늘었어요.\n\n한계: 성공률은 아직 절반이에요. 집어서 옮기기와 컵 끼우기는 10번 중 3번만 성공했어요. 저자들도 작업당 10번 시험은 경향을 보여 주는 정도라고 적었어요. 휘거나 관절이 있는 물체는 근사해서 다뤄요.\n\n영상: 프로젝트 페이지 영상이에요. 로봇이 스스로 움직인 장면이 아니라, 학습에 쓰지 않은 시연 위에 예측을 겹쳐 그린 장면이에요. 속도는 바꾸지 않았어요.\n\n논문: RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation\n저자: Penglin Li, Weihang Li, Wanli Ma, Qizhen Ying, Yuan Feng, Brian Sheil 외 2명 (뮌헨공대, 케임브리지대, 옥스퍼드대)\narXiv: https://arxiv.org/abs/2612.23210\n영상 출처: 프로젝트 페이지 https://cnlintum.github.io/RoboWorld4D/ (실제 로봇 영상)\n\n#로봇 #월드모델 #로봇팔 #논문리뷰 #오늘의로봇",
+ "caption_threads": "로봇이 컵을 서랍에 넣기 전에 팔과 컵이 움직일 길을 먼저 그려요. 화면의 색 선이 모델이 예측한 움직임이에요. 영상은 사전에 찍은 시연 위에 예측을 겹친 장면이에요.\n\n결과: 실제 로봇에서 이 예측을 더하자 성공이 40번 중 9번에서 20번으로 늘었어요.\n\n한계: 작업당 10번씩만 시험했고, 성공률은 아직 절반이에요.\n\n논문(뮌헨공대, 케임브리지대, 옥스퍼드대): https://arxiv.org/abs/2612.23210",
+ "facts": []
+}

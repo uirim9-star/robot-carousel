@@ -1,0 +1,32 @@
+{
+ "id": "2612.24470",
+ "title": "Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video",
+ "page": "https://pairlab.github.io/know-where-to-go",
+ "meta": {
+  "topic": "이동 로봇",
+  "where": "시뮬레이션"
+ },
+ "hook": [
+  "집 영상 보고 길 찾는 로봇",
+  "배치율 19.5%→49.6%"
+ ],
+ "clips": [
+  {
+   "video": "v9.mp4",
+   "start": 0.3,
+   "end": 10.5,
+   "speed": 1,
+   "label": "시뮬레이션, 원본 4배속"
+  },
+  {
+   "video": "v8.mp4",
+   "start": 0.3,
+   "end": 15,
+   "speed": 1,
+   "label": "시뮬레이션, 원본 4배속"
+  }
+ ],
+ "caption_ig": "처음 가 본 집에서 로봇이 커피를 식탁까지 배달해요. 집을 한 번 훑은 영상을 먼저 보여 주자 물건을 제자리에 놓은 비율이 19.5%에서 49.6%로 올랐어요.\n\n위에서 내려다본 시뮬레이션 화면이에요. 화살표는 로봇이 가려는 곳이에요. 첫 장면은 새 방법으로, 식당을 바로 찾아가 배달을 끝내요. 두 번째 장면은 GPT-6 Astra에게 길 안내를 맡긴 경우예요. 목표가 계속 바뀌어서 부엌을 맴돌다 실패해요.\n\n방법: 집 안을 찍은 영상 하나로 3차원 구조를 추정해요. 이 정보를 본 AI가 «식탁은 어느 쪽, 몇 미터» 같은 힌트를 만들어요. 로봇을 움직이는 모델(VLA, 영상과 말을 듣고 동작을 내는 모델)은 그대로 두고 힌트만 넣어 줘요.\n\n결과(시뮬레이션, RoboCasa365를 넓힌 환경, 작업 10가지 200회): 가장 어려운 새 집 구조에서 물건 배치율은 XR-1 모델이 19.5%, 힌트를 더하면 49.6%였어요. 작업을 끝까지 마친 비율은 4.0%에서 18.5%로 올랐어요. GPT-6 Astra가 안내하면 배치율이 24.6%였어요.\n\n한계: 모두 시뮬레이션 결과이고 실제 집에서는 시험하지 않았어요. 작업을 끝까지 마친 비율은 아직 18.5%예요. 카메라 보정값과 로봇의 이동 거리 정보도 미리 알아야 해요.\n\n영상: 프로젝트 페이지의 시뮬레이션 영상이에요. 원본이 4배속이에요.\n\n논문: Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video\n저자: Albert Wilcox, Carl Brander, Isar Meijer, Animesh Garg, Marc Pollefeys, Oier Mees (조지아공대, 취리히연방공대, 마이크로소프트)\narXiv: https://arxiv.org/abs/2612.24470\n영상 출처: 프로젝트 페이지 https://pairlab.github.io/know-where-to-go (시뮬레이션 영상)\n\n#로봇 #이동로봇 #VLA #논문리뷰 #오늘의로봇",
+ "caption_threads": "처음 가 본 집에서 로봇이 커피를 식탁까지 배달해요. 집을 한 번 훑은 영상을 먼저 보고 어느 방으로 갈지 정해요.\n\n결과: 시뮬레이션의 가장 어려운 집 구조에서 물건을 제자리에 놓은 비율이 19.5%에서 49.6%로 올랐어요. 작업을 끝까지 마친 비율은 4.0%에서 18.5%였어요.\n\n한계: 모두 시뮬레이션이고 실제 집에서는 시험하지 않았어요.\n\n논문(조지아공대, 취리히연방공대, 마이크로소프트): https://arxiv.org/abs/2612.24470",
+ "facts": []
+}
