@@ -1,0 +1,39 @@
+{
+ "id": "2612.17667",
+ "title": "EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work",
+ "page": "https://irvlutd.github.io/EgoREACH/",
+ "meta": {
+  "topic": "로봇 손",
+  "where": "시뮬레이션"
+ },
+ "hook": [
+  "전자레인지 여는 로봇 손",
+  "40.7%에서 62.3%로"
+ ],
+ "clips": [
+  {
+   "video": "v4.mp4",
+   "start": 0,
+   "end": 5.4,
+   "speed": 1,
+   "label": "시뮬레이션, 원본 4배속"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 0,
+   "end": 7.9,
+   "speed": 1,
+   "label": "그림, 사람 손 추적 데이터"
+  },
+  {
+   "video": "v3.mp4",
+   "start": 0,
+   "end": 5.3,
+   "speed": 1,
+   "label": "시뮬레이션, 원본 4배속"
+  }
+ ],
+ "caption_ig": "로봇 손이 전자레인지를 열고 핫도그를 넣어요. 옆에 처음 보는 물건을 늘어놓은 시뮬레이션에서 성공률이 40.7%에서 62.3%로 올랐어요.\n\n첫 장면 책상에는 학습 때 없던 물건이 놓여 있어요. 이런 물건이 끼면 로봇 모델은 쉽게 헷갈려요. 두 번째 장면은 로봇이 미리 본 사람 데이터예요. 일하는 사람이 자기 눈높이에서 찍은 영상에 손 모양을 3차원으로 겹쳤어요.\n\n방법: 연구진은 일터 37종류에서 433시간의 영상을 모았어요. 렌즈가 두 개인 카메라로 찍어서 손과 카메라의 움직임을 실제 크기로 계산해요. 로봇 모델은 이 영상 일부로 먼저 배우고, 그다음 과제마다 로봇 시연 100개로 추가 학습했어요.\n\n결과(시뮬레이션, Franka 팔과 Allegro 손, 과제마다 300번): 방해 물건이 있을 때 과제 6개의 평균 성공률이 38.3%였어요. 다른 사람 영상 데이터 EgoDex로 배운 모델은 30.5%예요. 전자레인지 과제는 40.7%와 62.3%로 차이가 컸어요.\n\n한계: 로봇 시험은 전부 시뮬레이션이에요. 방해 물건이 없으면 전자레인지 과제는 71.0%로 EgoDex의 75.0%보다 낮아요. 집어 옮기기와 조립은 방해 물건이 있으면 거의 다 실패했어요. 손이 가려지거나 흔들린 장면에서는 손 위치가 틀릴 수 있어요.\n\n영상: 프로젝트 페이지 영상이에요. 로봇 장면은 시뮬레이션이고 원본이 4배속이에요.\n\n논문: EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work\n저자: Jikai Wang, Tianrui Wang, Justin Yue, Bowen Wen, Ziqian Wang, Kuan Fang 외 3명 (텍사스대 댈러스 등)\narXiv: https://arxiv.org/abs/2612.17667\n영상 출처: 프로젝트 페이지 https://irvlutd.github.io/EgoREACH/ (시뮬레이션과 사람 손 데이터 영상)\n\n#로봇 #로봇손 #데이터셋 #논문리뷰 #오늘의로봇",
+ "caption_threads": "로봇 손이 전자레인지를 열고 핫도그를 넣어요. 일터 37종류에서 모은 433시간의 사람 영상으로 먼저 배운 모델이에요.\n\n결과: 처음 보는 물건을 늘어놓은 시뮬레이션에서 다른 사람 영상으로 배운 모델은 40.7%, 이 모델은 62.3% 성공했어요. 과제 6개 평균은 30.5%와 38.3%예요.\n\n한계: 로봇 시험은 전부 시뮬레이션이고, 집어 옮기기와 조립은 거의 다 실패했어요.\n\n논문(텍사스대 댈러스): https://arxiv.org/abs/2612.17667",
+ "facts": []
+}

@@ -1,0 +1,32 @@
+{
+ "id": "2612.23185",
+ "title": "Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos",
+ "page": "https://swjthedad.github.io/hmh/",
+ "meta": {
+  "topic": "휴머노이드",
+  "where": "시뮬레이션"
+ },
+ "hook": [
+  "영상 보고 대걸레질하는 로봇",
+  "시뮬레이션 성공률 76.7%"
+ ],
+ "clips": [
+  {
+   "video": "v3.mp4",
+   "start": 0,
+   "end": 4,
+   "speed": 1,
+   "label": "시뮬레이션"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 101.9,
+   "end": 119.9,
+   "speed": 1,
+   "label": "시뮬레이션 (왼쪽은 사람 영상)"
+  }
+ ],
+ "caption_ig": "사람이 대걸레질하는 영상을 휴머노이드가 따라 해요. 시뮬레이션에서 10,880번 시험해 76.7%를 끝까지 해냈어요.\n\n왼쪽이 원본 사람 영상, 가운데가 3차원으로 되살린 사람, 오른쪽이 휴머노이드예요. 상자를 들고, 가방을 나르고, 의자를 밀어 넣어요. 카메라 한 대로 찍은 영상에는 손이 물건에 가려진 순간이 많아서 어디를 잡았는지 알아내기 어려워요.\n\n방법: 먼저 AI 에이전트가 영상을 돌려 보며 사람과 물건의 3차원 움직임을 되살려요. 그다음 손이 닿은 자리를 지키면서 동작을 로봇 몸에 맞게 옮겨요. 마지막으로 강화학습 제어기가 몸과 손가락 동작을 1초에 50번 고쳐요.\n\n결과(시뮬레이션, AgiBot A3 Ultra, 동작 85개를 128번씩): 10,880번 중 8,345번 성공했어요. 의자 밀어 넣기는 99.5%, 대걸레질은 89.6%, 옷장 문 열기는 42.0%예요. 제어기 없이 관절 동작만 재생하면 상자와 대걸레 동작 12개에서 한 번도 끝까지 가지 못했어요.\n\n한계: 실제 로봇 시험은 없어요. 찍은 영상 125개 중 85개만 쓸 수 있는 동작이 됐고, 성공률은 그 85개로 쟀어요. 안정된 걸음까지 요구하면 성공률은 46.3%로 떨어져요. 로봇이 눈으로 보고 판단하지는 않고 정해진 동작을 따라가요.\n\n영상: 프로젝트 페이지의 시뮬레이션 영상이에요. 두 번째 장면은 원본이 느린 재생이에요.\n\n논문: Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos\n저자: Weijie Shen, Yitian Liu, Zhixuan Liang, Yiming Meng, Yusen Qin, Yichao Yan 외 5명 (상하이교통대 등)\narXiv: https://arxiv.org/abs/2612.23185\n영상 출처: 프로젝트 페이지 https://swjthedad.github.io/hmh/ (시뮬레이션 영상)\n\n#로봇 #휴머노이드 #로봇손 #논문리뷰 #오늘의로봇",
+ "caption_threads": "사람이 대걸레질하는 영상을 휴머노이드가 따라 해요. 영상에서 사람과 물건의 움직임을 3차원으로 되살린 뒤 로봇 몸에 맞게 옮겼어요.\n\n결과: 시뮬레이션에서 10,880번 중 8,345번(76.7%) 성공했어요. 의자 밀어 넣기는 99.5%, 옷장 문 열기는 42.0%예요.\n\n한계: 실제 로봇 시험은 없어요. 안정된 걸음까지 요구하면 46.3%로 떨어져요.\n\n논문(상하이교통대): https://arxiv.org/abs/2612.23185",
+ "facts": []
+}

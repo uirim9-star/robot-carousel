@@ -1,0 +1,16 @@
+{
+ "id": "2612.23185",
+ "title": "Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos",
+ "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://swjthedad.github.io/hmh/"
+ ],
+ "videos": [
+  "https://swjthedad.github.io/hmh/media/overview.mp4",
+  "https://swjthedad.github.io/hmh/media/mop.mp4",
+  "https://swjthedad.github.io/hmh/media/orbit.mp4",
+  "https://swjthedad.github.io/hmh/media/control.mp4"
+ ],
+ "authors": "Weijie Shen, Yitian Liu, Zhixuan Liang, Yiming Meng, Yusen Qin, Yichao Yan, XiaoKang Yang, Feng Yang, Lei Xu, Xinping Guan, Yao Mu",
+ "summary": "Everyday activities offer a rich source of whole-body manipulation demonstrations for humanoid robots. A single third-person camera can capture how people coordinate their hands, shift their weight, and navigate obstacles as they manipulate objects. What would it take to turn these everyday observations into physically executable humanoid demonstrations? We present Human, Meta-Human, Humanoid, a three-stage framework for monocular video. First, Agent-Guided 4D Reconstruction (A4R) fits human and object motion using contact intervals identified by multimodal agents. Within each stable hold, a shared object-relative wrist pose lets clear frames constrain blurred or occluded ones. Second, Contact-Guided Whole-Body Retargeting (CWBR) maps contact regions to robot wrist targets and optimizes posture and foot placement for balance and clearance. Finally, Differentiable World-Model Control (DWMC) trains residual policies for tracking under load by differentiating through predicted object motion and contact. On 18 InterCap clips, A4R achieves a macro contact F1 of 0.941 versus 0.690 for CARI4D-Wild. Across six tasks, 85 of 125 videos yielded whole-body references. Tracking succeeded in 76.7% of 10,880 randomized MuJoCo trials without mid-episode object resets. Project updates will be posted at https://swjthedad.github.io/hmh/."
+}

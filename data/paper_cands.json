@@ -1,18 +1,5 @@
 [
  {
-  "id": "2612.40455",
-  "title": "Duo-Branch Fuzzy System via DDPG with Shared Rewards for Batch and Neighbor Decisions in Motion Planning",
-  "published": "Fri, 25 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://robotzld-lab.github.io/FLIT-DuoFuzzy/"
-  ],
-  "videos": [
-   "https://robotzld-lab.github.io/FLIT-DuoFuzzy/assets/flit-motion-planning.mp4?v=final1"
-  ],
-  "authors": "Liding Zhang, Jiawen Hu, Teng Sun, Fan Wu, Zhenshan Bing, Jian Huang, Zhonghua Miao, Alois Knoll",
-  "summary": "Robot motion planning often involves searching high-dimensional, continuous configuration spaces. Popular informed planners such as Batch Informed Trees (BIT*) build graphs from batches of sampled states to prioritize candidate connections. However, valid states are hard to sample in narrow passages, and standard rules for batch size and neighbor count ignore where samples lie in obstacles, even though those samples provide problem-specific information about obstacles. This article introduces Fuzzy Learning Informed Trees (FLIT*), which uses a duo-branch Takagi--Sugeno--Kang fuzzy system to adapt the batch size and neighbor count from global and local invalid-sample ratios and a clipped proxy for the informed set's Lebesgue measure. Moreover, FLIT* trains both actors with deep deterministic policy gradient (DDPG), using separate critics and shared path-cost rewards discounted from each actor's decision time. This design helps the search find feasible paths sooner and refine them within the planning budget while maintaining high success rates in confined environments. Through simulations and real-world experiments, we show that FLIT* achieves the lowest median time to the initial path and the lowest median final path cost among the tested planners on 12 tasks in dimensions ranging from $\\mathbb{R}^4$ to $\\mathbb{R}^{16}$. We also validate FLIT* on two real-world robot manipulation tasks. A website showcasing our method and experimental results is available at: https://robotzld-lab.github.io/FLIT-DuoFuzzy/"
- },
- {
   "id": "2612.40507",
   "title": "SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements",
   "published": "Fri, 25 Dec 2026 00:00:00 -0500",
@@ -81,30 +68,6 @@
   ],
   "authors": "Junxiang Pang, Lipu Zhou",
   "summary": "Gaussian Splatting (GS) enables SLAM systems to construct dense maps with high-quality rendering, but balancing localization accuracy, rendering quality, and computational efficiency remains challenging. Classical sparse SLAM provides efficient localization but limited geometric priors for Gaussian mapping, while learning-based dense visual estimation introduces substantial computational costs. Geometric foundation models (GFMs) offer an alternative by providing dense geometric priors through feed-forward inference. Therefore, we propose HyViGS-SLAM, an efficient hybrid GS-SLAM system that combines classical visual-inertial estimation with GFM in an asynchronous architecture. A classical visual-inertial estimator provides real-time pose estimates, while a GFM predicts dense geometric priors. The Gaussian mapper incrementally constructs and optimizes the map using these geometric priors. To further improve mapping efficiency, we organize Gaussian map expansion and optimization at the batch level and decouple density control from the number of optimization iterations. Experiments on multiple real-world datasets demonstrate that HyViGS-SLAM achieves competitive localization accuracy and high-quality rendering while reducing computational and memory requirements. Across ORI sequences R03-R05, HyViGS-SLAM achieves 2.36 to 3.02 times the reported frame rates of VINGS-Mono and VIGS-SLAM, with 57.9% to 71.8% lower reported peak GPU memory usage. We will release our source code at https://geneta2580.github.io/HyViGS-SLAM.io/."
- },
- {
-  "id": "2612.41448",
-  "title": "Motion World Models for Robot Control",
-  "published": "Fri, 25 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://lostxine.github.io/MWMs/"
-  ],
-  "videos": [
-   "https://lostxine.github.io/MWMs/assets/xarm/hero_a1x_xarm_merged.mp4",
-   "https://lostxine.github.io/MWMs/assets/xarm/clips/put_banana_into_basket.mp4",
-   "https://lostxine.github.io/MWMs/assets/xarm/clips/put_kiwi_into_basket.mp4",
-   "https://lostxine.github.io/MWMs/assets/xarm/clips/put_apple_into_basket.mp4",
-   "https://lostxine.github.io/MWMs/assets/xarm/clips/put_orange_into_basket.mp4",
-   "https://lostxine.github.io/MWMs/assets/rollouts/rotate_red_block_right_r2.mp4",
-   "https://lostxine.github.io/MWMs/assets/rollouts/lift_red_block_slider.mp4",
-   "https://lostxine.github.io/MWMs/assets/rollouts/lift_red_block_table.mp4",
-   "https://lostxine.github.io/MWMs/assets/rollouts/move_slider_right.mp4",
-   "https://lostxine.github.io/MWMs/assets/realworld/bridge_1.mp4",
-   "https://lostxine.github.io/MWMs/assets/realworld/bridge_2.mp4",
-   "https://lostxine.github.io/MWMs/assets/realworld/bridge_3.mp4"
-  ],
-  "authors": "Xiang Li, Yichi Zhang, Kanchana Ranasinghe, Ryan Burgert, Michael S. Ryoo",
-  "summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geometry make future scene changes explicit, providing richer cues for robot control than RGB alone. Then a transformer Action Expert maps the Motion Dreamer's internal features to robot action chunks in one forward pass. Our joint training design makes effective use of the pretrained diffusion model, enabling adaptation with limited data and modest fine-tuning. Joint motion and depth prediction also improves the quality of predicted RGB frames. Across multiple robot learning benchmarks, MWMs achieve higher task success rates than strong baselines, including RGB-only world models. We release the code and models at https://lostxine.github.io/MWMs/."
  },
  {
   "id": "2612.39975",
@@ -309,32 +272,6 @@
   "summary": "Everyday activities offer a rich source of whole-body manipulation demonstrations for humanoid robots. A single third-person camera can capture how people coordinate their hands, shift their weight, and navigate obstacles as they manipulate objects. What would it take to turn these everyday observations into physically executable humanoid demonstrations? We present Human, Meta-Human, Humanoid, a three-stage framework for monocular video. First, Agent-Guided 4D Reconstruction (A4R) fits human and object motion using contact intervals identified by multimodal agents. Within each stable hold, a shared object-relative wrist pose lets clear frames constrain blurred or occluded ones. Second, Contact-Guided Whole-Body Retargeting (CWBR) maps contact regions to robot wrist targets and optimizes posture and foot placement for balance and clearance. Finally, Differentiable World-Model Control (DWMC) trains residual policies for tracking under load by differentiating through predicted object motion and contact. On 18 InterCap clips, A4R achieves a macro contact F1 of 0.941 versus 0.690 for CARI4D-Wild. Across six tasks, 85 of 125 videos yielded whole-body references. Tracking succeeded in 76.7% of 10,880 randomized MuJoCo trials without mid-episode object resets. Project updates will be posted at https://swjthedad.github.io/hmh/."
  },
  {
-  "id": "2612.23210",
-  "title": "RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation",
-  "published": "Wed, 16 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://cnlintum.github.io/RoboWorld4D/"
-  ],
-  "videos": [
-   "https://cnlintum.github.io/RoboWorld4D/assets/video/roboworld4d.mp4?v=26"
-  ],
-  "authors": "Penglin Li, Weihang Li, Wanli Ma, Qizhen Ying, Yuan Feng, Brian Sheil, Guangming Wang, Benjamin Busam",
-  "summary": "Predictive world models for robotic manipulation face a trade-off between computational cost and physical fidelity. While generative video and latent models require heavy computation and lack metric 3D precision, point-based approaches either compute dense flow across static backgrounds or track isolated query points without capturing the coherent motion of interacting scenes. We introduce RoboWorld4D, a 4D world model that predicts metric 3D scene motion at arbitrary query locations in a single feed-forward pass. By separating scene encoding from trajectory decoding, RoboWorld4D focuses computation selectively on interacting bodies. To capture the intrinsic co-motion of the physical world without object masks, we introduce Rigid Motion Coupling (RMC), which estimates pairwise motion affinities and pulls point predictions towards shared rigid motions via differentiable registration. RoboWorld4D integrates physically coherent trajectories as an explicit 3D goal flow to guide a closed-loop action policy. Across simulation benchmarks, RoboWorld4D achieves success rates of 96.1% on LIBERO and 87.2% on ManiSkill3 while running nearly 20$\\times$ faster than Diffusion Transformer-based baselines. On a Franka arm, RoboWorld4D turns coherent 3D scene forecasts into real-time guidance at 10 Hz, outperforming the evaluated real-world baselines in success rate and efficiency, with a success rate exceeding that of the Diffusion-Transformer baseline by over 2$\\times$. Project page: https://cnlintum.github.io/RoboWorld4D/"
- },
- {
-  "id": "2612.23382",
-  "title": "SceneFields: Fast Scene Representation for Robotic Manipulation",
-  "published": "Wed, 16 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://research.nvidia.com/labs/lpr/scenefields/"
-  ],
-  "videos": [
-   "https://research.nvidia.com/labs/lpr/scenefields/assets/video/scenefields.mp4?v=web-20261213"
-  ],
-  "authors": "Balakumar Sundaralingam, Adithyavairavan Murali, Stan Birchfield",
-  "summary": "Robotic manipulation needs low-latency perception that provides detailed object geometry for contact-rich tasks and collision fields for motion planning. We present SceneFields, which combines a unified perception network with a shared geometric map. A compact network with 12 million parameters, trained from scratch using commercially usable data, jointly estimates stereo depth, detects objects, and segments objects and the robot. These predictions are fused across views and time into a sparse, instance-labeled truncated signed distance field (TSDF). The shared map provides object point clouds for grasp generation and task-conditioned Euclidean signed distance fields (ESDFs) for motion planning. Choosing TSDF and ESDF resolutions independently preserves fine object geometry while controlling collision-field update cost. At 848x480, joint network inference takes a median of 4.12ms on an RTX 5090, comparable to LAS2-H's stereo estimation alone. At matched 5mm TSDF and ESDF resolutions, mapping is 3.6x faster than nvblox. Fine TSDF samples achieve grasp scores close to depth-cloud inputs. We demonstrate the integrated pipeline in real-robot pick-and-drop tasks, with an average latency of 9.73ms from available stereo images to a collision distance field on an RTX 6000 Ada. Project website: https://research.nvidia.com/labs/lpr/scenefields/."
- },
- {
   "id": "2612.23926",
   "title": "CROSS 2: Multi-Session Mapping with Change-Robust Relocalization",
   "published": "Wed, 16 Dec 2026 00:00:00 -0500",
@@ -357,28 +294,6 @@
   ],
   "authors": "Jiaming Wang, Jizhuo Chen, Zhiwei Xue, Volodymyr Shcherbyna, Linh K\\\"{a}stner, Harold Soh",
   "summary": "Relocalization that is robust to changes in illumination, season and scene layout enables map reuse across sessions and rapid recovery from tracking failures, such as those caused by sensor outages or textureless environments. We present CROSS 2, a multi-session mapping system that builds on CROSS, a topological memory that maintains multiple pose hypotheses in $\\mathrm{SE}(3)$ and filters them over time. CROSS 2 estimates relative poses with VGGT-X, a geometric foundation model that we fine-tune for cross-session registration and covisibility prediction, recovers the metric scale of each forward pass from onboard measurements, and verifies each registration statistically before it enters the map. The model proposes registrations where conventional feature matching fails, and temporal verification, which accepts a registration only after it is consistent with the robot's motion and the map, removes most of its confident errors in perceptually aliased environments. On ROVER, across 14 months and at night, CROSS 2 with odometry relocalizes in 95-96% of the trials, compared with 76% with feature matching in the same system, 53% for CROSS and at most 33% for other SLAM systems, and over all real datasets 94-96% of the poses it returns are correct. It also ends every mapping run with one map, whereas nearly half of the ORB-SLAM3 maps become fragmented or fail. In a real robot experiment with a quadruped that mapped 1.5 km of indoor and outdoor routes, it relocalizes in 96-99.5% of 207 trials. Project website https://jiaming.im/CROSS/"
- },
- {
-  "id": "2612.24470",
-  "title": "Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video",
-  "published": "Wed, 16 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://pairlab.github.io/know-where-to-go"
-  ],
-  "videos": [
-   "https://www.youtube.com/watch?v=BFUM-7FB62Q",
-   "https://www.pair.toronto.edu/know-where-to-go/assets/videos/probe-seen-overhead-4x-outcome.mp4",
-   "https://www.pair.toronto.edu/know-where-to-go/assets/videos/probe-xr1-overhead-4x-outcome.mp4",
-   "https://www.pair.toronto.edu/know-where-to-go/assets/videos/probe-oracle-overhead-4x-outcome.mp4",
-   "https://www.pair.toronto.edu/know-where-to-go/assets/videos/architecture-tour.mp4",
-   "https://www.pair.toronto.edu/know-where-to-go/assets/videos/polar-tour.mp4",
-   "https://www.pair.toronto.edu/know-where-to-go/assets/videos/spatial-molmo-tour.mp4",
-   "https://www.pair.toronto.edu/know-where-to-go/assets/videos/spatial-robo-l90-t29-tour.mp4",
-   "https://www.pair.toronto.edu/know-where-to-go/assets/videos/navhint-astra-4x.mp4",
-   "https://www.pair.toronto.edu/know-where-to-go/assets/videos/navhint-qwen3d-4x.mp4"
-  ],
-  "authors": "Albert Wilcox, Carl Brander, Isar Meijer, Animesh Garg, Marc Pollefeys, Oier Mees",
-  "summary": "A key limitation of current vision-language-action models (VLAs) for mobile manipulation is that even policies that reliably perform a task in familiar environments often fail to generalize to unseen multi-room layouts. We find that providing these policies with oracle spatial guidance largely prevents this degradation. Motivated by this observation, we propose a hierarchical approach in which a high-level policy infers spatial guidance from a single video tour of an unfamiliar environment, enabling a frozen VLA to reuse its navigation and manipulation skills in new layouts. Specifically, we systematically study how to represent the video tour to enable a vision-language model to predict subtasks and the relative locations of navigation targets. We find that the spatial representations that yield the most accurate in-distribution predictions transfer poorly to new environments, whereas explicitly predicting the 3D structure of the environment yields the strongest generalization. Across ten simulated mobile manipulation tasks, our approach more than doubles the performance of two state-of-the-art VLAs, $\\pi_{0.5}$ and XR-1, in our most challenging unseen layouts. With XR-1 as the low-level policy, our approach increases the task success rate from 4.0% to 18.5% and the fraction of completed object placements from 19.5% to 49.6%, matching oracle spatial guidance and more than doubling that of a zero-shot GPT-6 Astra planner. Videos are available at https://pairlab.github.io/know-where-to-go."
  },
  {
   "id": "2612.24575",
@@ -415,37 +330,6 @@
   "summary": "Planning paths or trajectories for robot navigation requires understanding scene geometry and traversability. Classic approaches rely on accurate 3D maps to define occupancy based planning costs. Learning-based alternatives predict planning costs either in terms of distance to goal or temporal distance between images. However, the former overfits to the scene layout and the latter lacks geometric understanding. Moreover, most of these methods estimate image-level scalar costs, which are not sufficiently informative to effectively guide the robot. In this paper, we propose Plann3r as a 3D grounded method to predict pixel-level planning costs in terms of geodesic distances for any given set of images with an arbitrary subgoal pixel. We integrate Plann3r within a navigation pipeline, dubbed VGGT-Nav, in two unique ways: the offline mapping cum global planning phase iteratively uses Plann3r to generate subgoals and reference image global costmaps; and in the execution phase Plann3r simultaneously performs localization and planning to generate local costmaps that directly condition a learnt control policy. We show that the proposed Plann3r and VGGT-Nav largely outperform baselines respectively on the planning and navigation tasks on an existing prior-traversal navigation benchmark. We further show real world demonstrations that highlight sim-to-real deployment. The code, models, and demos are publicly available at https://plann3r.github.io/."
  },
  {
-  "id": "2612.24829",
-  "title": "HROD: Hazard-Relevant Out-of-Distribution Detection via Semantic Variable Selection",
-  "published": "Wed, 16 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://hazard-relevant-ood-detection.github.io/"
-  ],
-  "videos": [
-   "https://hazard-relevant-ood-detection.github.io/static/videos/online_ood_detection_BulldozerUnsafePitch_Bundle_4x.mp4#t=0.05",
-   "https://hazard-relevant-ood-detection.github.io/static/videos/online_ood_detection_BulldozerFall_Bundle_4x.mp4#t=0.05",
-   "https://hazard-relevant-ood-detection.github.io/static/videos/excavator_rule_based_controller_4x.mp4#t=0.05",
-   "https://hazard-relevant-ood-detection.github.io/static/videos/online_ood_detection_ExcavatorCollision_Bundle_4x.mp4#t=0.05",
-   "https://hazard-relevant-ood-detection.github.io/static/videos/wheel_loader_rule_based_controller_4x.mp4#t=0.05",
-   "https://hazard-relevant-ood-detection.github.io/static/videos/online_ood_detection_WheelLoaderCollision_Bundle_x4.mp4#t=0.05"
-  ],
-  "authors": "Ryota Ozaki, Shreyas Kousik",
-  "summary": "Out-of-distribution (OOD) detection based on safe expert data offers a way to identify potentially unsafe robot states without collecting hazardous demonstrations. However, conventional OOD detectors may respond to any detectable deviation from the expert-data distribution, including deviations unrelated to physical safety, thereby triggering unnecessary interventions. We propose a framework for preferentially detecting hazard-relevant OOD by using a vision-language model (VLM) to identify task-specific hazards and select the small subsets of observation variables needed to monitor them. For each identified hazard, the framework constructs a k-nearest-neighbor OOD detector from safe expert trajectories in the selected observation subspace and calibrates its threshold using conformal prediction. The VLM is used only offline, which avoids online inference latency, while the data-calibrated thresholds come with a statistical guarantee that limits false alarms when the robot operates as in the expert data. We evaluate the framework on simulated bulldozer bulk-pushing, excavator loading, and wheel loader load-carrying tasks. The proposed detectors preferentially detected OOD associated with physical hazards while reducing alarms on OOD confined to hazard-irrelevant variables. Website: https://hazard-relevant-ood-detection.github.io/."
- },
- {
-  "id": "2612.24933",
-  "title": "HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling",
-  "published": "Wed, 16 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://horizonrobotics.github.io/HWM"
-  ],
-  "videos": [
-   "https://horizonrobotics.github.io/HWM/assets/media/release/hwm0-overview-bgm-720p.mp4?v=3d58024a2b"
-  ],
-  "authors": "Xinjiang Wang, Xia Chen, Zhihao Sun, Taojun Ding, Wenhao Hu, Tingyang Xiao, Wei Feng, Yuhan Guo, Haoyi Jiang, Yu Zhong, Wenkang Hu, Jiawei Li, Yiwei Jin, Sicheng Yu, Mengao Zhao, Ziang Li, Chaodong Huang, Hongyu Xie, Xinjie Wang, Sen Wang, Mengchen Ma, Zihao Chen, Zhengmao Sun, Kun Wu, Haoran Wang, Jinchuan Zhang, Wei Xu, Ruigang Yang, Liu Liu, Zhizhong Su",
-  "summary": "Building generalist robots requires learning from diverse world experience beyond robot demonstrations. We introduce HWM-0 (Horizon World Model), a unified world model that integrates embodied understanding, world prediction, and action prediction. By jointly modeling task semantics, visual dynamics, and shared task-space actions, HWM-0 learns from over 100,000 hours of human, robot, and simulated experience. A single checkpoint achieves competitive performance across five robot benchmarks without benchmark-specific post-training. Scaling egocentric experience improves action prediction and closed-loop robot execution. HWM-0 achieves leading performance across multiple robot benchmarks and demonstrates strong instruction following in understanding, prediction, and execution. Real-world experiments further demonstrate generalist manipulation, dexterous adaptation, and agent-guided execution. These results support unified world modeling as a scalable foundation for robot learning."
- },
- {
   "id": "2612.24999",
   "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
   "published": "Wed, 16 Dec 2026 00:00:00 -0500",
@@ -473,19 +357,6 @@
   ],
   "authors": "Michele Antonazzi, Alejandra C. Hernandez, Waqas Ali, Jos\\'e Araujo, Yixi Cai, Olov Andersson, Patric Jensfelt",
   "summary": "Open-Vocabulary Semantic Segmentation (OVSS) is a key perception capability for autonomous mobile robots, yet its accuracy degrades under domain shift, especially indoors, where a robot moves frequently between heterogeneous rooms and scenes. Standard continual test-time adaptation methods require costly online fine-tuning and risk overfitting to the current domain. In contrast, model merging methods adapt once before deployment or select experts independently per frame, neglecting the temporal correlation in the robot's data stream. To bridge the gap between them, we propose NEMO (Navigating Experts, Merging Online), a training-free framework for continual test-time adaptation of OVSS models. From a library of domain-specific LoRA experts, NEMO retrieves the most relevant adapters at each frame via multi-descriptor indexing and introduces a continual merging strategy to fuse adapters over time. On ScanNet and ScanNet++, and with two OVSS architectures, NEMO consistently outperforms state-of-the-art model merging baselines. We further validate it on a scene graph generated with data from a real robot-mounted RGB-D camera, demonstrating its effectiveness for real-world deployments of autonomous robots."
- },
- {
-  "id": "2612.19197",
-  "title": "Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models",
-  "published": "Tue, 15 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://robot-learning-failure-analysis.therarelab.com/"
-  ],
-  "videos": [
-   "https://robot-learning-failure-analysis.therarelab.com/assets/study-video.mp4"
-  ],
-  "authors": "Amanuel Ergogo, Grant Henderson, Miguel Mateo Osorio Vela, Vidhi Mudaliar, Zhao Han",
-  "summary": "Generative visuomotor policies, such as the Action Chunking Transformer (ACT) and Diffusion Policy, are commonly evaluated for autonomous solo manipulation skills, leaving their collaborative capabilities less understood. To assess their collaborative performance, we conducted a within-subjects study (N = 32) in a representative medication-dispensing collaborative kitting task, in which participants collaborated with either a human partner, a robot controlled by ACT, or a Diffusion Policy to fulfill a prescription. Leveraging a mixed-methods quantitative and qualitative analysis, we measured effectiveness, efficiency, and safety, and, through video analysis, we derived a taxonomy of collaboration failures. Results revealed that ACT and Diffusion have reduced collaboration task success: 81% for Human-ACT and 75% for Human-Diffusion, compared to nearly perfect success for Human-Human at 99%. Robot partners (ACT: 16.6s; Diffusion: 19s) were faster than Human-Human (23.3s), and a follow-up video analysis attributes this largely to communication time that helps effectively complete the collaboration. Identifying 95 collaboration failures through a qualitative video analysis by four independent coders, we categorized them into six categories: passive waiting, redundant retrieval, capability miscalibration, task model uncertainty, safety avoidance, and safety conflict. We suggest three potential design priorities for the human-robot interaction and human-centered robot learning communities to inform improvement of the collaboration performance of generative visuomotor policies: clarification of intent to reduce waiting and redundant retrieval, capability and uncertainty calibration to help humans form an accurate mental model and prevent task slowdown, and interruptible replanning to mitigate safety-critical failures. Project page: https://robot-learning-failure-analysis.therarelab.com/."
  },
  {
   "id": "2612.19531",
@@ -524,19 +395,6 @@
   ],
   "authors": "Hanqing Yang, Zixuan Weng, Junjia Guo, Jingdi Chen, Carlee Joe-Wong",
   "summary": "Planning in heterogeneous robot teams requires agents to coordinate work allocation based on task requirements and their capability compositions. Adding robots to heterogeneous teams can enable concurrent work and combine complementary capabilities, but coordination overhead may limit performance gains. Understanding this trade-off requires distinguishing opportunities within a task from how effectively a planning method uses them. We systematically study how collaboration scales across task configurations, collaboration patterns, and team compositions. We characterize tasks with two measures: parallel participation, which captures opportunities for additional robots to work concurrently; and heterogeneous participation, which captures the need for contributions from different robot types. These measures guide the construction of eight embodied tasks across four configurations and two scenarios. We propose SHAPE (SHared Asynchronous Planning with Evolving tasks), which supports adaptive, asynchronous multi-robot planning through a shared, evolving, agent-built task graph and selective notifications. The graph provides a shared task-level representation that agents update as they plan and execute. We evaluate teams of 3, 9, and 15 robots, comparing SHAPE with Individual, Centralized, and Chain in task performance and coordination overhead. Results highlight a trade-off: shared task understanding and timely agreement support effective collaboration, but synchronization costs can limit scaling. SHAPE achieves higher average completion with lower overhead across scales. A shared-channel ablation examines the role of structured task state, and a case study assesses the effect of grouping robots by type. The project web page is available at: https://happyeureka.github.io/shape."
- },
- {
-  "id": "2612.20074",
-  "title": "Self-Shot In-Context Learning for Robot-Use Agents",
-  "published": "Tue, 15 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://ai-nuts.github.io/self-shot/"
-  ],
-  "videos": [
-   "https://ai-nuts.github.io/self-shot/media/self-shot-en.mp4"
-  ],
-  "authors": "Qihao Zhao, Zeyang Guan, Yangyu Huang, Yalun Dai, Lingao Xiao, Rui Gong, Haozhe Du, Xuehui Yu, Hao Li, Yunqi Cao, Luming Zhan, Ye Lu, Haowen Bai, Scarlett Li, Kim-Hui Yap",
-  "summary": "General-purpose foundation models can act as robot-use agents that control robots through in-context demonstrations without task-specific training. However, expert demonstrations must be collected for each task and robot, limiting their use when such data are unavailable. We propose self-shot in-context learning, in which a robot-use agent builds its own demonstration from experience during deployment. We introduce Self-Shot, which starts without a demonstration and alternates between execution and review. After each episode, it segments the trajectory into gripper interactions and uses before-and-after images to identify completed steps. It then composes these interactions with their executed actions into a demonstration, which it updates or retires based on subsequent experience. In this way, even failed episodes can provide useful examples for later attempts, without expert data, reward, environment-provided success signals, simulator state, or weight updates. We evaluate Self-Shot in a streaming setting where every episode, including those before a demonstration is available, contributes to the reported score. With GPT-6.2 Astra (medium), on all 42 RoboDojo tasks, Self-Shot raises the mean progress score of zero-shot RoboICL from 40.9 to 53.8 and improves every task category, with the largest gain on Memory tasks (44.4 to 71.8). On the 34 tasks that have expert demonstrations, it reaches 51.0 without expert data, between zero-shot RoboICL (36.0) and one-shot RoboICL (56.4). With GPT-6 Astra (xhigh), it raises zero-shot RoboICL from 73.0 to 85.4 on six tasks without expert demonstrations and approaches one-shot RoboICL on 17 tasks with demonstrations (62.8 versus 63.6). Project page is available at https://ai-nuts.github.io/self-shot/"
  },
  {
   "id": "2612.20980",
@@ -602,20 +460,6 @@
   ],
   "authors": "Chao Tang, Lijun Liu, Kaihua Tang, Donghua Zhao, Xian-Sheng Hua",
   "summary": "Success-guided curricula, which concentrate training on tasks near a target success rate, are a simple and effective way to scale robot reinforcement learning to large task pools. We find that per-task tracking can break down as the pool grows: as a nut-threading pool grows from 32K to 4M configurations under a fixed budget, a per-task success-guided sampler falls from 34% to 2% held-out success. Per-task estimates leave the curriculum's map of competence blank for unvisited tasks and stale for early failures. The latter can lead to self-reinforcing stale-zero lock-in. We introduce GIST (Generalizing Interaction Feedback for Success Tracking), a descriptor-based estimator that tracks success as a function over the task space from terminated-episode outcomes. Across 737K frozen-policy rollouts, GIST maintains low error from 32K to 4M configurations and ranks locked tasks by solvability using the per-task sampler's counts and task descriptors. Across locomotion, dexterous manipulation, and nut threading, GIST improves held-out success, with larger mean gains on larger nut-threading pools."
- },
- {
-  "id": "2612.22378",
-  "title": "MRAS-WM: Test-Time Adaptation of Frozen World Models for Predictive Action Selection",
-  "published": "Tue, 15 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://mras-wm.github.io/"
-  ],
-  "videos": [
-   "https://mras-wm.github.io/static/video.mp4",
-   "https://mras-wm.github.io/static/robot_${k}.mp4"
-  ],
-  "authors": "Taiyo Shimada, Takahiro Nozaki",
-  "summary": "World models (WMs) predict the effects of actions. In predictive action selection, as in generative predictive control (GPC), a WM ranks a frozen policy's action candidates by predicted outcomes, and the best is executed. Predictions err under a physics shift (changed friction or mass distribution) and through model mismatch even under the training physics. Both differ across candidates, so the ranking flips. We propose MRAS-WM, a test-time adaptation correcting WM predictions from executed action chunks alone, without retraining, exploration, or calibration. As in model reference adaptive systems (MRAS), the real system is the reference and the frozen WM with a linear corrector the adjustable model. Its parameters are shared across candidates and its regressors depend on each candidate's contact geometry, so one executed candidate corrects all candidates differently. In simulated pushing, it lowered the ranking regret of GPC in all 30 conditions (by 38%) and out-ranked the same corrector calibrated offline, at nearly equal coverage. On a UR3e with payload and friction changes, maximum coverage rose from 0.70 to 0.81, and more trials reached high coverage within the same time. Project page: https://mras-wm.github.io/"
  },
  {
   "id": "2612.22959",

@@ -1,0 +1,15 @@
+{
+ "id": "2612.20995",
+ "title": "When Fine-Tuning Drifts: Mitigating Policy Drift with Base Action-Field Regularization",
+ "published": "Tue, 15 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://bafr-robot.github.io/"
+ ],
+ "videos": [
+  "https://bafr-robot.github.io/BAFR-bowl-comparison.mp4",
+  "https://bafr-robot.github.io/media/box-5-bc20.mp4",
+  "https://bafr-robot.github.io/media/box-5-bc5.mp4"
+ ],
+ "authors": "Wonjun Jo, Nam Hyeon-Woo, Yohan Park, Hyunwoo Ha, Tae-Hyun Oh",
+ "summary": "Generalist robot policies acquire broad visuomotor priors through pretraining. However, few-demonstration behavior cloning (BC) fine-tuning can overfit to demonstrated action patterns while still appearing successful on the original task distribution. The resulting policy may appear successful when repeating demonstrated actions suffices, but becomes less robust when it should output a different action. We refer to this phenomenon as fine-tuning drift. To analyze fine-tuning drift, we introduce two quantitative diagnostics: Target Error, which quantifies the mismatch between target and predicted actions, and Prior Drift, which measures deviation from the pretrained action prior. We observe that Target Error and Prior Drift typically have a trade-off behavior, yet a robustly adapted policy should achieve both low Target Error and low Prior Drift. Building on this insight, we propose Target Error--Prior Drift Pareto control to select a robustly adapted policy from candidates. Furthermore, we propose Base Action-Field Regularization (BAFR) to incorporate this diagnosis in training. On the LIBERO-PRO benchmark, our method improves action-changing success rate from 26.12% to 42.12% while preserving action-preserving performance, improving the overall success rate from 65.70% to 73.05%. Project page: https://bafr-robot.github.io/"
+}

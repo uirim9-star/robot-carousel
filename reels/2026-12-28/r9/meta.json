@@ -1,0 +1,16 @@
+{
+ "id": "2612.26521",
+ "title": "MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids",
+ "published": "Thu, 17 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://bear-ty.github.io/MooM_web"
+ ],
+ "videos": [
+  "https://bear-ty.github.io/MooM_web/video/ribbon-clean.mp4",
+  "https://bear-ty.github.io/MooM_web/video/seven.mp4",
+  "https://bear-ty.github.io/MooM_web/video/g1-tracking.mp4",
+  "https://bear-ty.github.io/MooM_web/video/input.mp4"
+ ],
+ "authors": "Tianyu Xiong, Yi Lu, Qiu Shen, Xun Cao",
+ "summary": "Scaling humanoid control requires executable motion across diverse inputs and robot morphologies. Yet conventional pipelines first reconstruct or generate human motion and then retarget it to each robot, creating an information bottleneck that can compound errors across two inference stages. We present MooM, a unified motion engine whose Many-to-one, one-to-Many architecture maps monocular video, SMPL motion capture, text, and sparse keyframes into a shared space from which lightweight decoders directly predict robot joint trajectories. We jointly train observation encoders and robot decoders under cross-embodiment kinematic supervision, using one-way stop-gradient alignment to anchor visual features to motion capture. With this interface frozen, a heading-local diffusion prior with grouped channel masks unifies text-driven synthesis, keyframe control, and cross-modal continuation without generating intermediate SMPL sequences. Across four benchmarks, MooM improves pose accuracy, kinetic fidelity, and keyframe adherence over retargeting pipelines, with pose gains persisting in closed-loop G1 tracking in MuJoCo. Training just one decoder on motion capture extends all four modalities to a new humanoid. Project page: MooM."
+}

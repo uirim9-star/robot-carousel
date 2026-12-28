@@ -1,0 +1,17 @@
+{
+ "id": "2612.17667",
+ "title": "EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work",
+ "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://irvlutd.github.io/EgoREACH/"
+ ],
+ "videos": [
+  "https://irvlutd.github.io/EgoREACH/assets/video/hero_mesh.mp4",
+  "https://irvlutd.github.io/EgoREACH/assets/video/hero_plain.mp4",
+  "https://irvlutd.github.io/EgoREACH/assets/video/pipeline.mp4",
+  "https://irvlutd.github.io/EgoREACH/assets/video/vla_microwave_standard.mp4",
+  "https://irvlutd.github.io/EgoREACH/assets/video/vla_microwave_distractors.mp4"
+ ],
+ "authors": "Jikai Wang, Tianrui Wang, Justin Yue, Bowen Wen, Ziqian Wang, Kuan Fang, Hang Qiu, Xiaochen Liu, Yu Xiang",
+ "summary": "Capturing diverse human manipulation skills in real-world environments is essential for advancing visual understanding and robot learning, yet obtaining accurate 3D motion annotations at scale remains challenging. We introduce EgoREACH, a large-scale egocentric dataset capturing workers performing their everyday jobs, combining diverse real-world manipulation activities with spatially consistent camera trajectories, 3D hand poses, and time-aligned atomic-action descriptions. To generate these annotations at scale, we develop StereoREACH, an automatic pipeline that integrates stereo geometry, camera tracking, and inertial measurements to reconstruct camera and hand motion in a shared, gravity-aligned metric coordinate frame. We validate annotation accuracy against an independent multi-camera reference and demonstrate the use of EgoREACH for downstream learning. Downstream experiments show that EgoREACH improves egocentric hand pose estimation and makes pretrained robot policies more robust to unseen distractors in simulation. EgoREACH contains 433 hours of calibrated stereo video spanning 49,967 episodes, 37 workplace types, and 8 domains. To support research on human activity understanding, robot learning, and world modeling, we release EgoREACH and StereoREACH at https://irvlutd.github.io/EgoREACH/."
+}

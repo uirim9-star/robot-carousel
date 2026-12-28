@@ -1,0 +1,44 @@
+{
+ "id": "2612.25287",
+ "title": "RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents",
+ "page": "https://ruabench.github.io/",
+ "meta": {
+  "topic": "벤치마크",
+  "where": "시뮬레이션"
+ },
+ "hook": [
+  "생각하다 물건 놓치는 로봇",
+  "28.86%에서 1.64%로"
+ ],
+ "clips": [
+  {
+   "video": "v1.mp4",
+   "start": 0,
+   "end": 7,
+   "speed": 1,
+   "label": "시뮬레이션"
+  },
+  {
+   "video": "v2.mp4",
+   "start": 0,
+   "end": 8.6,
+   "speed": 1,
+   "label": "시뮬레이션"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 82.8,
+   "end": 89.6,
+   "speed": 1,
+   "label": "시뮬레이션, 로봇 3종 비교"
+  }
+ ],
+ "caption_ig": "로봇이 생각하는 동안 세상을 멈춰 주면 성공률이 28.86%였어요. 시간이 실제처럼 흐르게 하자 1.64%로 떨어졌어요.\n\n컨베이어 위로 택배가 계속 지나가요. 로봇이 상자 하나를 옮기는 사이 다음 물건은 이미 자리를 떠나요. 지금까지 많은 시험은 AI가 답을 고민하는 동안 시뮬레이션을 멈춰 두었어요. 실제 공장에서는 그럴 수 없어요.\n\n방법: 연구진은 집, 물류 창고, 실험실에서 상황이 계속 변하는 과제 73개를 만들었어요. 그리고 AI가 생각한 시간만큼 시뮬레이션 시간도 흐르게 했어요. 시간이 멈춘 조건부터 실제 속도까지 네 단계로 같은 과제를 시험해요.\n\n결과(시뮬레이션, 과제 73개, 배치 15가지씩): 가장 점수가 높은 GPT-6.3 Astra의 성공률이 28.86%에서 1.64%로 떨어졌어요. 부분 점수는 46.59점에서 8.64점이 됐어요. AI 에이전트 7개 모두 부분 점수가 56.3% 이상 줄었어요. 실제 속도에서는 시연으로 따로 학습한 로봇 모델이 더 잘했어요.\n\n한계: 실제 로봇이 아닌 시뮬레이션 결과예요. AI는 생각과 동작을 번갈아 하는 방식으로만 시험했고, 생각 깊이는 낮은 설정이 기본이에요. Claude Opus 5.5는 사용량 제한 때문에 과제마다 배치 1가지로만 쟀어요.\n\n영상: 프로젝트 페이지의 시뮬레이션 과제 영상이에요. 특정 AI의 성공 장면이라고 표시된 영상은 아니에요.\n\n논문: RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents\n저자: Yixian Zhang, Peihong Wang, Shengbang Liu, Shengjie Ye, Xingyu Liu, Huanming Zhang 외 41명 (칭화대 등)\narXiv: https://arxiv.org/abs/2612.25287\n영상 출처: 프로젝트 페이지 https://ruabench.github.io/ (시뮬레이션 영상)\n\n#로봇 #로봇팔 #AI에이전트 #논문리뷰 #오늘의로봇",
+ "caption_threads": "AI가 생각하는 동안 시뮬레이션을 멈춰 주면 로봇 성공률이 28.86%였어요. 시간이 실제처럼 흐르게 하자 1.64%로 떨어졌어요.\n\n결과: 과제 73개에서 가장 점수가 높은 GPT-6.3 Astra의 숫자예요. AI 에이전트 7개 모두 부분 점수가 56.3% 이상 줄었어요.\n\n한계: 시뮬레이션 결과이고, 생각과 동작을 번갈아 하는 방식만 시험했어요.\n\n논문(칭화대 등): https://arxiv.org/abs/2612.25287",
+ "facts": [
+  {
+   "ko": "56.3%",
+   "quote": "mean subtask scores fall by 56.3% to 81.5% from"
+  }
+ ]
+}

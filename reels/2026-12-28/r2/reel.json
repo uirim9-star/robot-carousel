@@ -1,0 +1,48 @@
+{
+ "id": "2612.20995",
+ "title": "When Fine-Tuning Drifts: Mitigating Policy Drift with Base Action-Field Regularization",
+ "page": "https://bafr-robot.github.io/",
+ "meta": {
+  "topic": "파운데이션 모델",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "더 오래 배운 로봇이 실패",
+  "10번 중 6번 vs 0번"
+ ],
+ "clips": [
+  {
+   "video": "v2.mp4",
+   "start": 0,
+   "end": 8.5,
+   "speed": 1,
+   "label": "실제 로봇, 5천 번 학습"
+  },
+  {
+   "video": "v1.mp4",
+   "start": 0,
+   "end": 8.5,
+   "speed": 1,
+   "label": "실제 로봇, 2만 번 학습"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 0,
+   "end": 4.1,
+   "speed": 1,
+   "label": "시뮬레이션, 원본 2배속"
+  }
+ ],
+ "caption_ig": "상자 위치를 한 칸 옮겼더니 덜 배운 로봇은 10번 중 6번 집었고, 네 배 더 배운 로봇은 한 번도 못 집었어요.\n\n첫 장면은 5천 번 학습한 로봇, 두 번째 장면은 2만 번 학습한 로봇이에요. 상자를 시연 때보다 상자 하나 길이만큼 앞으로 옮겨 놓았어요. 오래 배운 쪽은 상자를 잡지 못해요. 적은 시연을 너무 오래 따라 하면 새 위치에 맞춰 움직이는 능력을 잃어요.\n\n방법: 연구진은 두 가지를 쟀어요. 하나는 시연과 얼마나 다른지, 다른 하나는 처음 받은 모델에서 얼마나 멀어졌는지예요. 둘 다 작은 모델을 고르는 방법과, 학습할 때 원래 모델의 동작에서 멀어지면 벌점을 주는 방법(BAFR)을 제안했어요.\n\n결과(실제 로봇, Franka FR3, 조건마다 10번): 상자 집기 시연 10개로 배운 뒤 위치를 옮긴 시험에서 5천 번 학습은 6번, 2만 번 학습은 0번 성공했어요. BAFR은 시뮬레이션(LIBERO-PRO)에서 시험했어요. 동작을 바꿔야 하는 과제의 성공률이 26.12%에서 42.12%로 올랐어요.\n\n한계: 실제 로봇 시험은 학습 횟수만 비교했고 BAFR을 쓰지 않았어요. 작업도 상자 집기 하나예요. BAFR의 성과는 시뮬레이션 결과이고, 동작을 바꿔야 하는 과제는 아직 절반 넘게 실패해요.\n\n영상: 프로젝트 페이지의 실제 로봇 영상 2개와 시뮬레이션 영상이에요. 시뮬레이션은 원본이 2배속이에요.\n\n논문: When Fine-Tuning Drifts: Mitigating Policy Drift with Base Action-Field Regularization\n저자: Wonjun Jo, Nam Hyeon-Woo, Yohan Park, Hyunwoo Ha, Tae-Hyun Oh (POSTECH, KAIST)\narXiv: https://arxiv.org/abs/2612.20995\n영상 출처: 프로젝트 페이지 https://bafr-robot.github.io/ (실제 로봇과 시뮬레이션 영상)\n\n#로봇 #로봇팔 #파운데이션모델 #논문리뷰 #오늘의로봇",
+ "caption_threads": "상자를 한 칸 옮겼더니 5천 번 학습한 로봇은 10번 중 6번 집었고, 2만 번 학습한 로봇은 한 번도 못 집었어요. 적은 시연을 오래 따라 하면 새 위치에 맞추는 능력을 잃어요.\n\n결과: 원래 모델에서 멀어지지 않게 학습하자 시뮬레이션에서 동작을 바꿔야 하는 과제 성공률이 26.12%에서 42.12%로 올랐어요.\n\n한계: 실제 로봇 시험은 학습 횟수만 비교했고 새 방법은 쓰지 않았어요.\n\n논문(POSTECH, KAIST): https://arxiv.org/abs/2612.20995",
+ "facts": [
+  {
+   "ko": "5천 번",
+   "quote": "for 5k and 20k steps"
+  },
+  {
+   "ko": "2만 번",
+   "quote": "for 5k and 20k steps"
+  }
+ ]
+}
