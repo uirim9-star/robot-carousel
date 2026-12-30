@@ -1,0 +1,24 @@
+{
+ "id": "2612.47051",
+ "title": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
+ "published": "Wed, 30 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://opendrivelab.com/SoftSkill"
+ ],
+ "videos": [
+  "https://ik.imagekit.io/ivdu2ebey/teaser.mp4",
+  "https://ik.imagekit.io/21nxc8f7p/video1.mp4",
+  "https://ik.imagekit.io/ou1nk9ekk/7.mp4",
+  "https://ik.imagekit.io/ou1nk9ekk/8.mp4",
+  "https://opendrivelab.com/SoftSkill/rinsing.mp4",
+  "https://ik.imagekit.io/ivdu2ebey/1.mp4?tr=vc-h264#t=1.55",
+  "https://ik.imagekit.io/ivdu2ebey/2.mp4?tr=vc-h264#t=1.55",
+  "https://ik.imagekit.io/ivdu2ebey/3.mp4?tr=vc-h264#t=1.55",
+  "https://ik.imagekit.io/ivdu2ebey/4.mp4?tr=vc-h264#t=1.55",
+  "https://ik.imagekit.io/ivdu2ebey/5.mp4?tr=vc-h264#t=1.55",
+  "https://ik.imagekit.io/ivdu2ebey/6.mp4?tr=vc-h264#t=1.55",
+  "https://ik.imagekit.io/21nxc8f7p/Supplementary%20Video%206.mp4"
+ ],
+ "authors": "Longyan Wu, Jieji Ren, Jun Jiang, Chenghang Jiang, Xinyu Yang, Junxi Zhou, Ziye Wang, Bangjun Wang, Ran Huang, Ningbin Zhang, Zhenjie Yang, Hongyang Li, Guoying Gu",
+ "summary": "Reliable dexterous manipulation remains challenging given mechanical complexity and the difficulty of learning to coordinate many degrees of freedom with limited demonstration coverage and costly real-world reinforcement learning. Inspired by the joint synergies and soft-tissue compliance of the human hand, we develop SoftSkill. A soft hand adaptively accommodates diverse geometries and contact conditions, enabling primitive-based multifinger control. A policy learned from demonstrations guides task execution, while stage-specific reinforcement learning refines critical contact motions. Primitive-based control required 72% fewer grasping demonstrations than joint-by-joint control. Following online adaptation, SoftSkill achieved 100% grasping success in the original environment (30/30) and six new environments (180/180), remaining robust to physical perturbations. Beyond grasping, SoftSkill reliably completed bookmark-aware page turning (30/30) and safely handled dynamic interactions with water during ingredient rinsing. Project resources are available at https://opendrivelab.com/SoftSkill."
+}

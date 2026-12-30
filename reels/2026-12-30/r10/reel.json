@@ -1,0 +1,32 @@
+{
+ "id": "2612.46308",
+ "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+ "page": "https://robota-ai.github.io/robota-pd/",
+ "meta": {
+  "topic": "AI 에이전트",
+  "where": "시뮬레이션"
+ },
+ "hook": [
+  "덜 생각하고 더 잘하는 로봇",
+  "13.3%에서 46.3%로"
+ ],
+ "clips": [
+  {
+   "video": "v0.mp4",
+   "start": 0,
+   "end": 16.3,
+   "speed": 1,
+   "label": "시뮬레이션"
+  },
+  {
+   "video": "v1.mp4",
+   "start": 64.5,
+   "end": 69,
+   "speed": 1,
+   "label": "시뮬레이션"
+  }
+ ],
+ "caption_ig": "로봇팔이 과자 상자 옆 그릇을 집어 접시에 올려요. 짧게 생각할 때의 성공률이 13.3%에서 46.3%로 올랐어요.\n\n언어 모델이 카메라 화면을 보고 매번 생각한 뒤 로봇팔을 움직여요. 오래 생각하면 잘하지만 느리고, 짧게 생각하게 하면 성공률이 크게 떨어져요. 마지막 장면은 같은 작업에서 생각한 양을 비교한 거예요.\n\n방법: 똑같은 모델 둘을 같은 장면에서 출발시켜요. 한쪽은 오래 생각하는 선생님, 다른 쪽은 짧게 생각하는 학생이에요. 학생은 선생님의 답을 베끼지 않아요. 선생님과 결과를 비교해 점수를 받고, 짧게 생각하고 성공하면 점수를 더 받아요.\n\n결과(LIBERO 시뮬레이션, 2,000번): 짧게 생각하는 조건에서 성공률이 13.3%에서 46.3%로 올랐고, 한 번에 생각하는 양은 2.5배 줄었어요. 처음 보는 두 팔 로봇 시험(RoboDojo, 328번)에서는 17.7%에서 29.3%가 됐어요.\n\n한계: 로봇 조작 결과는 전부 시뮬레이션이에요. 성공률이 아직 절반이 안 되고, 여러 단계를 거치는 긴 작업은 14.8%에 그쳤어요. 출발점인 기존 모델의 13.3%는 저자들이 직접 잰 값이고, 그 모델의 논문에는 21.9%로 나와 있어요.\n\n영상: 프로젝트 페이지의 시뮬레이션 영상이에요. 원본 속도 그대로예요.\n\n논문: Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation\n저자: Peiran Wu, Yunze Liu, Jing Wang, Haonan Ge, Yuchao Gu, Jin Cao 외 10명 (엔비디아)\narXiv: https://arxiv.org/abs/2612.46308\n영상 출처: 프로젝트 페이지 https://robota-ai.github.io/robota-pd/ (시뮬레이션 영상)\n\n#로봇 #로봇팔 #AI에이전트 #논문리뷰 #오늘의로봇",
+ "caption_threads": "로봇팔이 과자 상자 옆 그릇을 집어 접시에 올려요. 언어 모델이 짧게 생각하고도 성공하도록 학습했어요.\n\n결과: LIBERO 시뮬레이션 2,000번에서 짧게 생각할 때의 성공률이 13.3%에서 46.3%로 올랐고, 생각하는 양은 2.5배 줄었어요.\n\n한계: 조작 결과는 전부 시뮬레이션이고, 긴 작업 성공률은 14.8%에 그쳤어요.\n\n논문(엔비디아): https://arxiv.org/abs/2612.46308",
+ "facts": []
+}

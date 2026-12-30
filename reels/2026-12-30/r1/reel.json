@@ -1,0 +1,39 @@
+{
+ "id": "2612.47051",
+ "title": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
+ "page": "https://opendrivelab.com/SoftSkill",
+ "meta": {
+  "topic": "로봇 손",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "말랑한 손이 쌀을 씻어요",
+  "53.3%에서 93.3%로"
+ ],
+ "clips": [
+  {
+   "video": "v4.mp4",
+   "start": 0,
+   "end": 24,
+   "speed": 2,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v3.mp4",
+   "start": 0,
+   "end": 40,
+   "speed": 4,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v2.mp4",
+   "start": 0,
+   "end": 20,
+   "speed": 2,
+   "label": "실제 로봇"
+  }
+ ],
+ "caption_ig": "말랑한 로봇 손이 물속에서 쌀을 휘젓고 물을 따라내요. 시범만 보고 배웠을 땐 30번 중 16번 성공했는데, 직접 해 보며 더 배운 뒤엔 28번 성공했어요.\n\n쌀 씻기, 공책 넘기기, 물건 집기가 차례로 나와요. 쌀 씻기는 수도꼭지를 여닫고, 손가락으로 물살을 만들고, 그릇을 기울여 물만 버리는 긴 작업이에요. 한 단계만 어긋나도 실패해요.\n\n방법: 손가락은 공기를 넣으면 굽는 부드러운 재질이라 물건 모양에 맞춰 감겨요. 연구진은 손가락 관절을 하나씩 조종하지 않고, 미리 정한 손동작 묶음에서 고르게 했어요. 먼저 사람 시범으로 배우고, 접촉이 중요한 단계만 실제 로봇에서 강화학습(시행착오로 배우는 방법)으로 다듬었어요.\n\n결과(실제 로봇, 공기로 움직이는 다섯 손가락 손, 작업마다 30번): 쌀 씻기는 16번에서 28번, 공책 넘기기는 24번에서 30번, 물건 집기는 25번에서 30번 성공으로 늘었어요. 비교 대상은 시범만으로 학습한 π0.5예요. 처음 보는 환경 6곳에서는 추가 연습 뒤 180번 모두 집었어요.\n\n한계: 손안에서 물건을 돌리거나 고쳐 잡는 동작은 아직 못 해요. 실제 로봇으로 연습하는 동안 물건을 제자리에 돌려놓는 일도 사람이 해요. 새 환경마다 추가 연습이 필요했어요.\n\n영상: 프로젝트 페이지의 실제 로봇 영상이에요. 쌀 씻기와 물건 집기는 2배속, 공책 넘기기는 4배속으로 줄였어요.\n\n논문: Unlocking reliable dexterous manipulation from real-world online learning through a soft hand\n저자: Longyan Wu, Jieji Ren, Jun Jiang, Chenghang Jiang, Xinyu Yang, Junxi Zhou 외 7명 (상하이교통대, 상하이혁신연구원 등)\narXiv: https://arxiv.org/abs/2612.47051\n영상 출처: 프로젝트 페이지 https://opendrivelab.com/SoftSkill (실제 로봇 영상)\n\n#로봇 #로봇손 #강화학습 #논문리뷰 #오늘의로봇",
+ "caption_threads": "말랑한 로봇 손이 물속에서 쌀을 휘젓고 물을 따라내요. 손가락 관절을 하나씩 조종하지 않고, 미리 정한 손동작 묶음에서 골라 써요.\n\n결과: 실제 로봇 쌀 씻기 성공이 30번 중 16번에서 28번으로 늘었어요. 시범으로 배운 뒤 실제 로봇에서 더 연습한 결과예요.\n\n한계: 손안에서 물건을 돌리는 동작은 아직 못 하고, 연습 중 물건 정리는 사람이 해요.\n\n논문(상하이교통대): https://arxiv.org/abs/2612.47051",
+ "facts": []
+}

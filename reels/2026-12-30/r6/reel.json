@@ -1,0 +1,32 @@
+{
+ "id": "2612.46225",
+ "title": "ED-WAM: Execution-Aware Adaptive Denoising for World Action Models",
+ "page": "https://dammongao.github.io/ed-wam/",
+ "meta": {
+  "topic": "파운데이션 모델",
+  "where": "시뮬레이션"
+ },
+ "hook": [
+  "두 팔 로봇의 계산 시간",
+  "487.8→138.0ms"
+ ],
+ "clips": [
+  {
+   "video": "v1.mp4",
+   "start": 0,
+   "end": 32,
+   "speed": 2,
+   "label": "시뮬레이션"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 0,
+   "end": 6.6,
+   "speed": 1,
+   "label": "시뮬레이션"
+  }
+ ],
+ "caption_ig": "같은 로봇, 같은 작업인데 오른쪽이 먼저 끝나요. 동작을 계산하는 시간이 487.8ms에서 138.0ms로 줄었어요.\n\n왼쪽이 기존 방식 Fast-WAM, 오른쪽이 새 방식이에요. 두 팔로 블록을 넘겨받아 놓고, 수프 캔을 바구니에 담아요. 아래 막대는 동작을 한 번 정할 때마다 계산을 몇 번 반복했는지 보여 줘요. 왼쪽은 늘 같고, 오른쪽은 상황마다 달라요.\n\n방법: 이런 모델은 흐릿한 동작을 여러 번 다듬어 또렷하게 만들어요. 기존에는 쉬운 동작이든 어려운 동작이든 같은 횟수로 다듬었어요. 새 방식은 곧 실행할 동작이 더 변하지 않으면 일찍 멈춰요. 덜 다듬은 부분은 앞선 계산 기록으로 보정해요. 모델을 다시 학습하지 않아도 돼요.\n\n결과(시뮬레이션): RoboTwin 2.0에서는 계산이 3.5배 빨라졌고, 10,000번 시험한 성공률은 두 방식 모두 91.4%예요. LIBERO에서는 121.4ms에서 73.6ms로 줄었고, 성공률은 97.0%와 97.1%예요.\n\n한계: 성공률은 모두 시뮬레이션 값이에요. 실제 로봇은 과일을 냄비에 담는 시연을 방식마다 한 번씩만 보여 줬어요(49.5초와 32.9초). 보정 값은 시험 환경마다 따로 맞춰야 해요.\n\n영상: 프로젝트 페이지의 시뮬레이션 영상이에요. 블록 장면은 2배속으로 줄였어요.\n\n논문: ED-WAM: Execution-Aware Adaptive Denoising for World Action Models\n저자: Hongbo Gao, Sifan Zhou, Ao Li, Yicheng Tang, Yumeng Ji, Zefan Feng 외 5명 (UNIX AI, 하얼빈공대 등)\narXiv: https://arxiv.org/abs/2612.46225\n영상 출처: 프로젝트 페이지 https://dammongao.github.io/ed-wam/ (시뮬레이션 영상)\n\n#로봇 #로봇팔 #파운데이션모델 #논문리뷰 #오늘의로봇",
+ "caption_threads": "같은 로봇, 같은 작업인데 오른쪽이 먼저 끝나요. 곧 실행할 동작이 더 변하지 않으면 계산을 일찍 멈추는 방식이에요.\n\n결과: 시뮬레이션(RoboTwin 2.0)에서 계산 시간이 487.8ms에서 138.0ms로 줄었고, 성공률은 91.4%로 같았어요.\n\n한계: 성공률은 모두 시뮬레이션 값이고, 실제 로봇은 방식마다 시연 한 번씩만 보여 줬어요.\n\n논문(UNIX AI, 하얼빈공대): https://arxiv.org/abs/2612.46225",
+ "facts": []
+}

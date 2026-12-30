@@ -1,0 +1,53 @@
+{
+ "id": "2612.46728",
+ "title": "Interpretable and Efficient Equivariant State Representations for Locomotion Policies",
+ "page": "https://erffkoop.github.io",
+ "meta": {
+  "topic": "보행",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "다리 하나가 고장 난 로봇개",
+  "연습 안 한 쪽도 걸어요"
+ ],
+ "clips": [
+  {
+   "video": "v0.mp4",
+   "start": 97,
+   "end": 100.8,
+   "speed": 1,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 112,
+   "end": 116.8,
+   "speed": 1,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 164,
+   "end": 168.8,
+   "speed": 1,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 142,
+   "end": 145.6,
+   "speed": 1,
+   "label": "실제 로봇 (원본 4배속)"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 118,
+   "end": 121.6,
+   "speed": 1,
+   "label": "실제 로봇 (원본 4배속)"
+  }
+ ],
+ "caption_ig": "뒷다리 하나가 고장 난 로봇개가 돌밭과 계단을 지나가요. 왼쪽 다리 고장만 연습했는데, 오른쪽 다리가 고장 나도 걸었어요.\n\n화면 왼쪽 아래에 RL이라고 나오면 왼쪽 뒷다리, RR이라고 나오면 오른쪽 뒷다리를 쓰지 못하는 상황이에요. 보통은 고장 난 다리가 바뀌면 처음 겪는 문제라서 따로 연습해야 해요.\n\n방법: 로봇개의 몸은 좌우가 대칭이에요. 연구진은 이 대칭을 신경망 구조에 넣어서, 왼쪽에서 배운 것이 거울처럼 오른쪽에도 적용되게 했어요. 여기에 다음 상태를 예측하는 간단한 계산 모델(쿠프만 모델)을 학습 중에만 도우미로 써서 학습 시간을 줄였어요.\n\n결과(실제 로봇, Unitree Go2, 계단 지형에서 방법마다 1번 주행): 왼쪽 뒷다리 고장은 초속 0.21m, 오른쪽 뒷다리 고장은 초속 0.22m로 거의 같았어요. 돌밭도 넘어지지 않고 지났어요. 시뮬레이션의 두 발 서기 작업에서는 비교 방법보다 학습 시간이 약 11% 짧았어요.\n\n한계: 실제 로봇 시험은 방법마다 한 번이고 사람이 조종기로 방향을 줬어요. 대칭만 넣은 기존 방법(PPOeqic)도 실제 로봇에서는 비슷하게 걸었어요. 예측 모델보다 대칭 구조의 효과가 더 컸다고 저자들이 밝혔어요.\n\n영상: 프로젝트 페이지의 실제 로봇 영상이에요. 4배속 표시가 있는 장면은 원본이 이미 빨라요.\n\n논문: Interpretable and Efficient Equivariant State Representations for Locomotion Policies\n저자: Evelyn D'Elia, Luc Brogat-Motte, Edoardo Caldarelli, Giulio Turrisi, Claudio Semini, Lorenzo Rosasco (이탈리아기술연구원 등)\narXiv: https://arxiv.org/abs/2612.46728\n영상 출처: 프로젝트 페이지 https://erffkoop.github.io (실제 로봇 영상)\n\n#로봇 #로봇개 #강화학습 #논문리뷰 #오늘의로봇",
+ "caption_threads": "뒷다리 하나가 고장 난 로봇개가 돌밭과 계단을 지나가요. 몸의 좌우 대칭을 신경망에 넣어서, 왼쪽 고장만 연습하고도 오른쪽 고장에 대응해요.\n\n결과: 실제 Go2 로봇이 계단 지형에서 왼쪽 고장은 초속 0.21m, 오른쪽 고장은 초속 0.22m로 걸었어요.\n\n한계: 실제 시험은 방법마다 한 번뿐이고, 대칭만 넣은 기존 방법도 비슷하게 걸었어요.\n\n논문(이탈리아기술연구원): https://arxiv.org/abs/2612.46728",
+ "facts": []
+}

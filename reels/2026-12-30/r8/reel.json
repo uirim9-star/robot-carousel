@@ -1,0 +1,55 @@
+{
+ "id": "2612.15352",
+ "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+ "page": "https://www.robot-daily-exam.com",
+ "meta": {
+  "topic": "AI 에이전트",
+  "where": "시뮬레이션"
+ },
+ "hook": [
+  "로봇이 열흘 출근하면",
+  "최고 점수가 31.7%"
+ ],
+ "clips": [
+  {
+   "video": "v2.mp4",
+   "start": 0,
+   "end": 4.5,
+   "speed": 1,
+   "label": "시뮬레이션"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 0,
+   "end": 4.5,
+   "speed": 1,
+   "label": "시뮬레이션"
+  },
+  {
+   "video": "v4.mp4",
+   "start": 0,
+   "end": 4.5,
+   "speed": 1,
+   "label": "시뮬레이션"
+  },
+  {
+   "video": "v3.mp4",
+   "start": 0,
+   "end": 4.5,
+   "speed": 1,
+   "label": "시뮬레이션"
+  }
+ ],
+ "caption_ig": "가상의 집과 병원, 식당에 로봇을 10일 동안 출근시켰어요. 언어 모델이 관절까지 직접 움직이게 했더니 최고 점수가 31.7%였어요.\n\n여러 로봇이 식탁에서 약병을 다루는 장면이에요. 이 시험에서는 아침에 물건을 떨어뜨리면 그날 내내 떨어진 채로 남아요. 직장 규칙도 미리 다 알려 주지 않아서, 로봇이 가상 직원의 불평을 듣고 알아내야 해요.\n\n방법: 집, 사무실, 병원, 도서관, 식당, 마트에서 하루에 일 10개를 줘요. 장면은 매일 아침 처음으로 돌아가지만, 로봇이 써 둔 메모와 직접 짠 제어 코드는 다음 날로 이어져요. 스스로 나아지는지 보려는 거예요. 점수는 대화가 아니라 물건의 실제 위치로 매겨요.\n\n결과(MuJoCo 시뮬레이션, 바퀴 달린 두 팔 로봇 Galaxea R1 Pro, 언어 모델 8개): 모터를 직접 조종할 때 GPT-6.2 Astra가 31.7%, GPT-6.2 Sol이 31.5%였어요. 나머지 6개는 0.3~6.6%였어요. 상위 5개 모델은 후반 5일 점수가 1.9~6.1%포인트 올랐어요.\n\n한계: 전부 시뮬레이션이고 실제 로봇 평가는 다음 과제로 남겼어요. 점수는 R1 Pro 하나로만 쟀고, 영상 속 다른 로봇은 연결만 지원해요. 로봇 작업에 맞춘 도구 없이 범용 코딩 도구로 시험한 점수예요.\n\n영상: 프로젝트 페이지의 시뮬레이션 영상이에요. 원본 속도 그대로예요.\n\n논문: Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work\n저자: Jiaji Deng, Hao Chen, Yue Wu, Zhaoyang Liu, Bolin Ding (알리바바, 텐센트 등)\narXiv: https://arxiv.org/abs/2612.15352\n영상 출처: 프로젝트 페이지 https://www.robot-daily-exam.com (시뮬레이션 영상)\n\n#로봇 #휴머노이드 #AI에이전트 #논문리뷰 #오늘의로봇",
+ "caption_threads": "가상의 집과 병원, 식당에 로봇을 10일 동안 출근시켰어요. 로봇이 써 둔 메모와 코드는 다음 날로 이어져요.\n\n결과: MuJoCo 시뮬레이션에서 언어 모델이 모터를 직접 조종하면 최고 점수가 31.7%였어요. 8개 중 6개는 0.3~6.6%에 그쳤어요.\n\n한계: 전부 시뮬레이션이고, 점수는 두 팔 로봇 R1 Pro 하나로만 쟀어요.\n\n논문(알리바바, 텐센트): https://arxiv.org/abs/2612.15352",
+ "facts": [
+  {
+   "ko": "8개",
+   "quote": "We evaluate eight MLLMs"
+  },
+  {
+   "ko": "6개",
+   "quote": "substantially outperform all other models"
+  }
+ ]
+}

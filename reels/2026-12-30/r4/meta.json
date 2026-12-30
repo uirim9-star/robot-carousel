@@ -1,0 +1,18 @@
+{
+ "id": "2612.46047",
+ "title": "TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation",
+ "published": "Wed, 30 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://zhushil.github.io/tcrarm/"
+ ],
+ "videos": [
+  "https://zhushil.github.io/tcrarm/media/videos/01_insert_optical_module.mp4",
+  "https://zhushil.github.io/tcrarm/media/videos/02_install_pipette_tip.mp4",
+  "https://zhushil.github.io/tcrarm/media/videos/03_insert_test_tube.mp4",
+  "https://zhushil.github.io/tcrarm/media/videos/04_wipe_plate.mp4",
+  "https://zhushil.github.io/tcrarm/media/videos/05_cap_pen.mp4",
+  "https://zhushil.github.io/tcrarm/media/videos/06_screw_light_bulb.mp4"
+ ],
+ "authors": "Shilin Zhu, Xincheng Yang, Haonan Jiang, Hang Sheng, Jingyi Wu, Boyan Li, Qingdong Xu, Chengpeng Quan, Zhengxue Cheng, Daolin Ma",
+ "summary": "Contact-rich robotic manipulation depends on touch to resolve contact states that vision alone may fail to reveal. Yet tactile information should not influence control uniformly. Persistent tactile context can represent contact state and interaction progress, whereas tactile-driven local action refinement should be applied selectively. We present TCR-ARM, a vision-language-action policy that realizes this distinction through two tactile interfaces derived from a shared encoder. Compact tactile representations support future latent prediction and provide persistent VLM context for action generation, while spatially dense tactile features adaptively update wrist visual tokens through a learned gate to support local action refinement. Training with both routes always enabled does not explicitly train context to support control without refinement. We therefore introduce route-aware tactile pretraining (RAT), which samples no-tactile, context-only, and full-tactile routes to train tactile context representations with and without tactile-driven action refinement, retaining context whenever refinement is enabled. After pretraining on 1,500 hours of tactile manipulation data and post-training with 100 demonstrations per task, TCR-ARM achieves 70.3% average success across six real-world contact-rich robotic manipulation tasks, outperforming the strongest evaluated baseline by 15.9 percentage points. RAT further improves average success by 10.9 percentage points over full-tactile-only training."
+}

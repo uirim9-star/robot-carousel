@@ -1,0 +1,37 @@
+{
+ "id": "2612.25718",
+ "title": "DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design",
+ "page": "https://ru-arcl.github.io/DesignAgent/",
+ "meta": {
+  "topic": "로봇 설계",
+  "where": "시뮬레이션"
+ },
+ "hook": [
+  "AI가 지형마다 로봇을 설계",
+  "보상 5.70에서 6.12로"
+ ],
+ "clips": [
+  {
+   "video": "v2.mp4",
+   "start": 0,
+   "end": 9.4,
+   "speed": 1,
+   "label": "시뮬레이션"
+  },
+  {
+   "video": "v1.mp4",
+   "start": 0,
+   "end": 9.4,
+   "speed": 1,
+   "label": "시뮬레이션"
+  }
+ ],
+ "caption_ig": "자갈밭, 좁은 다리, 빙판마다 다르게 생긴 로봇이 기어가요. 몸 모양을 설계한 건 AI예요. 평지에서 최고 점수가 5.70에서 6.12로 올랐어요.\n\n지형 12가지에서 가장 좋은 점수를 받은 설계들이에요. 로봇의 다리 수나 관절 배치는 조합이 너무 많고, 하나를 시험할 때마다 시뮬레이션을 돌려야 해서 시간이 오래 걸려요.\n\n방법: 언어 모델이 부품을 하나하나 고르지 않아요. «이런 다리가 유리할 것 같다»는 가설을 세우고, 새로 만들기, 다듬기, 섞기 중 하나를 골라요. 실제 조립 규칙을 지키는 설계는 전용 도구가 만들고, 시뮬레이터가 점수를 매겨요. 그 점수를 보고 다음 가설을 세워요.\n\n결과(시뮬레이션, 평지, 설계당 평가 500번 한도): 가장 좋은 설계의 보상은 6.12로, 비교 방법 중 가장 높은 GLSO의 5.70보다 높아요. 사전 준비 시간까지 더하면 GLSO보다 약 18배 빨라요. 보상은 로봇이 얼마나 잘 나아가는지를 매긴 점수예요.\n\n한계: 전부 시뮬레이션이고 실제로 만들어 본 로봇은 없어요. 점수는 다섯 번 돌려 가장 좋았던 값이에요. 어떤 언어 모델이 가장 잘하는지는 지형마다 달랐어요.\n\n영상: 프로젝트 페이지의 시뮬레이션 영상이에요. 원본 속도 그대로예요.\n\n논문: DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design\n저자: Litao Liu, Pengfei Yi, Enze Yuan, Zilin Yuan, Haoran Du, Ishaan Myrie 외 4명 (럿거스대)\narXiv: https://arxiv.org/abs/2612.25718\n영상 출처: 프로젝트 페이지 https://ru-arcl.github.io/DesignAgent/ (시뮬레이션 영상)\n\n#로봇 #로봇설계 #AI에이전트 #논문리뷰 #오늘의로봇",
+ "caption_threads": "자갈밭, 좁은 다리, 빙판마다 다르게 생긴 로봇이 기어가요. 몸 모양을 설계한 건 AI예요. 언어 모델이 가설을 세우고, 전용 도구가 조립 규칙에 맞는 설계를 만들어요.\n\n결과: 시뮬레이션 평지에서 최고 보상이 6.12예요. 비교 방법 중 가장 높은 값은 5.70이었어요.\n\n한계: 전부 시뮬레이션이고, 다섯 번 중 가장 좋은 값이에요.\n\n논문(럿거스대): https://arxiv.org/abs/2612.25718",
+ "facts": [
+  {
+   "ko": "12가지",
+   "quote": "Best reward on twelve terrains"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "2612.46047",
+ "title": "TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation",
+ "page": "https://zhushil.github.io/tcrarm/",
+ "meta": {
+  "topic": "파운데이션 모델",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "촉각으로 전구를 끼우는 로봇",
+  "54.4%에서 70.3%로"
+ ],
+ "clips": [
+  {
+   "video": "v4.mp4",
+   "start": 0,
+   "end": 9.6,
+   "speed": 1,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v5.mp4",
+   "start": 0,
+   "end": 19.8,
+   "speed": 2,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v2.mp4",
+   "start": 0,
+   "end": 10,
+   "speed": 1,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 0,
+   "end": 11.6,
+   "speed": 2,
+   "label": "실제 로봇"
+  }
+ ],
+ "caption_ig": "로봇이 펜 뚜껑을 닫고, 전구를 돌려 끼워 불을 켜요. 손끝 촉각을 쓰는 방식을 바꾸자 평균 성공률이 54.4%에서 70.3%로 올랐어요.\n\n펜 뚜껑, 전구, 시험관, 광통신 부품 순서로 끼우는 장면이에요. 이런 작업은 카메라로는 제대로 들어갔는지, 모서리에 걸렸는지 구분하기 어려워요. 손끝에 닿는 느낌이 필요해요.\n\n방법: 연구진은 촉각을 두 갈래로 나눴어요. 하나는 지금 닿아 있는지, 얼마나 진행됐는지를 항상 알려 줘요. 다른 하나는 필요한 순간에만 손목 카메라 정보에 섞여 동작을 미세하게 고쳐요. 촉각을 끄거나 일부만 켠 상태를 섞어 1,500시간 분량의 데이터로 미리 학습했어요.\n\n결과(실제 로봇, Flexiv Rizon4 팔, 작업 6개를 20번씩 3회 반복): 평균 성공률은 70.3%로, 비교 모델 중 가장 높은 Dream-Tac의 54.4%보다 높아요. 전구 끼우기는 70.0%, 시험관 꽂기는 98.3%예요.\n\n한계: 작업에 따라 차이가 커요. 피펫 팁 끼우기는 43.3%에 그쳤어요. 따로 배우지 않은 종이컵 옮기기는 40%였어요. 작업마다 시범 100개가 필요하고, 논문에 한계를 정리한 항목은 없어요.\n\n영상: 프로젝트 페이지의 실제 로봇 영상이에요. 전구와 광통신 부품 장면은 2배속으로 줄였어요.\n\n논문: TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation\n저자: Shilin Zhu, Xincheng Yang, Haonan Jiang, Hang Sheng, Jingyi Wu, Boyan Li 외 4명 (상하이교통대, Xense Robotics 등)\narXiv: https://arxiv.org/abs/2612.46047\n영상 출처: 프로젝트 페이지 https://zhushil.github.io/tcrarm/ (실제 로봇 영상)\n\n#로봇 #촉각 #파운데이션모델 #논문리뷰 #오늘의로봇",
+ "caption_threads": "로봇이 펜 뚜껑을 닫고, 전구를 돌려 끼워 불을 켜요. 손끝 촉각을 항상 참고하되, 동작을 고치는 데는 필요한 순간에만 써요.\n\n결과: 실제 로봇 작업 6개의 평균 성공률이 70.3%예요. 비교 모델 중 가장 높은 값은 54.4%였어요.\n\n한계: 피펫 팁 끼우기는 43.3%에 그쳤고, 작업마다 시범 100개가 필요해요.\n\n논문(상하이교통대, Xense Robotics): https://arxiv.org/abs/2612.46047",
+ "facts": [
+  {
+   "ko": "6개",
+   "quote": "six contact-rich real-world manipulation tasks"
+  }
+ ]
+}
