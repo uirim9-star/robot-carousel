@@ -1,0 +1,39 @@
+{
+ "id": "2612.40507",
+ "title": "SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements",
+ "page": "https://haochengwang23.github.io/SkydivetoLab/",
+ "meta": {
+  "topic": "실험실 로봇",
+  "where": "시뮬레이션"
+ },
+ "hook": [
+  "버튼 눌러 시험관 옮기는 AI",
+  "18번 중 10번에서 17번"
+ ],
+ "clips": [
+  {
+   "video": "v1.mp4",
+   "start": 0,
+   "end": 13,
+   "speed": 1,
+   "label": "시뮬레이션"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 0,
+   "end": 13.6,
+   "speed": 1,
+   "label": "시뮬레이션, 2배속"
+  },
+  {
+   "video": "v2.mp4",
+   "start": 0,
+   "end": 16.6,
+   "speed": 1,
+   "label": "시뮬레이션"
+  }
+ ],
+ "caption_ig": "AI가 화면 속 버튼을 눌러 가상 실험실 로봇으로 시험관을 옮겨요. 누를 위치를 좌표로 찍게 하면 18번 중 10번 성공했는데, 버튼에 적힌 글자로 고르게 하니 17번 성공했어요.\n\n시험관 옮기기, 뚜껑 열기, 피펫으로 액체 옮기기가 차례로 나와요. 영상은 Skydive라는 AI의 시연이고, 아래 숫자는 다른 AI 아홉 개를 비교한 결과예요.\n\n방법: 연구진은 AI가 사람처럼 화면만 보고 로봇과 실험 장비를 다루는 시험을 만들었어요. AI는 매번 누를 버튼의 글자와 클릭할 좌표를 함께 답해요. 같은 AI를 좌표로 움직였을 때와 글자로 움직였을 때를 나란히 비교해서, 판단이 틀렸는지 클릭이 빗나갔는지를 가려냈어요.\n\n결과(시뮬레이션, 두 팔 실험실 로봇, AI 아홉 개가 2번씩 모두 18번): 시험관 옮기기는 좌표로 10번, 글자로 17번 성공했어요. 뚜껑 열기는 목표만 알려 주면 두 방식 모두 한 번도 못 했어요. 순서를 적어 주자 좌표로 10번, 글자로 16번 성공했어요. 일부 AI는 버튼은 맞게 골랐지만 좌표 단위를 다르게 써서 엉뚱한 곳을 눌렀어요.\n\n한계: 모두 시뮬레이션이에요. AI마다 작업당 2번씩만 시험해서, 어느 AI가 더 나은지 순위를 매기기에는 부족해요.\n\n영상: 프로젝트 페이지의 시뮬레이션 영상이에요. AI가 생각하는 시간은 빠져 있고 로봇이 움직이는 부분만 이어 붙인 원본이에요. 뚜껑 열기는 원본이 2배속이에요.\n\n논문: SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements\n저자: Haocheng Wang, Sha Zhang, Youquan Liu, Ben Fei, Runnan Chen (상하이혁신연구원, 홍콩중문대, 푸단대)\narXiv: https://arxiv.org/abs/2612.40507\n영상 출처: 프로젝트 페이지 https://haochengwang23.github.io/SkydivetoLab/ (시뮬레이션 영상)\n\n#로봇 #실험실자동화 #AI에이전트 #논문리뷰 #오늘의로봇",
+ "caption_threads": "AI가 화면 속 버튼을 눌러 가상 실험실 로봇으로 시험관을 옮겨요. 영상은 Skydive라는 AI의 시연이에요.\n\n결과: 다른 AI 아홉 개로 18번 비교했더니, 좌표를 찍게 하면 10번, 버튼 글자로 고르게 하면 17번 성공했어요. 일부 AI가 좌표 단위를 다르게 썼기 때문이에요.\n\n한계: 시뮬레이션이고 AI마다 작업당 2번씩만 시험해서 순위를 매기기엔 부족해요.\n\n논문(상하이혁신연구원 등): https://arxiv.org/abs/2612.40507",
+ "facts": []
+}

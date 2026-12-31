@@ -1,0 +1,24 @@
+{
+ "id": "2612.47421",
+ "title": "When the Ground Gives Way: Closed-Loop Foothold Planning with Predicted Foot Placement and Contact-Guided Recovery",
+ "published": "Thu, 31 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://capability-aware.github.io/when-the-ground-gives-way/"
+ ],
+ "videos": [
+  "https://capability-aware.github.io/assets/videos/paper4/nav2-s-h0.mp4?v=796b0fd07e",
+  "https://capability-aware.github.io/assets/videos/paper4/compact/nav-s.mp4?v=796b0fd07e",
+  "https://capability-aware.github.io/assets/videos/paper4/compact/nav-b2.mp4?v=796b0fd07e",
+  "https://capability-aware.github.io/assets/videos/paper4/compact/nav2-s.mp4?v=796b0fd07e",
+  "https://capability-aware.github.io/assets/videos/paper4/compact/nav2-b2.mp4?v=796b0fd07e",
+  "https://capability-aware.github.io/assets/videos/paper4/compact/nav3-s.mp4?v=796b0fd07e",
+  "https://capability-aware.github.io/assets/videos/paper4/compact/nav3-b2.mp4?v=796b0fd07e",
+  "https://capability-aware.github.io/assets/videos/paper4/compact/forward.mp4?v=web1",
+  "https://capability-aware.github.io/assets/videos/paper4/compact/reverse.mp4?v=web1",
+  "https://capability-aware.github.io/when-the-ground-gives-way/comparison/media/nav2_S_B1_C1.mp4",
+  "https://capability-aware.github.io/when-the-ground-gives-way/comparison/media/nav_S.mp4",
+  "https://capability-aware.github.io/when-the-ground-gives-way/comparison/media/nav_S_B1_C1.mp4"
+ ],
+ "authors": "Hao Zhang, Yuping Yan, Yitian Hong, Luying Feng, Tianhong Wang, Fengqi Dai, Wei Chen, Yaochu Jin",
+ "summary": "A foothold that appears stable may sink or slide only when a legged robot transfers weight onto it. The robot may remain upright yet be unable to take another step. How can it withdraw the affected foot, restore support, and continue toward its original goal? We present a closed-loop foothold planner that uses the same fixed foothold-tracking controller for forward steps and recovery. The planner combines terrain geometry from depth images with recent motion and contact history. For each candidate step, it predicts foot placement, body motion, and the likelihood of landing near the target and sustaining load there. It uses these predictions to select a leg and a foothold while checking whether another leg can follow. Even after touchdown, the planner can revise its choice of foothold. If contact feedback indicates that the ground is giving way, it interrupts the step and plans a return to a reachable site where the same foot previously bore weight. It verifies stable support before resuming forward planning. We evaluated the planner on a simulated quadruped across three mixed-terrain layouts combining uneven stairs, transitions between single and paired beams, and irregularly spaced stepping stones. With mid-step recovery enabled, the robot regained support and completed a step with another leg after each of eight withdrawals. It reached its goal on all six routes with yielding footholds, compared with only one of six when recovery was delayed until the step ended."
+}

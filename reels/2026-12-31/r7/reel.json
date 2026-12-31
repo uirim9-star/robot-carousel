@@ -1,0 +1,45 @@
+{
+ "id": "2612.48236",
+ "title": "Multirate Observer-Based Transverse Feedback Linearization for Quadrotor Path Following",
+ "page": "https://gradslab.github.io/multirate-tfl/",
+ "meta": {
+  "topic": "드론",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "40g 드론이 원을 그려요",
+  "4번 중 0번에서 4번"
+ ],
+ "clips": [
+  {
+   "video": "v0.mp4",
+   "start": 0,
+   "end": 20,
+   "speed": 1,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v7.mp4",
+   "start": 0,
+   "end": 14,
+   "speed": 1,
+   "label": "시뮬레이션"
+  }
+ ],
+ "caption_ig": "손바닥만 한 40g 드론이 공중에 원을 그려요. 반응을 빠르게 맞춘 설정에서 기존 방식은 4번 모두 중간에 멈췄는데, 위치를 예측하는 방식은 4번 모두 끝까지 날았어요.\n\n첫 화면 왼쪽이 새 방식, 오른쪽이 기존 방식이에요. 오른쪽은 흔들림이 커져서 3.2초 만에 안전 제어로 넘어가요. 두 번째는 위아래로 물결치는 원을 도는 시뮬레이션이에요.\n\n방법: 드론은 자기 위치를 1초에 약 43번 받지만, 모터 명령은 250번 계산해요. 기존 방식은 새 위치가 올 때까지 옛날 값을 그대로 써요. 이 방식은 그 사이의 위치와 속도를 1초에 1,000번 예측해 빈틈을 메워요. 계산은 모두 드론 안에서 해요.\n\n결과(실제 로봇, Crazyflie 2.1 Brushless, 빠른 설정에서 방식마다 4번): 예측 방식은 4번 모두 끝냈고 경로에서 벗어난 정도는 3.8mm에서 4.7mm였어요. 기존 방식은 4번 모두 끝내지 못했어요.\n\n한계: 조건마다 1번이나 2번만 날렸어요. 반응을 보통으로 맞춘 설정에서는 기존 방식의 오차가 비슷하거나 더 작았어요. 위치는 방에 설치한 장비로 쟀고, 드론에 단 카메라로 나는 실험은 아직 하지 않았어요.\n\n영상: 프로젝트 페이지의 영상이에요. 첫 장면은 실제 드론, 두 번째는 시뮬레이션이고 둘 다 원래 속도예요.\n\n논문: Multirate Observer-Based Transverse Feedback Linearization for Quadrotor Path Following\n저자: Maryam Mahmood, Adeel Akhtar, Usman Ali (파키스탄 국립과학기술대, 뉴저지공대, 드몽포르대)\narXiv: https://arxiv.org/abs/2612.48236\n영상 출처: 프로젝트 페이지 https://gradslab.github.io/multirate-tfl/ (실제 로봇과 시뮬레이션 영상)\n\n#로봇 #드론 #제어 #논문리뷰 #오늘의로봇",
+ "caption_threads": "40g 드론이 공중에 원을 그려요. 위치 정보가 띄엄띄엄 들어오는 사이를 예측으로 메워요.\n\n결과: 실제 드론을 빠른 설정으로 날렸을 때 기존 방식은 4번 모두 중간에 멈췄고, 예측 방식은 4번 모두 끝까지 날았어요.\n\n한계: 조건마다 1번이나 2번만 날렸어요. 보통 설정에서는 기존 방식의 오차가 비슷하거나 더 작았어요.\n\n논문(파키스탄 국립과학기술대 등): https://arxiv.org/abs/2612.48236",
+ "facts": [
+  {
+   "ko": "위치 약 43번, 1초에 1,000번, 250번",
+   "quote": "positions 43 Hz, observer 1 kHz, TFL 250 Hz"
+  },
+  {
+   "ko": "3.2초",
+   "quote": "0/2 (3.1, 3.2 s)"
+  },
+  {
+   "ko": "3.8mm에서 4.7mm",
+   "quote": "RMS path errors of 3.8 – 4.7 mm"
+  }
+ ]
+}

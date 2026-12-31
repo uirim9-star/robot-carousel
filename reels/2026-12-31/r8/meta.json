@@ -1,0 +1,24 @@
+{
+ "id": "2612.48879",
+ "title": "HE-FastSAC: Heterogeneous Training Objectives for Massively Parallel Off-Policy Reinforcement Learning",
+ "published": "Thu, 31 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://thomasbi.me/hefastsac"
+ ],
+ "videos": [
+  "https://thomasbi.me/hefastsac/static/tasks/g1joy.mp4",
+  "https://thomasbi.me/hefastsac/static/tasks/cheetah.mp4",
+  "https://thomasbi.me/hefastsac/static/tasks/peg.mp4",
+  "https://thomasbi.me/hefastsac/static/tasks/balance.mp4",
+  "https://thomasbi.me/hefastsac/static/tasks/humanoid.mp4",
+  "https://thomasbi.me/hefastsac/static/tasks/basketball.mp4",
+  "https://thomasbi.me/hefastsac/static/tasks/anymal.mp4",
+  "https://thomasbi.me/hefastsac/static/tasks/walker.mp4",
+  "https://thomasbi.me/hefastsac/static/tasks/cartpole.mp4",
+  "https://thomasbi.me/hefastsac/static/tasks/h1rough.mp4",
+  "https://thomasbi.me/hefastsac/static/tasks/hurdle.mp4",
+  "https://thomasbi.me/hefastsac/static/tasks/finger.mp4"
+ ],
+ "authors": "Thomas Bi, Carmelo Sferrazza, Raffaello D'Andrea",
+ "summary": "Off-policy reinforcement learning has recently emerged as an alternative to on-policy methods on massively parallel simulators, since reusing replay-buffer data improves sample efficiency. Current recipes in this regime optimize actor and critic under a single training objective, whose hyperparameters are tuned per task or per benchmark suite. In this paper, we present HE-FastSAC, which instead trains a population of policies under heterogeneous training objectives in a single run, with minimal overhead. To this end, we partition the parallel environments into groups, each with its own target entropy and discount factor. The groups share a single actor and critic conditioned on the two values, and each group is trained on the data collected by all groups. When evaluated on 56 continuous-control tasks from four benchmark suites, HE-FastSAC outperforms strong off-policy baselines in sample efficiency and final score, with one fixed hyperparameter set and the same group's policy deployed on every task. Ablations show that a group benefits both from the data collected by groups with other training objectives and from sharing the networks with them. Project page: https://thomasbi.me/hefastsac"
+}

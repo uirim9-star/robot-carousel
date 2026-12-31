@@ -1,0 +1,14 @@
+{
+ "id": "2612.47689",
+ "title": "Honeybee-Inspired Delayed-Credit Recruitment for High-DOF Robotic Manipulation in Confined Spaces",
+ "published": "Thu, 31 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://robotzld-lab.github.io/HoneyBee_Tree"
+ ],
+ "videos": [
+  "https://robotzld-lab.github.io/HoneyBee_Tree/assets/foraging/r1pro-transfer.mp4",
+  "https://robotzld-lab.github.io/HoneyBee_Tree/assets/recordings/hbt-project-video.mp4?v=delayed-credit"
+ ],
+ "authors": "Liding Zhang, Yijia Chen, Teng Sun, Fan Wu, Zhenshan Bing, Jian Huang, Zhonghua Miao, Alois Knoll",
+ "summary": "Honeybee colonies continually explore multiple patches across a wide area while recruiting foragers to specific, nectar-rich sites. In continuous, high-dimensional configuration spaces, the randomness of sampling-based motion planning can leave critical regions such as narrow passages underexplored. Honeybee recruitment suggests a way to direct more samples to these regions while continuing to explore the wider space. In this article, we propose Honeybee Tree (HBT*), a motion planner that, inspired by how honeybees recruit foragers, allocates samples to regions using feedback from the search. Employed bees test alternative region centers, and onlookers allocate samples based on shared estimates of regional quality. Moreover, HBT* uses delayed credit assignment to update these estimates when samples from earlier batches extend reachability or reduce path cost. HBT* also attempts to connect the start and goal trees within a time limit. A successful connection supplies the initial upper bound on path cost for informed sampling. These mechanisms aim to accelerate the search for feasible paths and improve path quality under a fixed time limit. A series of simulations and real-world experiments showed that, in terms of median initial solution time and cost, HBT* outperforms existing single-query, sampling-based planners for problems in $\\mathbb{R}^{4}$ to $\\mathbb{R}^{32}$ and achieves high planning success rates across three real-world robotic manipulation tasks. A website showcasing our method and experimental results is available at: https://robotzld-lab.github.io/HoneyBee_Tree"
+}

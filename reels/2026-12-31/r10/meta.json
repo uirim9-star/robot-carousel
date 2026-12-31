@@ -1,0 +1,16 @@
+{
+ "id": "2612.40507",
+ "title": "SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements",
+ "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+ "pages": [
+  "https://haochengwang23.github.io/SkydivetoLab/"
+ ],
+ "videos": [
+  "https://haochengwang23.github.io/SkydivetoLab/media/cap-removal-motion-preview.mp4",
+  "https://haochengwang23.github.io/SkydivetoLab/media/tube-transfer-preview.mp4",
+  "https://haochengwang23.github.io/SkydivetoLab/media/dual-arm-pipetting-preview.mp4",
+  "https://haochengwang23.github.io/SkydivetoLab/media/thermal-cycler-preview.mp4"
+ ],
+ "authors": "Haocheng Wang, Sha Zhang, Youquan Liu, Ben Fei, Runnan Chen",
+ "summary": "A laboratory robot can leave a tube in its rack because a screen agent missed a button or because the agent tried to grasp the tube too soon. A task score alone cannot distinguish these failures. We present SkydivetoLab, an open platform that links each screen action to the operation it triggered and the resulting motion or measurement. The main comparison covers 200 trials with ten screen agents on four robot tasks and four scientific software tasks in simulation. Nine agents reported both a button label and a click location. Across 18 paired trials, activating the named button instead of clicking the reported location increased successful tube transfers from 10 to 17. In cap removal, neither method succeeded when the agents received only the goal. With written steps, the agents removed 10 of 18 caps by click and 16 of 18 by label. In a separate test, the microscope software awarded full credit to all 16 scripted scans, although only four used the requested voltage. Tracing actions to their outcomes helps distinguish errors in pointing from errors in procedure and reveals measurement errors that a passing score can hide."
+}

@@ -1,0 +1,39 @@
+{
+ "id": "2612.49157",
+ "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+ "page": "https://galaxygeneralrobotics.github.io/anthrovla/",
+ "meta": {
+  "topic": "휴머노이드",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "집안일 하는 휴머노이드",
+  "47.5%에서 82.5%로"
+ ],
+ "clips": [
+  {
+   "video": "v1.mp4",
+   "start": 0,
+   "end": 9.2,
+   "speed": 1,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 0,
+   "end": 13.7,
+   "speed": 1,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v2.mp4",
+   "start": 0,
+   "end": 14.8,
+   "speed": 1,
+   "label": "실제 로봇"
+  }
+ ],
+ "caption_ig": "휴머노이드가 커튼을 걷고, 병을 주워 쓰레기통에 넣고, 옷장에서 옷을 꺼내요. 사람 시점 영상으로 미리 배우지 않았을 땐 평균 성공률이 47.5%였는데, 배운 뒤엔 82.5%였어요.\n\n걸으면서 몸을 숙이고 손까지 써야 하는 일들이에요. 손만 정확해서는 안 되고, 다리와 허리가 같이 움직여야 물건에 손이 닿아요.\n\n방법: 일을 둘로 나눴어요. 위쪽 AI는 카메라를 보고 손목과 발목이 갈 자리만 정해요. 아래쪽 AI는 그 자리에 맞춰 온몸을 움직여요. 위쪽은 사람 눈높이에서 찍은 영상 약 50,000시간으로, 아래쪽은 사람 동작 기록 4,000시간 이상으로 먼저 배웠어요. 그다음 작업마다 로봇 시범 200번과 사람 시범 1,000번을 더 보여줬어요.\n\n결과(실제 로봇, Unitree G1, 작업마다 20번): 네 작업의 성공률은 70%에서 95% 사이였고 평균은 82.5%예요. 같은 작업에서 비교한 GR00T N1.7은 72.5%였어요. 네 작업을 한 번에 이어서 하는 시험은 20번 중 8번 성공했어요.\n\n한계: 논문에 한계를 따로 적은 부분은 없어요. 실험은 작업 네 가지를 20번씩 해 본 규모예요. 네 작업을 이어서 하면 절반 넘게 중간에 실패했어요.\n\n영상: 프로젝트 페이지의 실제 로봇 영상이고, 배속 없이 그대로 담았어요.\n\n논문: AnthroVLA: Towards Human-Like Whole-Body Intelligence\n저자: Xuchuan Chen, Zekun Qi, Yintianrun Zhang, Ruixi Yu, Dairu Liu, Luyang Niu 외 8명 (칭화대, 베이징대, Galbot 등)\narXiv: https://arxiv.org/abs/2612.49157\n영상 출처: 프로젝트 페이지 https://galaxygeneralrobotics.github.io/anthrovla/ (실제 로봇 영상)\n\n#로봇 #휴머노이드 #집안일로봇 #논문리뷰 #오늘의로봇",
+ "caption_threads": "휴머노이드가 커튼을 걷고, 병을 주워 버리고, 옷장에서 옷을 꺼내요. 사람 눈높이에서 찍은 영상 약 50,000시간을 먼저 보고 손목이 갈 자리를 배웠어요.\n\n결과: 실제 로봇(Unitree G1)에서 작업마다 20번 시험했고, 평균 성공률이 47.5%에서 82.5%로 올랐어요. 영상으로 미리 배우지 않은 경우와 비교한 값이에요.\n\n한계: 네 작업을 이어서 하면 20번 중 8번만 끝까지 갔어요.\n\n논문(칭화대, Galbot 등): https://arxiv.org/abs/2612.49157",
+ "facts": []
+}

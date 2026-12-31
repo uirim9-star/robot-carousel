@@ -1,0 +1,32 @@
+{
+ "id": "2612.47689",
+ "title": "Honeybee-Inspired Delayed-Credit Recruitment for High-DOF Robotic Manipulation in Confined Spaces",
+ "page": "https://robotzld-lab.github.io/HoneyBee_Tree",
+ "meta": {
+  "topic": "경로 계획",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "꿀벌처럼 길 찾는 로봇",
+  "54%에서 92%로"
+ ],
+ "clips": [
+  {
+   "video": "v0.mp4",
+   "start": 0,
+   "end": 8.2,
+   "speed": 1,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v1.mp4",
+   "start": 67.5,
+   "end": 102.5,
+   "speed": 1,
+   "label": "실제 로봇, 1.2배속"
+  }
+ ],
+ "caption_ig": "로봇이 좁은 수납장 칸 사이로 팔을 넣어 물건을 옮겨요. 부딪히지 않는 길을 3초 안에 찾은 비율이 기존 방법은 54%였는데, 꿀벌을 본뜬 방법은 92%였어요.\n\n뒤쪽 화면은 네 가지 방법을 나란히 비교한 거예요. 맨 오른쪽 HBT*가 이 논문의 방법이에요. 수납장, 모니터 사이, 뚜껑이 반쯤 열린 상자가 차례로 나와요.\n\n방법: 꿀벌은 꿀이 많은 꽃밭을 찾으면 동료를 더 불러요. 이 방법도 팔이 지나갈 수 있는 자세를 여기저기 찍어 보다가, 길이 잘 이어지는 구역에 더 많이 찍어요. 당장은 쓸모없어 보인 점이 나중에 길을 이어 주면, 그 구역의 점수를 뒤늦게 올려 줘요.\n\n결과(실제 로봇 작업 세 가지의 길 찾기, 방법마다 50번): 수납장(Galaxea R1 Pro)은 54%에서 92%로, 상자(AgileX)는 72%에서 90%로 올랐어요. 모니터 사이(Unitree G1)는 90%였던 것이 50번 모두 성공으로 바뀌었어요. 비교 대상은 기존 방법 가운데 가장 나았던 FIT*예요. 여기서 성공은 제한 시간 안에 길을 찾았는지를 본 것이고, 물건을 잘 옮겼는지를 센 값은 아니에요.\n\n한계: 길을 빨리 찾아도 마지막 길의 품질이 늘 좋지는 않았어요. 한 가상 시험에서는 EIT*보다 최종 비용이 10.55% 높았어요. 실제 로봇 실험은 작업 세 가지예요.\n\n영상: 프로젝트 페이지의 실제 로봇 영상이에요. 네 방법을 비교한 화면은 원본이 1.2배속이에요.\n\n논문: Honeybee-Inspired Delayed-Credit Recruitment for High-DOF Robotic Manipulation in Confined Spaces\n저자: Liding Zhang, Yijia Chen, Teng Sun, Fan Wu, Zhenshan Bing, Jian Huang 외 2명 (상하이대, 뮌헨공대, 난징대, 화중과기대)\narXiv: https://arxiv.org/abs/2612.47689\n영상 출처: 프로젝트 페이지 https://robotzld-lab.github.io/HoneyBee_Tree (실제 로봇 영상)\n\n#로봇 #경로계획 #꿀벌 #논문리뷰 #오늘의로봇",
+ "caption_threads": "로봇이 좁은 수납장 칸 사이로 팔을 넣어 물건을 옮겨요. 꿀벌이 좋은 꽃밭에 동료를 부르듯, 길이 잘 이어지는 구역을 더 많이 살펴봐요.\n\n결과: 수납장 작업에서 부딪히지 않는 길을 3초 안에 찾은 비율이 54%에서 92%로 올랐어요. 50번씩 시험했고, 물건을 옮긴 성공률은 아니에요.\n\n한계: 길을 빨리 찾아도 마지막 길의 품질이 더 나쁜 경우가 있었어요.\n\n논문(상하이대, 뮌헨공대 등): https://arxiv.org/abs/2612.47689",
+ "facts": []
+}

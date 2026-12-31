@@ -1,0 +1,32 @@
+{
+ "id": "2612.47921",
+ "title": "PreMo: Decoding Motion Trajectory from Frozen Vision Language Models for Robot Manipulation",
+ "page": "https://premo-motion.github.io/",
+ "meta": {
+  "topic": "로봇 팔",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "말 대신 생각을 읽는 로봇 팔",
+  "2.18초에서 0.54초로"
+ ],
+ "clips": [
+  {
+   "video": "v6.mp4",
+   "start": 0,
+   "end": 113,
+   "speed": 4,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v4.mp4",
+   "start": 0,
+   "end": 13.5,
+   "speed": 1,
+   "label": "시뮬레이션, 4배속"
+  }
+ ],
+ "caption_ig": "로봇 팔이 노란 블록을 파란 블록 위에 올려요. 다음 동작을 정하는 데 평균 2.18초 걸리던 것이 0.54초로 줄었어요.\n\n첫 장면은 실제 로봇 팔의 블록 쌓기예요. 다음은 시뮬레이션에서 양파를 그릇에 담는 장면이에요.\n\n방법: 그림과 글을 함께 이해하는 AI에게 «어디로 움직일까»를 물으면, 보통은 글로 답할 때까지 기다려야 해요. 연구진은 AI가 글을 쓰기 전에 내부 계산값에 이미 움직일 길이 담겨 있다는 점을 이용했어요. 그 값에서 대략적인 길을 바로 읽어 내고, 작은 AI가 물체의 3차원 모양을 보며 길을 다듬어요. 큰 AI는 새로 학습시키지 않았어요.\n\n결과(실제 로봇, xArm6, 방법마다 30번): 30번 중 28번 성공했어요. 비교한 MotorMind는 24번, CaPtain은 22번이에요. 블록 쌓기만 보면 10번 중 9번이에요. 성공까지 걸린 시간은 MotorMind가 평균 231초, 이 방법이 201초예요. 동작을 정하는 시간도 MotorMind와 비교한 값이에요.\n\n한계: AI 내부 계산값을 꺼내 써야 해서, 속을 공개하지 않는 AI에는 쓸 수 없어요. 실제 로봇 실험은 네 작업을 합쳐 30번이고, 한 번 성공하는 데 평균 3분 넘게 걸려요.\n\n영상: 프로젝트 페이지의 영상이에요. 실제 로봇 장면은 4배속으로 줄였고, 시뮬레이션 장면은 원본이 4배속이에요.\n\n논문: PreMo: Decoding Motion Trajectory from Frozen Vision Language Models for Robot Manipulation\n저자: Yizhuo Wu, Bingxuan Li, Huan Zhang (일리노이대 어배너섐페인)\narXiv: https://arxiv.org/abs/2612.47921\n영상 출처: 프로젝트 페이지 https://premo-motion.github.io/ (실제 로봇과 시뮬레이션 영상)\n\n#로봇 #로봇팔 #시각언어모델 #논문리뷰 #오늘의로봇",
+ "caption_threads": "로봇 팔이 노란 블록을 파란 블록 위에 올려요. AI가 글로 답하기를 기다리지 않고, 내부 계산값에서 움직일 길을 바로 읽어요.\n\n결과: 실제 로봇에서 동작 하나를 정하는 시간이 평균 2.18초에서 0.54초로 줄었고, 30번 중 28번 성공했어요. 비교한 방법은 24번이에요.\n\n한계: 내부 계산값을 볼 수 있는 공개 AI에만 쓸 수 있어요. 성공까지 평균 201초가 걸려요.\n\n논문(일리노이대): https://arxiv.org/abs/2612.47921",
+ "facts": []
+}

@@ -1,0 +1,46 @@
+{
+ "id": "2612.48879",
+ "title": "HE-FastSAC: Heterogeneous Training Objectives for Massively Parallel Off-Policy Reinforcement Learning",
+ "page": "https://thomasbi.me/hefastsac",
+ "meta": {
+  "topic": "강화학습",
+  "where": "시뮬레이션"
+ },
+ "hook": [
+  "목표 아홉 개로 배운 로봇",
+  "0.81점에서 0.89점"
+ ],
+ "clips": [
+  {
+   "video": "v4.mp4",
+   "start": 0,
+   "end": 5,
+   "speed": 1,
+   "label": "시뮬레이션"
+  },
+  {
+   "video": "v6.mp4",
+   "start": 0,
+   "end": 4.8,
+   "speed": 1,
+   "label": "시뮬레이션"
+  },
+  {
+   "video": "v9.mp4",
+   "start": 0,
+   "end": 5.9,
+   "speed": 1,
+   "label": "시뮬레이션"
+  },
+  {
+   "video": "v0.mp4",
+   "start": 0,
+   "end": 3.9,
+   "speed": 1,
+   "label": "시뮬레이션"
+  }
+ ],
+ "caption_ig": "가상 로봇들이 달리고, 계단을 오르고, 울퉁불퉁한 길을 걸어요. 목표가 조금씩 다른 아홉 무리가 경험을 나눠 쓰며 배웠더니, 56개 과제의 평균 점수가 0.81점에서 0.89점으로 올랐어요.\n\n사람 모양 로봇의 달리기, 네발로봇 ANYmal D의 계단, 휴머노이드 H1의 험한 길, 휴머노이드 G1의 걷기가 차례로 나와요.\n\n방법: 강화학습(시행착오로 배우는 방법)은 얼마나 새로운 시도를 할지, 얼마나 먼 미래까지 볼지를 미리 정해야 해요. 과제마다 알맞은 값이 달라서 하나씩 맞추는 데 손이 많이 가요. 연구진은 값이 다른 아홉 무리를 한꺼번에 연습시키고, 모두가 모은 경험과 신경망을 함께 쓰게 했어요.\n\n결과(시뮬레이션, 여러 가상 로봇, 과제 56개를 5번씩): 기존 방법 중 가장 높았던 FlashSAC는 0.81점, 이 방법은 0.89점이에요. 과제마다 점수 범위를 맞춰 평균 낸 값이에요. 아홉 무리를 함께 가르쳐도 학습 시간은 2%에서 11%만 늘었어요.\n\n한계: 모두 시뮬레이션이고 실제 로봇 실험은 없어요. 계단 과제 하나와 한 발로 뛰는 과제 하나에서는 바탕이 된 방법보다 점수가 낮아졌어요. 아홉 무리 중 무엇을 골라 쓸지는 더 연구해야 해요.\n\n영상: 프로젝트 페이지의 시뮬레이션 영상이고, 배속 없이 그대로 담았어요.\n\n논문: HE-FastSAC: Heterogeneous Training Objectives for Massively Parallel Off-Policy Reinforcement Learning\n저자: Thomas Bi, Carmelo Sferrazza, Raffaello D'Andrea (취리히연방공대, Amazon FAR)\narXiv: https://arxiv.org/abs/2612.48879\n영상 출처: 프로젝트 페이지 https://thomasbi.me/hefastsac (시뮬레이션 영상)\n\n#로봇 #강화학습 #시뮬레이션 #논문리뷰 #오늘의로봇",
+ "caption_threads": "가상 로봇들이 달리고, 계단을 오르고, 험한 길을 걸어요. 목표가 조금씩 다른 아홉 무리가 경험과 신경망을 함께 쓰며 배웠어요.\n\n결과: 시뮬레이션 과제 56개의 평균 점수가 0.81점에서 0.89점으로 올랐어요. 학습 시간은 2%에서 11%만 늘었어요.\n\n한계: 실제 로봇 실험은 없고, 일부 과제에서는 점수가 오히려 낮아졌어요.\n\n논문(취리히연방공대, Amazon FAR): https://arxiv.org/abs/2612.48879",
+ "facts": []
+}
