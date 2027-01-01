@@ -1,0 +1,32 @@
+{
+ "id": "2612.50029",
+ "title": "OccluAfford: Structure-Aware Affordance Learning for Deformable Object Manipulation under Self-Occlusion",
+ "page": "https://occluafford.github.io",
+ "meta": {
+  "topic": "휴머노이드",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "바구니에서 천 꺼내는 로봇",
+  "20번 중 2번 성공"
+ ],
+ "clips": [
+  {
+   "video": "v1.mp4",
+   "start": 4.5,
+   "end": 30,
+   "speed": 1,
+   "label": "실제 로봇 성공 장면, 3배속"
+  },
+  {
+   "video": "v3.mp4",
+   "start": 3,
+   "end": 18.6,
+   "speed": 1,
+   "label": "실제 로봇 실패 장면, 3배속"
+  }
+ ],
+ "caption_ig": "로봇이 바구니에 구겨진 천을 한 손으로 들어 올리고, 다른 손으로 한 번 더 잡아요. 20번 시험해서 두 번 다 제대로 잡은 것은 2번이에요.\n\n첫 장면은 성공한 시험이고, 다음 장면은 두 번째 손이 천을 놓친 실패예요. 천은 들어 올리는 순간 모양이 바뀌고, 접힌 부분이 서로를 가려요. 그래서 두 번째 손이 어디를 잡아야 할지 고르기가 어려워요.\n\n방법: 시뮬레이션에서 천을 이리저리 구겨 보며, 잘 잡힌 자리와 실패한 자리를 자동으로 모았어요. 배울 때는 옆에서 본 모습까지 보여주고, 일할 때는 위에서 본 카메라 하나만 써요. 잡을 자리 후보를 여러 개 뽑은 다음 성공할 것 같은 곳을 골라요.\n\n결과(실제 로봇, Unitree G1-D, 20번): 첫 번째 잡기는 20번 중 8번, 두 번 다 잡기는 2번 성공했어요. 시뮬레이션에서는 두 번째로 잡을 자리의 오차가 비교한 방법보다 평균 11.5% 줄었어요.\n\n한계: 실제 카메라에는 배경이 섞여 천의 모양이 일그러져요. 너무 깊이 잡아 바구니 바닥에 걸리거나, 천을 여러 겹 잡는 실패가 많았어요. 저자들도 가능성을 확인한 초기 단계라고 적었어요.\n\n영상: 프로젝트 페이지의 실제 로봇 영상이에요. 원본이 3배속이고, 더 빠르게 하지 않았어요.\n\n논문: OccluAfford: Structure-Aware Affordance Learning for Deformable Object Manipulation under Self-Occlusion\n저자: Wanjun Jia, Kang Li, Chunting Wang, Fan Yang, Zijie Mai, Wenrui Chen 외 3명 (후난대, 창사이공대)\narXiv: https://arxiv.org/abs/2612.50029\n영상 출처: 프로젝트 페이지 https://occluafford.github.io (실제 로봇 영상)\n\n#로봇 #휴머노이드 #빨래로봇 #논문리뷰 #오늘의로봇",
+ "caption_threads": "로봇이 바구니에 구겨진 천을 한 손으로 들어 올리고, 다른 손으로 한 번 더 잡아요. 들어 올리면 천이 접혀서 잡을 자리가 가려져요.\n\n결과: 실제 로봇(Unitree G1-D)으로 20번 해서 첫 번째 잡기는 8번, 두 번 다 잡기는 2번 성공했어요.\n\n한계: 시뮬레이션에서 배운 것이 실제 천에서는 잘 통하지 않았어요. 배경이 섞이고, 천을 여러 겹 잡는 실패가 나왔어요.\n\n논문(후난대 등): https://arxiv.org/abs/2612.50029",
+ "facts": []
+}

@@ -1,0 +1,13 @@
+{
+ "id": "2612.50021",
+ "title": "StickRUA: From Mind to Humanoid Motion with Stick Figures",
+ "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+ "pages": [
+  "https://stickrua.github.io/"
+ ],
+ "videos": [
+  "https://stickrua.github.io/site-assets/demo-wall.mp4?v=20"
+ ],
+ "authors": "Liang Qin, Haolin Song, Sen Xu, Delong Li, Min Wang, Wengang Zhou, Zhihui Peng, Houqiang Li",
+ "summary": "Robot-use agents bring pretrained reasoning to embodied tasks, yet directing the whole body of a humanoid remains challenging. Task-level commands leave the coordination of body parts underspecified, while joint control requires responses to balance and contact disturbances at rates beyond current reasoning models. We present StickRUA, a framework that lets a reasoning agent (System~2) program whole-body motion directly from language and onboard observations. The agent queries scene geometry, writes synchronized trajectories for the head, pelvis, wrists, and ankles of a stick figure, and uses the observed outcome of each stage to generate the next motion. A unified policy, StickMimic (System~0), learns to execute these programs by preserving all six trajectories while adapting tracking feedback to the physical demands of precise interaction, highly dynamic motion, and terrain traversal. Across six task categories, StickRUA achieves 91.9\\% success in simulation compared with 56.8\\% for the strongest baseline, and 83.1\\% on a physical humanoid. Project~page: stickrua.github.io."
+}

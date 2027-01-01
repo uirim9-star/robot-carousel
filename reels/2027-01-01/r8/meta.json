@@ -1,0 +1,18 @@
+{
+ "id": "2612.50474",
+ "title": "L$^2$WAM: Looped Latent World Action Models with Warm-Start Replanning for Manipulation",
+ "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+ "pages": [
+  "https://llwam.github.io"
+ ],
+ "videos": [
+  "https://llwam.github.io/assets/videos/libero_perturbation_compare.mp4",
+  "https://llwam.github.io/assets/videos/libero_long_live.mp4",
+  "https://llwam.github.io/assets/videos/libero_goal_live.mp4",
+  "https://llwam.github.io/assets/videos/robotwin_stack_blocks.mp4",
+  "https://llwam.github.io/assets/videos/robotwin_hammer.mp4",
+  "https://llwam.github.io/assets/videos/robotwin_place_plate.mp4"
+ ],
+ "authors": "Jeong-Jung Kim, Dooyeol Koh, Changki Sung, Chang-Hyun Kim",
+ "summary": "Action-chunking visuomotor policies achieve high manipulation accuracy by predicting multi-step trajectories; however, executing full chunks open-loop delays visual feedback when contacts slip, objects shift, or external disturbances occur. Frequent closed-loop replanning restores responsiveness, yet existing VLA and world action models (WAMs) rely on heavy multi-billion or video-diffusion backbones, omit future prediction at test time, or denoise every chunk from scratch. We present L$^2$WAM (Looped Latent World Action Models), a compact 0.2B architecture (53-54M policy parameters; 0.46 GB peak GPU memory) for real-time closed-loop control. At each replanning step, L$^2$WAM predicts future spatial visual features in frozen latent space in one pass, then iterates a weight-shared action Transformer over cached multimodal KV projections to refine action velocities with flexible inference depth and no post-hoc distillation. Across cycles, it carries over the unexecuted prefix, aligns it to the updated robot state, and warm-starts flow integration under fresh visual predictions, halving ODE steps while keeping trajectories smooth. On the four single-arm LIBERO suites (2,000 rollouts/setting), one 0.2B checkpoint achieves 97.7% average success (98.0% Long) in 14.3 ms (69.9 Hz on a desktop GPU)--surpassing 3B $\\pi_{0.5}$ (96.9%), 7B OpenVLA-OFT (97.1%), and 0.58B LoopedWAM (96.1%)--and lifts short-interval ($k=4$) accuracy by +7.7 pp to 96.0% in 22.3 ms. Under 20 Hz mid-grasp perturbations, warm-started looping raises recovery by +11.0 pp to 87.0% ($p=0.019$) with 3x shorter reaction delay (100 ms). On 12 bimanual RoboTwin 2.0 tasks trained from scratch (600 demos), it reaches 76.7% at 27.0 ms (37 Hz)--gaining +14.2 pp over open-loop chunking ($p=0.0076$) and +6.7 pp from looping ($L=1\\to 2$)--while a single-block variant recovers 97.5% of a 3x-larger unrolled baseline."
+}

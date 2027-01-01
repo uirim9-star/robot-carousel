@@ -1,0 +1,32 @@
+{
+ "id": "2612.50474",
+ "title": "L2WAM: Looped Latent World Action Models with Warm-Start Replanning for Manipulation",
+ "page": "https://llwam.github.io",
+ "meta": {
+  "topic": "로봇 팔",
+  "where": "시뮬레이션"
+ },
+ "hook": [
+  "밀린 그릇을 다시 잡는 로봇",
+  "76.0%에서 87.0%로"
+ ],
+ "clips": [
+  {
+   "video": "v0.mp4",
+   "start": 0,
+   "end": 12.4,
+   "speed": 1,
+   "label": "시뮬레이션"
+  },
+  {
+   "video": "v3.mp4",
+   "start": 0,
+   "end": 20.4,
+   "speed": 1,
+   "label": "시뮬레이션"
+  }
+ ],
+ "caption_ig": "로봇 팔이 그릇을 잡으려는 순간 그릇을 4cm 옆으로 밀었어요. 계획을 매번 처음부터 짜면 76.0% 성공했는데, 쓰던 계획을 이어 쓰니 87.0%로 올랐어요.\n\n왼쪽이 계획을 이어 쓰는 로봇이고, 오른쪽이 처음부터 다시 짜는 로봇이에요. 왼쪽은 밀린 그릇을 다시 잡아 접시에 올리고, 오른쪽은 놓쳐요. 다음은 두 팔로 블록을 쌓는 장면이에요.\n\n방법: 로봇은 1초에 20번 명령을 받아요. 50ms 안에 새 계획이 나와야 늦지 않아요. 연구진은 아직 실행하지 않은 계획을 버리지 않고, 지금 로봇 자세에 맞춰 고친 뒤 이어서 다듬어요. 작은 AI를 여러 번 반복해 쓰기 때문에 그래픽카드 메모리도 0.46GB면 돼요.\n\n결과(시뮬레이션, LIBERO, 그릇을 미는 시험 100번): 성공률은 76.0%에서 87.0%로 올랐어요. 방해 없이 설정을 달리한 시험 2,000번에서는 평균 97.7%였어요. 두 팔 작업 12가지(RoboTwin 2.0)에서는 76.7%예요.\n\n한계: 결과는 전부 시뮬레이션이에요. 실제 로봇 시험은 진행 중이라고 적혀 있어요. 장면이 한꺼번에 크게 바뀌면 이어 쓰는 정도를 낮춰야 할 수 있어요.\n\n영상: 프로젝트 페이지의 시뮬레이션 영상이고, 배속은 바꾸지 않았어요.\n\n논문: L2WAM: Looped Latent World Action Models with Warm-Start Replanning for Manipulation\n저자: Jeong-Jung Kim, Dooyeol Koh, Changki Sung, Chang-Hyun Kim (한국기계연구원)\narXiv: https://arxiv.org/abs/2612.50474\n영상 출처: 프로젝트 페이지 https://llwam.github.io (시뮬레이션 영상)\n\n#로봇 #로봇팔 #한국기계연구원 #논문리뷰 #오늘의로봇",
+ "caption_threads": "로봇 팔이 그릇을 잡으려는 순간 그릇을 4cm 옆으로 밀었어요. 쓰던 계획을 버리지 않고 고쳐 쓰니 밀린 그릇을 다시 잡아요.\n\n결과: 시뮬레이션에서 100번 시험했고, 성공률이 76.0%에서 87.0%로 올랐어요. 계획을 매번 처음부터 짠 경우와 비교한 값이에요.\n\n한계: 전부 시뮬레이션 결과예요. 실제 로봇 시험은 진행 중이에요.\n\n논문(한국기계연구원): https://arxiv.org/abs/2612.50474",
+ "facts": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "2612.14271",
+ "title": "FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models",
+ "page": "https://freeground.github.io",
+ "meta": {
+  "topic": "모델",
+  "where": "그림"
+ },
+ "hook": [
+  "소파 뒤 빈 곳을 찾는 AI",
+  "45.4%에서 65.9%로"
+ ],
+ "clips": [
+  {
+   "video": "v8.mp4",
+   "start": 0,
+   "end": 11.6,
+   "speed": 1,
+   "label": "그림, 쓰임새 애니메이션"
+  },
+  {
+   "video": "v10.mp4",
+   "start": 0,
+   "end": 9.8,
+   "speed": 1,
+   "label": "그림, 쓰임새 애니메이션"
+  },
+  {
+   "video": "v3.mp4",
+   "start": 0,
+   "end": 26,
+   "speed": 1,
+   "label": "그림, AI가 찾은 공간"
+  }
+ ],
+ "caption_ig": "«소파 뒤에서 내 휴대폰 찾아 줘»라고 하면 로봇은 소파가 아니라 소파 뒤의 빈 공간을 알아야 해요. 이 AI는 빈 공간을 찾는 문제의 65.9%를 맞혔어요. 비교한 방법 가운데 가장 높은 값은 45.4%예요.\n\n앞의 두 장면은 연구진이 쓰임새를 설명하려고 만든 애니메이션이에요. 로봇이 실제로 움직인 결과가 아니에요. 마지막 장면의 분홍색이 «의자 뒤 빈 공간»처럼 물었을 때 표시된 곳이에요.\n\n방법: 방을 여러 각도에서 찍은 사진과 질문을 AI에 넣어요. AI는 점 하나나 상자 하나로 답하지 않고, 공간에 안개처럼 퍼진 확률로 답해요. 그래서 가려진 곳이나 애매한 질문도 여러 후보를 함께 표시할 수 있어요. 질문과 정답 320만 쌍을 자동으로 만들어 가르쳤어요.\n\n결과(3차원 공간 문제, 로봇 시험 아님, 사진 32장씩): 정답 공간과 충분히 겹친 비율이 65.9%예요. 연구진이 직접 만든 비교용 프로그램은 45.4%, 도구를 쓰게 한 GPT-6 Astra는 43.7%였어요.\n\n한계: 로봇에 달아 시험한 결과는 없어요. 논문에 한계를 따로 적은 부분도 없어요. 물건의 앞뒤를 기준으로 묻는 질문을 가장 어려워했고, 얇은 표면은 기준을 엄격하게 잡으면 거의 못 맞혔어요.\n\n영상: 프로젝트 페이지의 애니메이션 2개와 시연 화면이고, 배속은 바꾸지 않았어요.\n\n논문: FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models\n저자: Omar Alama, Rajesh Padgilwar, Anthony Tan, Omid Alizadeh, Sebastian Scherer, Luca Carlone (카네기멜런대, 아마존, MIT)\narXiv: https://arxiv.org/abs/2612.14271\n영상 출처: 프로젝트 페이지 https://freeground.github.io (설명 그림 영상)\n\n#로봇 #공간지능 #멀티모달AI #논문리뷰 #오늘의로봇",
+ "caption_threads": "«소파 뒤에서 내 휴대폰 찾아 줘»라고 하면 로봇은 소파 뒤의 빈 공간을 알아야 해요. 이 AI는 사진 여러 장을 보고 빈 공간을 3차원으로 표시해요. 로봇이 나오는 장면은 설명용 애니메이션이에요.\n\n결과: 빈 공간 찾기 문제에서 65.9%를 맞혔어요. 비교한 방법 가운데 가장 높은 값은 45.4%예요.\n\n한계: 로봇에 달아 시험한 결과는 없어요.\n\n논문(카네기멜런대, 아마존, MIT): https://arxiv.org/abs/2612.14271",
+ "facts": [
+  {
+   "ko": "320만",
+   "quote": "3.2M question-density pairs"
+  }
+ ]
+}

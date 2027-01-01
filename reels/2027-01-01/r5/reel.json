@@ -1,0 +1,32 @@
+{
+ "id": "2612.49995",
+ "title": "MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera",
+ "page": "https://memowrist.github.io",
+ "meta": {
+  "topic": "로봇 팔",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "손목 카메라로 기억하는 로봇",
+  "56.7%에서 93.3%로"
+ ],
+ "clips": [
+  {
+   "video": "v2.mp4",
+   "start": 173.5,
+   "end": 195,
+   "speed": 1,
+   "label": "실제 로봇"
+  },
+  {
+   "video": "v2.mp4",
+   "start": 207.2,
+   "end": 230,
+   "speed": 1,
+   "label": "실제 로봇"
+  }
+ ],
+ "caption_ig": "로봇 팔이 포도를 집으면 손목 카메라가 포도에 가려서 접시가 안 보여요. 미리 본 책상을 기억하게 했더니 성공률이 56.7%에서 93.3%로 올랐어요.\n\n세 화면 가운데 왼쪽이 기억이 없는 로봇이고, 가운데와 오른쪽이 기억을 쓰는 로봇이에요. 아래 줄이 로봇이 실제로 보는 손목 카메라 화면이에요. 왼쪽 로봇은 물건을 집은 뒤 접시를 찾지 못해요.\n\n방법: 일을 시작하기 전에 손목 카메라로 책상을 약 30초 동안 훑어서 3차원 지도를 만들어요. 일하는 동안에는 지금 보이는 화면과 함께, 지도를 위에서 내려다본 그림을 AI에 넣어요. 책상 밖에 따로 세우는 카메라는 필요 없어요.\n\n결과(실제 로봇, Franka FR3, 처음 보는 배치 30가지): 같은 AI(π0.5)에서 기억이 없을 때 56.7%, 있을 때 93.3%예요. 다른 AI(PointmapVLA)에 기억을 붙였을 땐 96.7%였어요. 시뮬레이션에서만 배운 로봇을 실제로 옮기면 60.0%였어요.\n\n한계: 지도는 처음 훑은 그대로라서, 옮겨진 물건도 원래 자리에 있다고 기억해요. 실험은 책상 위에서 물건을 집어 옮기는 일만 했어요.\n\n영상: 프로젝트 페이지의 실제 로봇 영상이고 배속 없이 그대로 담았어요.\n\n논문: MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera\n저자: Hsuan-I Ho, Can Zhang, Yu-Chiang Frank Wang, GimHee Lee (NVIDIA, 싱가포르국립대)\narXiv: https://arxiv.org/abs/2612.49995\n영상 출처: 프로젝트 페이지 https://memowrist.github.io (실제 로봇 영상)\n\n#로봇 #로봇팔 #VLA #논문리뷰 #오늘의로봇",
+ "caption_threads": "로봇 팔이 포도를 집으면 손목 카메라가 가려서 접시가 안 보여요. 그래서 시작 전에 책상을 약 30초 훑어 3차원 지도로 기억하게 했어요.\n\n결과: 실제 로봇(Franka FR3)으로 처음 보는 배치 30가지를 시험했고, 성공률이 56.7%에서 93.3%로 올랐어요.\n\n한계: 지도가 바뀌지 않아서, 옮겨진 물건도 원래 자리에 있다고 기억해요.\n\n논문(NVIDIA, 싱가포르국립대): https://arxiv.org/abs/2612.49995",
+ "facts": []
+}

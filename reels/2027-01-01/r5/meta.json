@@ -1,0 +1,24 @@
+{
+ "id": "2612.49995",
+ "title": "MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera",
+ "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+ "pages": [
+  "https://memowrist.github.io"
+ ],
+ "videos": [
+  "https://memowrist.github.io/videos/sim_results.mp4",
+  "https://memowrist.github.io/videos/teaser.mp4",
+  "https://memowrist.github.io/videos/main_video.mp4",
+  "https://memowrist.github.io/videos/method_memory.mp4",
+  "https://memowrist.github.io/videos/method_policy.mp4",
+  "https://memowrist.github.io/videos/data_vegireal2sim.mp4",
+  "https://memowrist.github.io/videos/data_layout_creation.mp4",
+  "https://memowrist.github.io/videos/data_libero_rand.mp4",
+  "https://memowrist.github.io/videos/data_glyph.mp4",
+  "https://memowrist.github.io/videos/env_floor_m12cm.mp4",
+  "https://memowrist.github.io/videos/env_floor_m08cm.mp4",
+  "https://memowrist.github.io/videos/env_floor_m04cm.mp4"
+ ],
+ "authors": "Hsuan-I Ho, Can Zhang, Yu-Chiang Frank Wang, GimHee Lee",
+ "summary": "Most vision-language-action (VLA) policies rely on external cameras for broad scene coverage, which assumes a fixed setup and limits deployment in unfamiliar and unstructured environments. While a single wrist camera removes this infrastructure requirement, its narrow field of view and frequent occlusions leave the policy without sufficient context to plan beyond the current view. We introduce MemoWrist, a fine-tuning and deployment framework based on the insight that scene context can persist in spatial memory even when it disappears from view. From a short wrist-camera scan before execution, MemoWrist constructs a 3D spatial memory that complements live wrist observations and supports action planning beyond the visible region. The memory serves as a plug-and-play input across VLA backbones, with only a single wrist camera required during fine-tuning and inference. We evaluate the robustness of MemoWrist to environment changes and its longer-horizon manipulation capability on two newly created benchmarks with randomized layouts. MemoWrist matches policies equipped with external cameras in unchanged environments, is more robust when the environment changes, and surpasses them on longer-horizon tasks, while consistently outperforming wrist-only and frame-memory VLA baselines. In real-robot experiments, MemoWrist runs in real time and achieves a higher success rate than the wrist-only baseline (93.3% vs. 56.7%) on 30 unseen test layouts. We further demonstrate zero-shot integration with an off-the-shelf LLM agent, which plans from the same spatial memory for execution by our policy in an unseen environment at a low API cost. Project page: https://memowrist.github.io"
+}

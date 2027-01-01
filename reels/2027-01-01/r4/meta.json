@@ -1,0 +1,14 @@
+{
+ "id": "2612.49599",
+ "title": "DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation",
+ "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+ "pages": [
+  "https://aus.bot/research/dexfacet/"
+ ],
+ "videos": [
+  "https://aus.bot/research/dexfacet/media/scan-1080.mp4",
+  "https://aus.bot/research/dexfacet/media/inhand-192.mp4"
+ ],
+ "authors": "Zhaoyan Qian, Yanan Zhou, Jinhe Tang, Ruixiao Dai, Weiming Zhi",
+ "summary": "Long-horizon bimanual dexterous manipulation requires bimanual coordination of the arms, dexterous control of the fingertips, and task reasoning about task progress. However, a policy learns only what its supervision contains, and each kind of supervision covers only part of these capabilities. Imitation learning reproduces demonstrated coordination but not the in-hand motion that teleoperation fails to show. Reinforcement learning (RL) discovers such motion yet explores a long task poorly. A language-model agent reasons about goals but cannot control the fingers. We hypothesize that assigning each capability to the supervision able to supply it completes tasks that no single kind completes alone. We introduce DexFacet, a capability-factored learning (CFL) paradigm. The agent gives each hand a goal in every stage, imitation learns the demonstrated coordination, and local RL learns the in-hand motion that one hand is missing. On a real robot, DexFacet performs cube brushing, barcode scanning and screwing by alternating imitation and local RL policies.Project website: https://aus.bot/research/dexfacet/"
+}

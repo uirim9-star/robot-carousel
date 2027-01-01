@@ -1,0 +1,32 @@
+{
+ "id": "2612.19531",
+ "title": "Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands",
+ "page": "https://current-robotics.com/currentdojo",
+ "meta": {
+  "topic": "휴머노이드",
+  "where": "실제 로봇"
+ },
+ "hook": [
+  "AI가 움직인 휴머노이드",
+  "87.3점 대 36.3점"
+ ],
+ "clips": [
+  {
+   "video": "v22.mp4",
+   "start": 0,
+   "end": 17.8,
+   "speed": 1,
+   "label": "실제 로봇, 편집 영상"
+  },
+  {
+   "video": "v24.mp4",
+   "start": 0,
+   "end": 35.5,
+   "speed": 1,
+   "label": "실제 로봇, 편집 영상"
+  }
+ ],
+ "caption_ig": "챗봇에 쓰는 언어 AI에게 휴머노이드를 직접 움직이게 했어요. 100점 만점에 1위는 87.3점, 2위는 36.3점이었어요. 같은 세 AI가 책상 위 로봇 팔을 움직일 때는 1위와 3위의 차이가 14점쯤이었어요.\n\n휴머노이드가 몸을 숙여 종이 뭉치를 집고 쓰레기통 쪽으로 가져가요. 다음은 로봇 손이 펜을 집어 연필꽂이에 꽂는 장면이에요. 걷기, 숙이기, 잡기를 순서대로 맞춰야 하고 손가락 힘도 조절해야 해요.\n\n방법: AI가 카메라 사진을 보고 다음 동작을 고르면 로봇이 움직여요. 결과를 다시 보고 다음 동작을 고르는 과정을 되풀이해요. 센서와 조종 명령은 모든 AI에 똑같이 줬어요. 로봇 네 종류로 18가지 일을 시켰고, 중간까지만 해도 부분 점수를 줬어요.\n\n결과(실제 로봇, Unitree G1 휴머노이드, 과제 3가지를 5번씩): GPT-6.2 Astra 87.3점, Gemini 4 Neon 36.3점, Claude Fable 5.2 28.7점이에요. 종이 뭉치 버리기는 Astra가 80%, 나머지 둘은 0%였어요. 책상 위 로봇 팔에서는 Gemini 4 Neon이 64.4점으로 1위였어요.\n\n한계: 논문에 한계를 따로 적은 부분은 없어요. 휴머노이드 과제는 3가지뿐이에요. AI가 답하는 사이 상황이 바뀌면 대응이 늦어요. 책상 위 로봇에서는 AI가 «끝났다»고 한 시험의 41%가 실제로는 실패였어요.\n\n영상: 프로젝트 페이지의 실제 로봇 편집 영상이에요. AI가 생각하며 멈춘 시간이 다 나오지 않아서 실제로는 더 오래 걸려요. 추가로 빠르게 하지는 않았어요.\n\n논문: Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands\n저자: Yaxuan Li, Yefei Chen, Zhongyi Zhou, Yu Chen, Chenguang Cui, Jinming Li 외 2명 (Current Robotics)\narXiv: https://arxiv.org/abs/2612.19531\n영상 출처: 프로젝트 페이지 https://current-robotics.com/currentdojo (실제 로봇 영상)\n\n#로봇 #휴머노이드 #LLM #논문리뷰 #오늘의로봇",
+ "caption_threads": "챗봇에 쓰는 언어 AI에게 휴머노이드를 직접 움직이게 했어요. 종이 뭉치를 집어 버리고, 수건을 세탁기에 넣고, 장애물을 지나가는 일이에요.\n\n결과: 실제 로봇(Unitree G1)에서 100점 만점에 1위 GPT-6.2 Astra 87.3점, 2위 Gemini 4 Neon 36.3점이에요. 책상 위 로봇 팔에서는 Neon이 64.4점으로 1위였어요.\n\n한계: 휴머노이드 과제는 3가지뿐이에요. AI가 답하는 사이 상황이 바뀌면 대응이 늦어요.\n\n논문(Current Robotics): https://arxiv.org/abs/2612.19531",
+ "facts": []
+}

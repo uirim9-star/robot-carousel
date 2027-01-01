@@ -1,135 +1,133 @@
 [
  {
-  "id": "2612.47421",
-  "title": "When the Ground Gives Way: Closed-Loop Foothold Planning with Predicted Foot Placement and Contact-Guided Recovery",
-  "published": "Thu, 31 Dec 2026 00:00:00 -0500",
+  "id": "2612.49599",
+  "title": "DexFacet: Capability-Factored Learning for Long-Horizon Bimanual Dexterous Manipulation",
+  "published": "Fri, 01 Jan 2027 00:00:00 -0500",
   "pages": [
-   "https://capability-aware.github.io/when-the-ground-gives-way/"
+   "https://aus.bot/research/dexfacet/"
   ],
   "videos": [
-   "https://capability-aware.github.io/assets/videos/paper4/nav2-s-h0.mp4?v=796b0fd07e",
-   "https://capability-aware.github.io/assets/videos/paper4/compact/nav-s.mp4?v=796b0fd07e",
-   "https://capability-aware.github.io/assets/videos/paper4/compact/nav-b2.mp4?v=796b0fd07e",
-   "https://capability-aware.github.io/assets/videos/paper4/compact/nav2-s.mp4?v=796b0fd07e",
-   "https://capability-aware.github.io/assets/videos/paper4/compact/nav2-b2.mp4?v=796b0fd07e",
-   "https://capability-aware.github.io/assets/videos/paper4/compact/nav3-s.mp4?v=796b0fd07e",
-   "https://capability-aware.github.io/assets/videos/paper4/compact/nav3-b2.mp4?v=796b0fd07e",
-   "https://capability-aware.github.io/assets/videos/paper4/compact/forward.mp4?v=web1",
-   "https://capability-aware.github.io/assets/videos/paper4/compact/reverse.mp4?v=web1",
-   "https://capability-aware.github.io/when-the-ground-gives-way/comparison/media/nav2_S_B1_C1.mp4",
-   "https://capability-aware.github.io/when-the-ground-gives-way/comparison/media/nav_S.mp4",
-   "https://capability-aware.github.io/when-the-ground-gives-way/comparison/media/nav_S_B1_C1.mp4"
+   "https://aus.bot/research/dexfacet/media/scan-1080.mp4",
+   "https://aus.bot/research/dexfacet/media/inhand-192.mp4"
   ],
-  "authors": "Hao Zhang, Yuping Yan, Yitian Hong, Luying Feng, Tianhong Wang, Fengqi Dai, Wei Chen, Yaochu Jin",
-  "summary": "A foothold that appears stable may sink or slide only when a legged robot transfers weight onto it. The robot may remain upright yet be unable to take another step. How can it withdraw the affected foot, restore support, and continue toward its original goal? We present a closed-loop foothold planner that uses the same fixed foothold-tracking controller for forward steps and recovery. The planner combines terrain geometry from depth images with recent motion and contact history. For each candidate step, it predicts foot placement, body motion, and the likelihood of landing near the target and sustaining load there. It uses these predictions to select a leg and a foothold while checking whether another leg can follow. Even after touchdown, the planner can revise its choice of foothold. If contact feedback indicates that the ground is giving way, it interrupts the step and plans a return to a reachable site where the same foot previously bore weight. It verifies stable support before resuming forward planning. We evaluated the planner on a simulated quadruped across three mixed-terrain layouts combining uneven stairs, transitions between single and paired beams, and irregularly spaced stepping stones. With mid-step recovery enabled, the robot regained support and completed a step with another leg after each of eight withdrawals. It reached its goal on all six routes with yielding footholds, compared with only one of six when recovery was delayed until the step ended."
+  "authors": "Zhaoyan Qian, Yanan Zhou, Jinhe Tang, Ruixiao Dai, Weiming Zhi",
+  "summary": "Long-horizon bimanual dexterous manipulation requires bimanual coordination of the arms, dexterous control of the fingertips, and task reasoning about task progress. However, a policy learns only what its supervision contains, and each kind of supervision covers only part of these capabilities. Imitation learning reproduces demonstrated coordination but not the in-hand motion that teleoperation fails to show. Reinforcement learning (RL) discovers such motion yet explores a long task poorly. A language-model agent reasons about goals but cannot control the fingers. We hypothesize that assigning each capability to the supervision able to supply it completes tasks that no single kind completes alone. We introduce DexFacet, a capability-factored learning (CFL) paradigm. The agent gives each hand a goal in every stage, imitation learns the demonstrated coordination, and local RL learns the in-hand motion that one hand is missing. On a real robot, DexFacet performs cube brushing, barcode scanning and screwing by alternating imitation and local RL policies.Project website: https://aus.bot/research/dexfacet/"
  },
  {
-  "id": "2612.47689",
-  "title": "Honeybee-Inspired Delayed-Credit Recruitment for High-DOF Robotic Manipulation in Confined Spaces",
-  "published": "Thu, 31 Dec 2026 00:00:00 -0500",
+  "id": "2612.49995",
+  "title": "MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera",
+  "published": "Fri, 01 Jan 2027 00:00:00 -0500",
   "pages": [
-   "https://robotzld-lab.github.io/HoneyBee_Tree"
+   "https://memowrist.github.io"
   ],
   "videos": [
-   "https://robotzld-lab.github.io/HoneyBee_Tree/assets/foraging/r1pro-transfer.mp4",
-   "https://robotzld-lab.github.io/HoneyBee_Tree/assets/recordings/hbt-project-video.mp4?v=delayed-credit"
+   "https://memowrist.github.io/videos/sim_results.mp4",
+   "https://memowrist.github.io/videos/teaser.mp4",
+   "https://memowrist.github.io/videos/main_video.mp4",
+   "https://memowrist.github.io/videos/method_memory.mp4",
+   "https://memowrist.github.io/videos/method_policy.mp4",
+   "https://memowrist.github.io/videos/data_vegireal2sim.mp4",
+   "https://memowrist.github.io/videos/data_layout_creation.mp4",
+   "https://memowrist.github.io/videos/data_libero_rand.mp4",
+   "https://memowrist.github.io/videos/data_glyph.mp4",
+   "https://memowrist.github.io/videos/env_floor_m12cm.mp4",
+   "https://memowrist.github.io/videos/env_floor_m08cm.mp4",
+   "https://memowrist.github.io/videos/env_floor_m04cm.mp4"
   ],
-  "authors": "Liding Zhang, Yijia Chen, Teng Sun, Fan Wu, Zhenshan Bing, Jian Huang, Zhonghua Miao, Alois Knoll",
-  "summary": "Honeybee colonies continually explore multiple patches across a wide area while recruiting foragers to specific, nectar-rich sites. In continuous, high-dimensional configuration spaces, the randomness of sampling-based motion planning can leave critical regions such as narrow passages underexplored. Honeybee recruitment suggests a way to direct more samples to these regions while continuing to explore the wider space. In this article, we propose Honeybee Tree (HBT*), a motion planner that, inspired by how honeybees recruit foragers, allocates samples to regions using feedback from the search. Employed bees test alternative region centers, and onlookers allocate samples based on shared estimates of regional quality. Moreover, HBT* uses delayed credit assignment to update these estimates when samples from earlier batches extend reachability or reduce path cost. HBT* also attempts to connect the start and goal trees within a time limit. A successful connection supplies the initial upper bound on path cost for informed sampling. These mechanisms aim to accelerate the search for feasible paths and improve path quality under a fixed time limit. A series of simulations and real-world experiments showed that, in terms of median initial solution time and cost, HBT* outperforms existing single-query, sampling-based planners for problems in $\\mathbb{R}^{4}$ to $\\mathbb{R}^{32}$ and achieves high planning success rates across three real-world robotic manipulation tasks. A website showcasing our method and experimental results is available at: https://robotzld-lab.github.io/HoneyBee_Tree"
+  "authors": "Hsuan-I Ho, Can Zhang, Yu-Chiang Frank Wang, GimHee Lee",
+  "summary": "Most vision-language-action (VLA) policies rely on external cameras for broad scene coverage, which assumes a fixed setup and limits deployment in unfamiliar and unstructured environments. While a single wrist camera removes this infrastructure requirement, its narrow field of view and frequent occlusions leave the policy without sufficient context to plan beyond the current view. We introduce MemoWrist, a fine-tuning and deployment framework based on the insight that scene context can persist in spatial memory even when it disappears from view. From a short wrist-camera scan before execution, MemoWrist constructs a 3D spatial memory that complements live wrist observations and supports action planning beyond the visible region. The memory serves as a plug-and-play input across VLA backbones, with only a single wrist camera required during fine-tuning and inference. We evaluate the robustness of MemoWrist to environment changes and its longer-horizon manipulation capability on two newly created benchmarks with randomized layouts. MemoWrist matches policies equipped with external cameras in unchanged environments, is more robust when the environment changes, and surpasses them on longer-horizon tasks, while consistently outperforming wrist-only and frame-memory VLA baselines. In real-robot experiments, MemoWrist runs in real time and achieves a higher success rate than the wrist-only baseline (93.3% vs. 56.7%) on 30 unseen test layouts. We further demonstrate zero-shot integration with an off-the-shelf LLM agent, which plans from the same spatial memory for execution by our policy in an unseen environment at a low API cost. Project page: https://memowrist.github.io"
  },
  {
-  "id": "2612.47800",
-  "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
-  "published": "Thu, 31 Dec 2026 00:00:00 -0500",
+  "id": "2612.50021",
+  "title": "StickRUA: From Mind to Humanoid Motion with Stick Figures",
+  "published": "Fri, 01 Jan 2027 00:00:00 -0500",
   "pages": [
-   "https://tower-benchmark.com"
+   "https://stickrua.github.io/"
   ],
   "videos": [
-   "https://tower-benchmark.com/assets/tower-trailer-v2.mp4?v=en-vo-202612"
+   "https://stickrua.github.io/site-assets/demo-wall.mp4?v=20"
   ],
-  "authors": "Chak-Wing Mak, Zewen Yang, Xiaojie Zhang, Guanyu Zhu, Yuhan Rui, Yu-Kai Wang, Yinyu Wu, Chuyao Fu, Kuangzhi Ge, Shengjie Gao, Kevin Zhang, Xiaowei Chi, Yike Guo, Sirui Han, Shanghang Zhang",
-  "summary": "Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly coupled. We introduce TOWER, a physically grounded benchmark for contact-rich, long-horizon bimanual manipulation, in which actions alter object contacts, structural stability, and the feasibility of subsequent interactions. Built on repeatable Jenga structures, TOWER defines six configurable task families spanning bimanual coordination and tool use across twelve two- and three-layer configurations, with 6,000 teleoperated real and 6,000 scripted simulated demonstrations. A measurement-grounded Real2Sim pipeline calibrates scene geometry, camera views, robot dynamics, and contact friction to construct aligned simulated counterparts for scalable evaluation. Evaluating four policy architectures across 48 paired real-sim settings (960 human-scored rollouts), our progress and disturbance metrics uncover substantial partial completion (11.9%-77.5%) hidden by zero binary task success, lower progress in five of six tasks at greater height, and strong real-sim correspondence (Pearson r = 0.880, normalized MMRV 0.1217). TOWER provides a unified, reproducible testbed for studying how policies respond to interaction-induced structural change and supports systematic policy evaluation across reality and simulation. Project materials are available at https://tower-benchmark.com."
+  "authors": "Liang Qin, Haolin Song, Sen Xu, Delong Li, Min Wang, Wengang Zhou, Zhihui Peng, Houqiang Li",
+  "summary": "Robot-use agents bring pretrained reasoning to embodied tasks, yet directing the whole body of a humanoid remains challenging. Task-level commands leave the coordination of body parts underspecified, while joint control requires responses to balance and contact disturbances at rates beyond current reasoning models. We present StickRUA, a framework that lets a reasoning agent (System~2) program whole-body motion directly from language and onboard observations. The agent queries scene geometry, writes synchronized trajectories for the head, pelvis, wrists, and ankles of a stick figure, and uses the observed outcome of each stage to generate the next motion. A unified policy, StickMimic (System~0), learns to execute these programs by preserving all six trajectories while adapting tracking feedback to the physical demands of precise interaction, highly dynamic motion, and terrain traversal. Across six task categories, StickRUA achieves 91.9\\% success in simulation compared with 56.8\\% for the strongest baseline, and 83.1\\% on a physical humanoid. Project~page: stickrua.github.io."
  },
  {
-  "id": "2612.47921",
-  "title": "PreMo: Decoding Motion Trajectory from Frozen Vision Language Models for Robot Manipulation",
-  "published": "Thu, 31 Dec 2026 00:00:00 -0500",
+  "id": "2612.50029",
+  "title": "OccluAfford: Structure-Aware Affordance Learning for Deformable Object Manipulation under Self-Occlusion",
+  "published": "Fri, 01 Jan 2027 00:00:00 -0500",
   "pages": [
-   "https://premo-motion.github.io/"
+   "https://occluafford.github.io"
   ],
   "videos": [
-   "https://premo-motion.github.io/assets/BananaOnPlateTask.mp4",
-   "https://premo-motion.github.io/assets/RubiksCubeTask.mp4",
-   "https://premo-motion.github.io/assets/BananaInBowlTask.mp4",
-   "https://premo-motion.github.io/assets/MustardStack.mp4",
-   "https://premo-motion.github.io/assets/FruitsOnionTask.mp4",
-   "https://premo-motion.github.io/assets/ButterAboveRaisinTask.mp4",
-   "https://premo-motion.github.io/assets/61.mp4"
+   "https://occluafford.github.io/assets/trajectory-1-10.mp4",
+   "https://occluafford.github.io/assets/robot-0.mp4",
+   "https://occluafford.github.io/assets/robot-1.mp4",
+   "https://occluafford.github.io/assets/robot-2.mp4",
+   "https://occluafford.github.io/assets/robot-3.mp4"
   ],
-  "authors": "Yizhuo Wu, Bingxuan Li, Huan Zhang",
-  "summary": "Vision-language models (VLMs) have recently shown strong promise for robot control, yet existing approaches rely on slow, coarse text-command generation. In this work, we demonstrate that the frozen VLM already encodes the intended arm trajectory in its hidden states prior to decoding. To read this trajectory hierarchically, we introduce PreMo-Tok, a prefix-executable, coarse-to-fine B-spline tokenization in which every prefix decodes into a complete trajectory. Probing through this representation reveals that deep hidden states capture both the destination and the global path of the intended motion. Executed directly, these trajectories achieve a success rate on LIBERO comparable to that of the VLM's own text commands. Building on these findings, we propose PreMo, which reads this coarse trajectory in a single prefill pass and lets a lightweight, geometry-conditioned policy supply the finer levels by continuing the same token sequence. On LIBERO, PreMo improves the success rate by 8.8 percentage points over the text-generating agent built on the same VLM and harness while reducing time to success by 54%. It also transfers zero-shot to unseen tasks and environments, including real-world manipulation, achieving a 93.3% success rate across four tasks on a physical robot."
+  "authors": "Wanjun Jia, Kang Li, Chunting Wang, Fan Yang, Zijie Mai, Wenrui Chen, Hui Zhang, Kailun Yang, Zhiyong Li",
+  "summary": "Deformable objects exhibit high degrees of freedom, complex deformations, and frequent self-occlusion during multi-stage manipulation. For relatively large cloth objects, self-occlusion obscures potential grasp regions and their spatial relationships, challenging single-view affordance perception and evaluation. To address these challenges, we propose OccluAfford, a structure-aware affordance learning framework for two-stage grasp point localization and optimization under self-occlusion. First, we integrate randomized deformation generation, programmatic demonstrations, and task outcome feedback to automatically construct a multiview manipulation dataset without manual pointwise annotations. Second, we construct a global structural response field using sparse task-relevant 3D keypoints and their spatial relationships, and distill complementary cross-view structural information into single-view representations to enhance grasp affordance perception under self-occlusion. Furthermore, an action-conditioned candidate grasp optimization strategy leverages task outcomes and demonstration-guided geometric preferences to improve grasp point selection under complex deformations. Experiments on tablecloths and garments demonstrate that, under more severe self-occlusion during second grasping, OccluAfford reduces localization error by an average of 11.5% and improves localization success rates by 8.71 percentage points on average compared with the baseline. Real-world experiments on a Unitree G1-D robot further demonstrate the feasibility of our method. The project page is available at https://occluafford.github.io."
  },
  {
-  "id": "2612.49157",
-  "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
-  "published": "Thu, 31 Dec 2026 00:00:00 -0500",
+  "id": "2612.50474",
+  "title": "L$^2$WAM: Looped Latent World Action Models with Warm-Start Replanning for Manipulation",
+  "published": "Fri, 01 Jan 2027 00:00:00 -0500",
   "pages": [
-   "https://galaxygeneralrobotics.github.io/anthrovla/"
+   "https://llwam.github.io"
   ],
   "videos": [
-   "https://galaxygeneralrobotics.github.io/anthrovla/assets/video/rubbish.mp4",
-   "https://galaxygeneralrobotics.github.io/anthrovla/assets/video/curtain.mp4",
-   "https://galaxygeneralrobotics.github.io/anthrovla/assets/video/wardrobe.mp4",
-   "https://galaxygeneralrobotics.github.io/anthrovla/assets/video/chair.mp4",
-   "https://galaxygeneralrobotics.github.io/anthrovla/assets/video/human.mp4"
+   "https://llwam.github.io/assets/videos/libero_perturbation_compare.mp4",
+   "https://llwam.github.io/assets/videos/libero_long_live.mp4",
+   "https://llwam.github.io/assets/videos/libero_goal_live.mp4",
+   "https://llwam.github.io/assets/videos/robotwin_stack_blocks.mp4",
+   "https://llwam.github.io/assets/videos/robotwin_hammer.mp4",
+   "https://llwam.github.io/assets/videos/robotwin_place_plate.mp4"
   ],
-  "authors": "Xuchuan Chen, Zekun Qi, Yintianrun Zhang, Ruixi Yu, Dairu Liu, Luyang Niu, Yuxuan Wan, Weiheng Liu, Zekai Li, Chenghuai Lin, Yingsheng Zhang, Zhuo Cao, He Wang, Li Yi",
-  "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Since a task constrains the body only through hand-object contact and foot placement, its high-level policy, System 1 (S1), predicts only the poses of the wrists and ankles and is pretrained on about 50,000 hours of egocentric human video. Its whole-body tracker, System 0 (S0), is trained once on over 4,000 hours of human motion and generates human-like motion for the rest of the body. Because a walking robot predicts each action chunk in a body frame that keeps moving while the chunk is executed and continued, anchored real-time chunking (A-RTC) executes each chunk in the frame in which it was predicted and transitions to the next without pausing. We show that this requires localization to be consistent between training and deployment, not accurate, so that leg odometry suffices. On a Unitree G1, AnthroVLA completes four loco-manipulation tasks, learned from 200 robot and 1,000 human demonstrations each, with a mean success rate of 82.5% and chains all four in one episode. Its motion is smoother than human teleoperation of the same robot, and A-RTC transitions between chunks as smoothly as within them, whereas common execution schemes jump about ten times more in simulation."
+  "authors": "Jeong-Jung Kim, Dooyeol Koh, Changki Sung, Chang-Hyun Kim",
+  "summary": "Action-chunking visuomotor policies achieve high manipulation accuracy by predicting multi-step trajectories; however, executing full chunks open-loop delays visual feedback when contacts slip, objects shift, or external disturbances occur. Frequent closed-loop replanning restores responsiveness, yet existing VLA and world action models (WAMs) rely on heavy multi-billion or video-diffusion backbones, omit future prediction at test time, or denoise every chunk from scratch. We present L$^2$WAM (Looped Latent World Action Models), a compact 0.2B architecture (53-54M policy parameters; 0.46 GB peak GPU memory) for real-time closed-loop control. At each replanning step, L$^2$WAM predicts future spatial visual features in frozen latent space in one pass, then iterates a weight-shared action Transformer over cached multimodal KV projections to refine action velocities with flexible inference depth and no post-hoc distillation. Across cycles, it carries over the unexecuted prefix, aligns it to the updated robot state, and warm-starts flow integration under fresh visual predictions, halving ODE steps while keeping trajectories smooth. On the four single-arm LIBERO suites (2,000 rollouts/setting), one 0.2B checkpoint achieves 97.7% average success (98.0% Long) in 14.3 ms (69.9 Hz on a desktop GPU)--surpassing 3B $\\pi_{0.5}$ (96.9%), 7B OpenVLA-OFT (97.1%), and 0.58B LoopedWAM (96.1%)--and lifts short-interval ($k=4$) accuracy by +7.7 pp to 96.0% in 22.3 ms. Under 20 Hz mid-grasp perturbations, warm-started looping raises recovery by +11.0 pp to 87.0% ($p=0.019$) with 3x shorter reaction delay (100 ms). On 12 bimanual RoboTwin 2.0 tasks trained from scratch (600 demos), it reaches 76.7% at 27.0 ms (37 Hz)--gaining +14.2 pp over open-loop chunking ($p=0.0076$) and +6.7 pp from looping ($L=1\\to 2$)--while a single-block variant recovers 97.5% of a 3x-larger unrolled baseline."
  },
  {
-  "id": "2612.48236",
-  "title": "Multirate Observer-Based Transverse Feedback Linearization for Quadrotor Path Following",
-  "published": "Thu, 31 Dec 2026 00:00:00 -0500",
+  "id": "2612.50583",
+  "title": "SnakeVLA: A Vision-Language-Action Model for Snake Robots",
+  "published": "Fri, 01 Jan 2027 00:00:00 -0500",
   "pages": [
-   "https://gradslab.github.io/multirate-tfl/"
+   "https://snakevla.github.io/"
   ],
   "videos": [
-   "https://gradslab.github.io/multirate-tfl/media/hw/teaser.mp4",
-   "https://gradslab.github.io/multirate-tfl/media/hw/circle_25x_wide.mp4",
-   "https://gradslab.github.io/multirate-tfl/media/hw/circle_15x_wide.mp4",
-   "https://gradslab.github.io/multirate-tfl/media/hw/sine_15x_wide.mp4",
-   "https://gradslab.github.io/multirate-tfl/media/hw/above_15x_wide.mp4",
-   "https://gradslab.github.io/multirate-tfl/media/hw/attraction_wide.mp4",
-   "https://gradslab.github.io/multirate-tfl/media/nominal_convergence.mp4",
-   "https://gradslab.github.io/multirate-tfl/media/sim/wavy_circle.mp4",
-   "https://gradslab.github.io/multirate-tfl/media/sim/path3d_cam10.mp4"
+   "https://snakevla.github.io/static/videos/real.mp4",
+   "https://snakevla.github.io/static/videos/intact_two_rooms.mp4",
+   "https://snakevla.github.io/static/videos/debris_living.mp4",
+   "https://snakevla.github.io/static/videos/slab_kitchen.mp4"
   ],
-  "authors": "Maryam Mahmood, Adeel Akhtar, Usman Ali",
-  "summary": "Dynamically extended transverse feedback linearization (TFL) addresses the coupled translational and rotational dynamics of quadrotors through a single nonlinear feedback law. Its onboard implementation is particularly challenging when position measurements are available at a considerably lower rate than that required for feedback. In this paper, we exploit the structure of the translational dynamics to design a lightweight six-state observer that reconstructs position and velocity between successive position measurements using the available thrust and attitude information. We derive explicit observer gains and establish sufficient conditions for exponential convergence of the nominal estimation error under time-varying measurement intervals. For constant-speed progression, we establish nominal invariance and local uniform exponential attraction of the augmented path-following manifold under suitable conditions. We also derive intersample estimation-error bounds and an ultimate bound on the distance from the prescribed path under measurement noise and plant disturbances. The transverse guarantees extend to alternative progression laws. We demonstrate the proposed approach through firmware-in-the-loop simulations and flight experiments on a Crazyflie~2.1 Brushless. We implement the coupled TFL law onboard without a separate attitude controller. In the circular flights with moving-target regulation and faster closed-loop poles, the quadrotor completed each maneuver using the observer. With the same lead compensation, feedback using held measurements triggered a safety hand-back in each flight. Open-source code and detailed results are available at https://gradslab.github.io/multirate-tfl/."
+  "authors": "Yongdong Wang, Yuya Shimizu, Yusheng Wang, Jiaxu Wu, Tetsushi Kamegawa, Yuichiro Toda, Wei Wu, Shengbo Eben Li, Hajime Asama, Atsushi Yamashita, Takayuki Matsuno",
+  "summary": "Vision-Language-Action (VLA) models for wheeled, legged and aerial robots generally assume a base that carries the camera and follows a velocity command. Snake robots, which can enter narrow spaces in collapsed buildings, have no such base, and their joints swing the camera during locomotion. In this paper, we present SnakeVLA, the first VLA model for snake robots. A vision-language model trained from the low viewpoint of the snake robot finds the target of a natural language instruction in the image of the head camera. The target is expressed with respect to the axis of the whole body, which compensates for the swing of the camera, and a single whole-body policy moves all joints toward it. We also present RubbleRoom, a dataset of 7,198 intact and collapsed indoor scenes with people. In held-out houses of RubbleRoom, SnakeVLA reaches the target person in 64.8% of the trials, compared with 35.1% when the vision-language model is not fine-tuned and 2.9% for the best of four existing vision-language navigation models. SnakeVLA is trained entirely in simulation and is successfully transferred zero-shot to a real snake robot."
  },
  {
-  "id": "2612.48879",
-  "title": "HE-FastSAC: Heterogeneous Training Objectives for Massively Parallel Off-Policy Reinforcement Learning",
-  "published": "Thu, 31 Dec 2026 00:00:00 -0500",
+  "id": "2612.50682",
+  "title": "PoseAdapt: Pose-Conditioned Action Policy Learning with Test-Time Adaptation for Robotic Manipulation",
+  "published": "Fri, 01 Jan 2027 00:00:00 -0500",
   "pages": [
-   "https://thomasbi.me/hefastsac"
+   "https://cnjianliu.github.io/PoseAdapt/"
   ],
   "videos": [
-   "https://thomasbi.me/hefastsac/static/tasks/g1joy.mp4",
-   "https://thomasbi.me/hefastsac/static/tasks/cheetah.mp4",
-   "https://thomasbi.me/hefastsac/static/tasks/peg.mp4",
-   "https://thomasbi.me/hefastsac/static/tasks/balance.mp4",
-   "https://thomasbi.me/hefastsac/static/tasks/humanoid.mp4",
-   "https://thomasbi.me/hefastsac/static/tasks/basketball.mp4",
-   "https://thomasbi.me/hefastsac/static/tasks/anymal.mp4",
-   "https://thomasbi.me/hefastsac/static/tasks/walker.mp4",
-   "https://thomasbi.me/hefastsac/static/tasks/cartpole.mp4",
-   "https://thomasbi.me/hefastsac/static/tasks/h1rough.mp4",
-   "https://thomasbi.me/hefastsac/static/tasks/hurdle.mp4",
-   "https://thomasbi.me/hefastsac/static/tasks/finger.mp4"
+   "https://cnjianliu.github.io/PoseAdapt/pour.mp4"
   ],
-  "authors": "Thomas Bi, Carmelo Sferrazza, Raffaello D'Andrea",
-  "summary": "Off-policy reinforcement learning has recently emerged as an alternative to on-policy methods on massively parallel simulators, since reusing replay-buffer data improves sample efficiency. Current recipes in this regime optimize actor and critic under a single training objective, whose hyperparameters are tuned per task or per benchmark suite. In this paper, we present HE-FastSAC, which instead trains a population of policies under heterogeneous training objectives in a single run, with minimal overhead. To this end, we partition the parallel environments into groups, each with its own target entropy and discount factor. The groups share a single actor and critic conditioned on the two values, and each group is trained on the data collected by all groups. When evaluated on 56 continuous-control tasks from four benchmark suites, HE-FastSAC outperforms strong off-policy baselines in sample efficiency and final score, with one fixed hyperparameter set and the same group's policy deployed on every task. Ablations show that a group benefits both from the data collected by groups with other training objectives and from sharing the networks with them. Project page: https://thomasbi.me/hefastsac"
+  "authors": "Jian Liu, Shujuan Chen, Jian Xiao, Junyao Song, Yuchang Zhu, Na Zhao",
+  "summary": "Imitation learning has shown strong potential for robotic manipulation, yet its deployment remains limited by insufficient geometric guidance and poor robustness to distribution shifts. Existing 3D visuomotor policies typically generate action chunks directly from the current scene point cloud, without an explicit manipulation-relevant condition that captures the global geometric relationship between the robot and target objects. Consequently, locally plausible predictions may lead to globally unstable action trajectories. Moreover, collecting real-world demonstrations is costly, and the resulting training data often cover only a narrow range of robot-object configurations, causing substantial performance degradation under out-of-distribution evaluation. To address these limitations, we propose a pose-conditioned visuomotor policy with test-time adaptation. Our framework first estimates object-centric 6DoF poses as a sparse yet critical geometric representation, which are then injected into the visuomotor policy as explicit conditions, providing task-relevant guidance on where to manipulate and promoting geometry-aware action generation. During deployment, we further adapt the policy online through test-time optimization, enabling it to accommodate unseen robot-object configurations and environmental variations. Extensive benchmark tests and real-world robotic manipulation demonstrate improved accuracy and robustness during action generation. Project Page: https://cnjianliu.github.io/PoseAdapt/."
+ },
+ {
+  "id": "2612.51123",
+  "title": "I-Init: IMU-Only Initialization for Learning Inertial Odometry",
+  "published": "Fri, 01 Jan 2027 00:00:00 -0500",
+  "pages": [
+   "https://i-init.github.io/"
+  ],
+  "videos": [
+   "https://i-init.github.io/videos/hero-euroc-cameras.mp4",
+   "https://i-init.github.io/videos/hero-success-rate.mp4",
+   "https://i-init.github.io/videos/i-init-explainer.mp4"
+  ],
+  "authors": "Weison Huang, Xiang Fei, Junyi Geng, Wenshan Wang, Sebastian Scherer, Yuheng Qiu",
+  "summary": "State initialization in simultaneous localization and mapping (SLAM) typically relies on exteroceptive sensors or ground-truth states. However, exteroceptive sensors might fail under challenging conditions, such as aggressive motion, geometry degradation, and poor illumination. Inertial Measurement Units (IMU) are robust to environmental changes. This motivates a fundamental question: Can the state be initialized using only IMU? We present I-Init, an IMU-only method that initializes the gravity direction, velocity, and gyroscope bias during motion. I-Init leverages a unified Transformer-based Motion Network that predicts body-frame velocity and roll and pitch from IMU measurements. The same predictions serve both initialization and odometry. I-Init achieves comparable accuracy with visual-inertial methods. On EuRoC, I-Init achieves a higher initialization success rate, 95% versus VINS-Mono's 51%. It also attains a lower average gravity-direction error than VINS-Mono (1.45 degree versus 1.61 degree). On EuRoC, Blackbird, and TLIO, odometry initialized by I-Init stays within 0.07~m absolute trajectory error of ground-truth-initialized odometry."
  },
  {
   "id": "2612.46224",
@@ -155,56 +153,6 @@
   ],
   "authors": "Dahui Gao, Kewei Shi, Meishan Guo, Lu Liu, Ruonan Wu, Xiangrui Hou, Jiayi Zhou, Chaozhuo Li, Chenhao Yu, Yaodong Yang, Wei Cui, Bowen Qin, Xi Wang, Jiakang Liu, Wenxuan Song, Boyuan Chen, Yuhao Zhang, Huanran Wang, Huan Yang, Shaqi Luo, Guocai Yao, Pengwei Wang, Zhiwei Yu, Yance Jiao, Zhe Lin, Haoyu Zhu, Guozheng Li, Bingqing Wei, Yuanchen Su, Junyang Shu, Yuanzhi Liu, Shuo Zhang, Yuxuan Zhang, Ruining Chang, Tairan Peng, Jingbin Wang, Yufei Liao, Changwen Dong, Yongtao Wang, Kongming Liang, Zheqi He, Xuejing Li, Ying Liu, Jingshu Zheng, Haiyu Xu, Wenting Zhang, Borong Zhang, Tianlin Huo, Ziyuan He, Yuwan Liu, Zhaoxing Ren, Chenyang Zhao, Boning Zhao, Ruoxuan Feng, Di Hu, Wanyue Zhang, Shuo Ren, Han Dong, Zhi Lu, Yang Yang, Qiwei Ye, Chongxuan Li, Hongyang Li, Huazhe Xu, Bo An, Jun Wang, Yonghua Lin, Zhongyuan Wang, Tiejun Huang",
   "summary": "High task success rates alone do not guarantee that Physical AI systems are ready for real-world deployment. Practical applications also demand high-quality task execution, efficiency, cost-effectiveness, safety, stability, and continual learning. We introduce REAL (Real-World Physical AI Evaluation Arena & Leaderboard), a unified framework for diagnosing Physical AI capabilities. REAL organizes 55 capabilities into 14 dimensions across five domains: Foundational Intelligence, Adaptive Learning, Human-Robot Coexistence, Safety and Reliability, and Practical Applicability. It explicitly maps capabilities to tasks and evaluation metrics, revealing strengths and weaknesses that aggregate scores can obscure. REAL supports evaluation of models, robotic systems, and applications in digital, simulated, physically replicated, and real-world environments. We introduce four benchmarks for world models (REAL-WM), embodied reasoning (REAL-ER), manipulation in simulation (REAL-MS), and manipulation on real robots (REAL-MR). We evaluate 59 distinct models, including 18 world models, and find substantial limitations in physical understanding and prediction, temporal reasoning, action execution, and generalization to novel tasks. Most models struggle to consistently satisfy safety constraints under the tested risk conditions. Vision-Language-Action (VLA) models and World Action Models (WAMs) often require substantial computation and prolonged post-training for task adaptation yet remain weak on unseen tasks. Control policies based on multimodal foundation models, exemplified by GPT-6 Astra, demonstrate strong generalization but still fall short of practical deployment requirements in task success rates, cost, efficiency, and safety."
- },
- {
-  "id": "2612.46251",
-  "title": "Code-Guided Policy Learning",
-  "published": "Wed, 30 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://yutong021.github.io/CGPL"
-  ],
-  "videos": [
-   "https://yutong021.github.io/CGPL/10-CGPL-media/real-mug.mp4",
-   "https://yutong021.github.io/CGPL/10-CGPL-media/real-pens.mp4",
-   "https://yutong021.github.io/CGPL/10-CGPL-media/real-cubes.mp4",
-   "https://yutong021.github.io/CGPL/10-CGPL-media/real-moved.mp4",
-   "https://yutong021.github.io/CGPL/10-CGPL-media/real-dropped.mp4",
-   "https://yutong021.github.io/CGPL/10-CGPL-media/real-missed.mp4",
-   "https://yutong021.github.io/CGPL/10-CGPL-media/simulation-reel.mp4"
-  ],
-  "authors": "Yaoyutong Shen, Di Wu, Dongchen Zheng, Jiahui Chen, Feiran You, Jiayu Chen, Hongyang Du",
-  "summary": "Recent advances in coding agents have demonstrated remarkable capabilities in solving complex robotic manipulation tasks by generating and iteratively refining executable programs. However, current methods either rely on agents for direct robot control, incurring high latency and inference costs, or deploy executable programs, whose development requires considerable effort to ensure robustness in real-world environments. A promising solution is to distill the task-solving capabilities of coding agents into neural policies, but existing approaches primarily rely on offline demonstration generation, limiting the effectiveness of the capability transfer. In this work, we introduce Code-Guided Policy Learning (CGPL), a general agent-to-policy learning paradigm that leverages executable programs to guide neural policy learning. We instantiate CGPL by enabling coding agents to construct closed-loop programmatic teachers using privileged simulator states, which provide action supervision for RGB-based policies through on-policy distillation. Beyond initial teacher construction, we introduce Student-Aware Teacher Refinement, allowing coding agents to diagnose student failures and iteratively revise teacher programs to improve student learnability. CGPL achieves average success rates of 98.4% on DexJoCo and 94.4% on EmbodiedSWE with simple CNN--MLP policies of only 3.1--4.5M parameters, outperforming the strongest learning-based baselines by 23.2 and 28.1 percentage points. We further demonstrate zero-shot sim-to-real transfer across three real-world manipulation tasks, where the learned policies exhibit generalization to object placements, failure recovery, and robustness to external perturbations. Project page: https://yutong021.github.io/CGPL"
- },
- {
-  "id": "2612.40507",
-  "title": "SkydivetoLab: From Screen Actions to Robot Motion and Scientific Measurements",
-  "published": "Fri, 25 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://haochengwang23.github.io/SkydivetoLab/"
-  ],
-  "videos": [
-   "https://haochengwang23.github.io/SkydivetoLab/media/cap-removal-motion-preview.mp4",
-   "https://haochengwang23.github.io/SkydivetoLab/media/tube-transfer-preview.mp4",
-   "https://haochengwang23.github.io/SkydivetoLab/media/dual-arm-pipetting-preview.mp4",
-   "https://haochengwang23.github.io/SkydivetoLab/media/thermal-cycler-preview.mp4"
-  ],
-  "authors": "Haocheng Wang, Sha Zhang, Youquan Liu, Ben Fei, Runnan Chen",
-  "summary": "A laboratory robot can leave a tube in its rack because a screen agent missed a button or because the agent tried to grasp the tube too soon. A task score alone cannot distinguish these failures. We present SkydivetoLab, an open platform that links each screen action to the operation it triggered and the resulting motion or measurement. The main comparison covers 200 trials with ten screen agents on four robot tasks and four scientific software tasks in simulation. Nine agents reported both a button label and a click location. Across 18 paired trials, activating the named button instead of clicking the reported location increased successful tube transfers from 10 to 17. In cap removal, neither method succeeded when the agents received only the goal. With written steps, the agents removed 10 of 18 caps by click and 16 of 18 by label. In a separate test, the microscope software awarded full credit to all 16 scripted scans, although only four used the requested voltage. Tracing actions to their outcomes helps distinguish errors in pointing from errors in procedure and reveals measurement errors that a passing score can hide."
- },
- {
-  "id": "2612.40608",
-  "title": "Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation",
-  "published": "Fri, 25 Dec 2026 00:00:00 -0500",
-  "pages": [
-   "https://auriga.stelledge.com/atom/",
-   "https://auriga.stelledge.com/roboatomic/"
-  ],
-  "videos": [
-   "https://auriga.stelledge.com/roboatomic/media/ours_bottles_cam.mp4",
-   "https://auriga.stelledge.com/atom/media/auriga-dive.mp4"
-  ],
-  "authors": "Chengcheng Wang, Yuheng Shi, Jinjing Zhao, Yutong Wang, Siyu Xu, Chenghao Xia, Yuechuan Ma, Wenbo Wang, Yanxiang Ma, Zijian Wang, Minjing Dong, Xiu Su, Yunke Wang, Chengbin Du, Tao Huang, Jianyuan Guo, Chang Xu",
-  "summary": "Generalist bimanual manipulation faces a sharp trade-off between deliberative vision-language planners, which verify long-horizon plans and millimeter tolerances at high prefill cost, and reactive action models (spanning vision-language-action, world action, and visuomotor policies), which execute compliant contact fluently yet drift across tight clearances and sequential stages. We extend the Auriga harness into a four-layer hierarchical control architecture that composes frozen System 2 planners with frozen System 1 action models through three weight-decoupled interfaces: structured conditioning with epoch memory, runtime supervision with idle-arm clamping and calibrated confidence gating, and parameter-free boundary trajectory refinement. We instantiate this stack in simulation with Auriga-Atom, a bimanual atomic action model paired with a closed-form Trajectory Refiner and a read-only confidence Judge, alongside RoboAtomic, a six-dimensional benchmark of 12 action models where Auriga-Atom ranks first (45.97 vs. 38.95 for WALL-OSS). Across 16 active RoboDojo manipulation tasks (800 aligned episodes per system), Auriga + Auriga-Atom achieves 52.3% completion (418/800, Score 58.04) versus 49.5% (396/800, Score 55.51) for System 2 alone while cutting total tokens by 14.1% and uncached input tokens by 15.5%, outperforming four unscored external action models under the same conditioning and supervision harness (47.3%-49.1%). Five operating presets over frozen weights span 22.5% (0k tokens, N=800) to 52.3% (N=800), and in an independent gate-disabled probe (N=45) substituting a stronger frozen planner lifts coupled completion from 53.3% to 88.9% (vs. 80.0% for the upgraded planner alone) without retraining Auriga-Atom."
  },
  {
   "id": "2612.40651",
